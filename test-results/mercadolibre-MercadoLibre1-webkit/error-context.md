@@ -1,0 +1,3396 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: mercadolibre.spec.ts >> MercadoLibre1
+- Location: tests\mercadolibre.spec.ts:38:5
+
+# Error details
+
+```
+Error: expect(locator).toBeVisible() failed
+
+Locator: locator('ol.ui-search-layout')
+Expected: visible
+Timeout: 5000ms
+Error: element(s) not found
+
+Call log:
+  - Expect "toBeVisible" with timeout 5000ms
+  - waiting for locator('ol.ui-search-layout')
+    - waiting for" https://listado.mercadolibre.com.pe/iphone" navigation to finish...
+    - navigated to "https://listado.mercadolibre.com.pe/iphone#D[A:Iphone]"
+    - waiting for" https://listado.mercadolibre.com.pe/iphone" navigation to finish...
+    - navigated to "https://listado.mercadolibre.com.pe/iphone"
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - button "Menú de atajos" [ref=e5] [cursor=pointer]:
+          - generic [ref=e6]: Menú de atajos
+        - dialog [ref=e7]:
+          - list [ref=e8]:
+            - link [ref=e9]:
+              - /url: "#root-app"
+              - text: Saltar el contenido
+            - link [ref=e10]:
+              - /url: https://www.mercadolibre.com.pe/accesibilidad/feedback
+              - text: Comentar sobre accesibilidad
+          - separator [ref=e11]
+          - list [ref=e12]:
+            - link [ref=e13]:
+              - /url: "#cb1-edit"
+              - generic [ref=e15]: /
+            - link [ref=e16]:
+              - /url: https://myaccount.mercadolibre.com.pe/purchases/list
+              - generic [ref=e18]: P
+            - link [ref=e19]:
+              - /url: https://www.mercadolibre.com.pe/gz/cart/v2
+              - generic [ref=e21]: C
+            - link [ref=e22]:
+              - /url: "#results"
+              - generic [ref=e24]: F
+            - link [ref=e25]:
+              - /url: "#"
+              - generic [ref=e27]: Z
+        - link "Mercado Libre Perú - Donde comprar y vender de todo" [ref=e28]:
+          - /url: //www.mercadolibre.com.pe
+      - search [ref=e30]:
+        - generic [ref=e31]: Ingresa lo que quieras encontrar
+        - textbox "Ingresa lo que quieras encontrar" [ref=e32]:
+          - /placeholder: Buscar productos, marcas y más…
+          - text: iphone
+        - button "en todo Mercado Libre" [ref=e33]:
+          - generic: en todo Mercado Libre
+        - button "Buscar" [ref=e35] [cursor=pointer]:
+          - img "Buscar" [ref=e36]: 
+      - link "Primera compra con envío gratis y hasta S/25 de descuento" [ref=e38]:
+        - /url: https://listado.mercadolibre.com.pe/_Container_nb-mas-comprados-2026#origin=banner-menu&me.audience=unknown&me.bu=3&me.bu_line=26&me.component_id=banner_menu_web_ml&me.content_id=BANNER_MENU_WEB_CUPON_NB_UNKNOWN_2025&me.flow=-1&me.logic=user_journey&me.position=0
+        - img "Primera compra con envío gratis y hasta S/25 de descuento" [ref=e39]
+      - link " Enviar a Lima Metropolitana" [ref=e42]:
+        - /url: https://www.mercadolibre.com.pe/addresses/v3/navigation/hub?go=https%3A%2F%2Flistado.mercadolibre.com.pe%2Fiphone
+        - text: 
+        - generic [ref=e43]: Enviar a
+        - generic [ref=e44]: Lima Metropolitana
+      - list [ref=e47]:
+        - listitem [ref=e48]:
+          - button "Categorías" [ref=e49]
+        - listitem [ref=e50]:
+          - link "Ofertas" [ref=e51]:
+            - /url: https://www.mercadolibre.com.pe/ofertas#nav-header
+        - listitem [ref=e52]:
+          - link "Cupones" [ref=e53]:
+            - /url: https://www.mercadolibre.com.pe/cupones#nav-header
+        - listitem [ref=e54]:
+          - link "Moda" [ref=e55]:
+            - /url: https://www.mercadolibre.com.pe/c/ropa-y-accesorios#nav-header
+        - listitem [ref=e56]:
+          - link "Mercado Play Gratis" [ref=e57]:
+            - /url: https://play.mercadolibre.com.pe/?origin=navigation_menu_web#nav-header
+            - text: Mercado Play
+            - generic [ref=e58]: Gratis
+        - listitem [ref=e59]:
+          - link "Vender" [ref=e60]:
+            - /url: https://www.mercadolibre.com.pe/syi/core/list#nav-header
+        - listitem [ref=e61]:
+          - link "Ayuda" [ref=e62]:
+            - /url: https://www.mercadolibre.com.pe/ayuda#nav-header
+      - generic [ref=e63]:
+        - navigation "Menú de usuario" [ref=e64]:
+          - list [ref=e65]:
+            - listitem [ref=e66]:
+              - link "Crea tu cuenta" [ref=e67]:
+                - /url: https://www.mercadolibre.com.pe/registration?confirmation_url=https%3A%2F%2Flistado.mercadolibre.com.pe%2Fiphone#nav-header
+            - listitem [ref=e68]:
+              - link "Ingresa" [ref=e69]:
+                - /url: https://www.mercadolibre.com/jms/mpe/lgz/login?platform_id=ML&go=https%3A%2F%2Flistado.mercadolibre.com.pe%2Fiphone&loginType=explicit&client_id=6280072776285528#nav-header
+            - listitem [ref=e70]:
+              - link "Mis compras" [ref=e71]:
+                - /url: https://myaccount.mercadolibre.com.pe/purchases/list#nav-header
+        - link "0 productos en tu carrito" [ref=e72]:
+          - /url: https://www.mercadolibre.com.pe/gz/cart/v2
+          - generic [ref=e73]: 
+  - main [ref=e74]:
+    - generic [ref=e75]:
+      - list [ref=e77]:
+        - listitem [ref=e78]: "Búsquedas relacionadas:"
+        - listitem [ref=e79]:
+          - link "iphone 13" [ref=e80]:
+            - /url: https://listado.mercadolibre.com.pe/iphone-13#topkeyword
+          - text: "-"
+        - listitem [ref=e81]:
+          - link "iphone 12" [ref=e82]:
+            - /url: https://listado.mercadolibre.com.pe/iphone-12#topkeyword
+          - text: "-"
+        - listitem [ref=e83]:
+          - link "iphone 15" [ref=e84]:
+            - /url: https://listado.mercadolibre.com.pe/iphone-15#topkeyword
+          - text: "-"
+        - listitem [ref=e85]:
+          - link "iphone 5c" [ref=e86]:
+            - /url: https://listado.mercadolibre.com.pe/iphone-5c#topkeyword
+          - text: "-"
+        - listitem [ref=e87]:
+          - link "iphone se 2" [ref=e88]:
+            - /url: https://listado.mercadolibre.com.pe/iphone-se-2#topkeyword
+          - text: "-"
+        - listitem [ref=e89]:
+          - link "iphone 14 pro" [ref=e90]:
+            - /url: https://listado.mercadolibre.com.pe/iphone-14-pro#topkeyword
+          - text: "-"
+        - listitem [ref=e91]:
+          - link "iphone 12 pro" [ref=e92]:
+            - /url: https://listado.mercadolibre.com.pe/iphone-12-pro#topkeyword
+      - generic [ref=e93]:
+        - complementary [ref=e94]:
+          - generic [ref=e95]:
+            - list [ref=e96]:
+              - listitem [ref=e97]:
+                - link "Celulares y Teléfonos" [ref=e98] [cursor=pointer]:
+                  - /url: https://www.mercadolibre.com.pe/c/celulares-y-telefonos
+                - img [ref=e99]
+              - listitem [ref=e101]:
+                - link "Celulares y Smartphones" [ref=e102] [cursor=pointer]:
+                  - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/
+            - heading "Iphone" [level=1] [ref=e103]
+          - generic [ref=e105]: 1,976 resultados
+          - link "Saltar a resultados" [ref=e106]:
+            - /url: "#results"
+          - heading "Filtros" [level=2] [ref=e107]
+          - generic [ref=e109]:
+            - generic [ref=e110]: Apple
+            - button "Quitar el filtro de Marca Apple" [ref=e111] [cursor=pointer]:
+              - img [ref=e113]
+          - generic [ref=e115]:
+            - list [ref=e117]:
+              - listitem [ref=e118] [cursor=pointer]:
+                - link "Envío gratis Envío gratis" [ref=e120]:
+                  - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_CostoEnvio_Gratis_NoIndex_True#applied_filter_id%3Dshipping_cost_highlighted_free%26applied_filter_name%3DCosto+de+env%C3%ADo%26applied_filter_order%3D1%26applied_value_id%3Dfree%26applied_value_name%3DGratis%26applied_value_order%3D1%26applied_value_results%3D1640%26is_custom%3Dfalse
+                  - generic [ref=e121]:
+                    - switch "Envío gratis" [ref=e122]
+                    - generic [ref=e124]: Envío gratis
+            - generic [ref=e125]:
+              - heading "Modelo" [level=3] [ref=e126]
+              - list [ref=e127]:
+                - listitem [ref=e128]:
+                  - link "iPhone 17 Pro Max" [ref=e129]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone-17-pro-max/iphone_NoIndex_True#applied_filter_id%3DMODEL%26applied_filter_name%3DModelo%26applied_filter_order%3D2%26applied_value_id%3D59462516%26applied_value_name%3DiPhone+17+Pro+Max%26applied_value_order%3D39%26applied_value_results%3D156%26is_custom%3Dfalse
+                    - generic [ref=e130]: iPhone 17 Pro Max
+                - listitem [ref=e131]:
+                  - link "iPhone 17" [ref=e132]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone-17/iphone_NoIndex_True#applied_filter_id%3DMODEL%26applied_filter_name%3DModelo%26applied_filter_order%3D2%26applied_value_id%3D59610481%26applied_value_name%3DiPhone+17%26applied_value_order%3D37%26applied_value_results%3D138%26is_custom%3Dfalse
+                    - generic [ref=e133]: iPhone 17
+                - listitem [ref=e134]:
+                  - link "iPhone 16" [ref=e135]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/modelo-iphone-16/iphone_NoIndex_True#applied_filter_id%3DMODEL%26applied_filter_name%3DModelo%26applied_filter_order%3D2%26applied_value_id%3D41954949%26applied_value_name%3DiPhone+16%26applied_value_order%3D32%26applied_value_results%3D113%26is_custom%3Dfalse
+                    - generic [ref=e136]: iPhone 16
+                - listitem [ref=e137]:
+                  - link "iPhone 13" [ref=e138]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone-13/iphone_NoIndex_True#applied_filter_id%3DMODEL%26applied_filter_name%3DModelo%26applied_filter_order%3D2%26applied_value_id%3D11159139%26applied_value_name%3DiPhone+13%26applied_value_order%3D20%26applied_value_results%3D112%26is_custom%3Dfalse
+                    - generic [ref=e139]: iPhone 13
+                - listitem [ref=e140]:
+                  - link "iPhone 15" [ref=e141]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/modelo-iphone-15/iphone_NoIndex_True#applied_filter_id%3DMODEL%26applied_filter_name%3DModelo%26applied_filter_order%3D2%26applied_value_id%3D25527344%26applied_value_name%3DiPhone+15%26applied_value_order%3D28%26applied_value_results%3D89%26is_custom%3Dfalse
+                    - generic [ref=e142]: iPhone 15
+                - listitem [ref=e143]:
+                  - link "iPhone 13 Pro Max" [ref=e144]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone-13-pro-max/iphone_NoIndex_True#applied_filter_id%3DMODEL%26applied_filter_name%3DModelo%26applied_filter_order%3D2%26applied_value_id%3D11151776%26applied_value_name%3DiPhone+13+Pro+Max%26applied_value_order%3D23%26applied_value_results%3D80%26is_custom%3Dfalse
+                    - generic [ref=e145]: iPhone 13 Pro Max
+                - listitem [ref=e146]:
+                  - link "iPhone 14 Pro Max" [ref=e147]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone-14-pro-max/iphone_NoIndex_True#applied_filter_id%3DMODEL%26applied_filter_name%3DModelo%26applied_filter_order%3D2%26applied_value_id%3D13188535%26applied_value_name%3DiPhone+14+Pro+Max%26applied_value_order%3D27%26applied_value_results%3D77%26is_custom%3Dfalse
+                    - generic [ref=e148]: iPhone 14 Pro Max
+                - listitem [ref=e149]:
+                  - link "iPhone 13 Pro" [ref=e150]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone-13-pro/iphone_NoIndex_True#applied_filter_id%3DMODEL%26applied_filter_name%3DModelo%26applied_filter_order%3D2%26applied_value_id%3D11151811%26applied_value_name%3DiPhone+13+Pro%26applied_value_order%3D22%26applied_value_results%3D69%26is_custom%3Dfalse
+                    - generic [ref=e151]: iPhone 13 Pro
+                - listitem [ref=e152]:
+                  - link "iPhone 17 Pro" [ref=e153]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone-17-pro/iphone_NoIndex_True#applied_filter_id%3DMODEL%26applied_filter_name%3DModelo%26applied_filter_order%3D2%26applied_value_id%3D59462442%26applied_value_name%3DiPhone+17+Pro%26applied_value_order%3D38%26applied_value_results%3D66%26is_custom%3Dfalse
+                    - generic [ref=e154]: iPhone 17 Pro
+                - listitem [ref=e155]:
+                  - link "Mostrar más Modelo" [ref=e156]:
+                    - /url: https://listado.mercadolibre.com.pe/iphone_FiltersAvailableSidebar?filter=MODEL
+                    - text: Mostrar más
+            - generic [ref=e157]:
+              - heading "Condición" [level=3] [ref=e158]
+              - list [ref=e159]:
+                - listitem [ref=e160]:
+                  - link "Nuevo" [ref=e161]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/nuevo/iphone_NoIndex_True#applied_filter_id%3DITEM_CONDITION%26applied_filter_name%3DCondici%C3%B3n%26applied_filter_order%3D3%26applied_value_id%3D2230284%26applied_value_name%3DNuevo%26applied_value_order%3D2%26applied_value_results%3D846%26is_custom%3Dfalse
+                    - generic [ref=e162]: Nuevo
+                - listitem [ref=e163]:
+                  - link "Usado" [ref=e164]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/usado/iphone_NoIndex_True#applied_filter_id%3DITEM_CONDITION%26applied_filter_name%3DCondici%C3%B3n%26applied_filter_order%3D3%26applied_value_id%3D2230581%26applied_value_name%3DUsado%26applied_value_order%3D4%26applied_value_results%3D521%26is_custom%3Dfalse
+                    - generic [ref=e165]: Usado
+                - listitem [ref=e166]:
+                  - link "Reacondicionado" [ref=e167]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/reacondicionado/iphone_NoIndex_True#applied_filter_id%3DITEM_CONDITION%26applied_filter_name%3DCondici%C3%B3n%26applied_filter_order%3D3%26applied_value_id%3D2230582%26applied_value_name%3DReacondicionado%26applied_value_order%3D3%26applied_value_results%3D397%26is_custom%3Dfalse
+                    - generic [ref=e168]: Reacondicionado
+                - listitem [ref=e169]:
+                  - link "Caja abierta" [ref=e170]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_ITEM*CONDITION_46759135_NoIndex_True#applied_filter_id%3DITEM_CONDITION%26applied_filter_name%3DCondici%C3%B3n%26applied_filter_order%3D3%26applied_value_id%3D46759135%26applied_value_name%3DCaja+abierta%26applied_value_order%3D1%26applied_value_results%3D210%26is_custom%3Dfalse
+                    - generic [ref=e171]: Caja abierta
+            - generic [ref=e172]:
+              - heading "Tiendas oficiales" [level=3] [ref=e173]
+              - list [ref=e174]:
+                - listitem [ref=e175]:
+                  - link "Solo tiendas oficiales" [ref=e176]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_Tienda_all_NoIndex_True#applied_filter_id%3Dofficial_store%26applied_filter_name%3DTiendas+oficiales%26applied_filter_order%3D4%26applied_value_id%3Dall%26applied_value_name%3DSolo+tiendas+oficiales%26applied_value_order%3D1%26applied_value_results%3D162%26is_custom%3Dfalse
+                    - generic [ref=e177]: Solo tiendas oficiales
+            - list [ref=e179]:
+              - listitem [ref=e180]:
+                - heading "Precio" [level=3] [ref=e181]
+              - listitem [ref=e182]:
+                - link "Hasta S/ 2,000" [ref=e183]:
+                  - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_PriceRange_0PEN-2000PEN_NoIndex_True
+                  - generic [ref=e184]: Hasta S/ 2,000
+              - listitem [ref=e185]:
+                - link "S/ 2,000 a S/ 3,500" [ref=e186]:
+                  - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_PriceRange_2000PEN-3500PEN_NoIndex_True
+                  - generic [ref=e187]: S/ 2,000 a S/ 3,500
+              - listitem [ref=e188]:
+                - link "Más de S/ 3,500" [ref=e189]:
+                  - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_PriceRange_3500PEN-0PEN_NoIndex_True
+                  - generic [ref=e190]: Más de S/ 3,500
+              - listitem [ref=e191]:
+                - generic [ref=e192]:
+                  - textbox "Mínimo" [ref=e196]
+                  - generic [ref=e197]: —
+                  - textbox "Máximo" [ref=e201]
+                  - generic [ref=e202]:
+                    - button "Aplicar" [disabled]:
+                      - img
+            - generic [ref=e203]:
+              - heading "Descuentos" [level=3] [ref=e204]
+              - list [ref=e205]:
+                - listitem [ref=e206]:
+                  - link "Desde 60% OFF" [ref=e207]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_Discount_60-100_NoIndex_True#applied_filter_id%3Ddiscount%26applied_filter_name%3DDescuentos%26applied_filter_order%3D6%26applied_value_id%3D60-100%26applied_value_name%3DDesde+60%25+OFF%26applied_value_order%3D1%26applied_value_results%3D2%26is_custom%3Dfalse
+                    - generic [ref=e208]: Desde 60% OFF
+                - listitem [ref=e209]:
+                  - link "Desde 50% OFF" [ref=e210]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_Discount_50-100_NoIndex_True#applied_filter_id%3Ddiscount%26applied_filter_name%3DDescuentos%26applied_filter_order%3D6%26applied_value_id%3D50-100%26applied_value_name%3DDesde+50%25+OFF%26applied_value_order%3D2%26applied_value_results%3D12%26is_custom%3Dfalse
+                    - generic [ref=e211]: Desde 50% OFF
+                - listitem [ref=e212]:
+                  - link "Desde 40% OFF" [ref=e213]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_Discount_40-100_NoIndex_True#applied_filter_id%3Ddiscount%26applied_filter_name%3DDescuentos%26applied_filter_order%3D6%26applied_value_id%3D40-100%26applied_value_name%3DDesde+40%25+OFF%26applied_value_order%3D3%26applied_value_results%3D22%26is_custom%3Dfalse
+                    - generic [ref=e214]: Desde 40% OFF
+                - listitem [ref=e215]:
+                  - link "Desde 30% OFF" [ref=e216]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_Discount_30-100_NoIndex_True#applied_filter_id%3Ddiscount%26applied_filter_name%3DDescuentos%26applied_filter_order%3D6%26applied_value_id%3D30-100%26applied_value_name%3DDesde+30%25+OFF%26applied_value_order%3D4%26applied_value_results%3D114%26is_custom%3Dfalse
+                    - generic [ref=e217]: Desde 30% OFF
+                - listitem [ref=e218]:
+                  - link "Desde 25% OFF" [ref=e219]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_Discount_25-100_NoIndex_True#applied_filter_id%3Ddiscount%26applied_filter_name%3DDescuentos%26applied_filter_order%3D6%26applied_value_id%3D25-100%26applied_value_name%3DDesde+25%25+OFF%26applied_value_order%3D5%26applied_value_results%3D168%26is_custom%3Dfalse
+                    - generic [ref=e220]: Desde 25% OFF
+                - listitem [ref=e221]:
+                  - link "Desde 20% OFF" [ref=e222]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_Discount_20-100_NoIndex_True#applied_filter_id%3Ddiscount%26applied_filter_name%3DDescuentos%26applied_filter_order%3D6%26applied_value_id%3D20-100%26applied_value_name%3DDesde+20%25+OFF%26applied_value_order%3D6%26applied_value_results%3D247%26is_custom%3Dfalse
+                    - generic [ref=e223]: Desde 20% OFF
+                - listitem [ref=e224]:
+                  - link "Desde 15% OFF" [ref=e225]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_Discount_15-100_NoIndex_True#applied_filter_id%3Ddiscount%26applied_filter_name%3DDescuentos%26applied_filter_order%3D6%26applied_value_id%3D15-100%26applied_value_name%3DDesde+15%25+OFF%26applied_value_order%3D7%26applied_value_results%3D311%26is_custom%3Dfalse
+                    - generic [ref=e226]: Desde 15% OFF
+                - listitem [ref=e227]:
+                  - link "Desde 10% OFF" [ref=e228]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_Discount_10-100_NoIndex_True#applied_filter_id%3Ddiscount%26applied_filter_name%3DDescuentos%26applied_filter_order%3D6%26applied_value_id%3D10-100%26applied_value_name%3DDesde+10%25+OFF%26applied_value_order%3D8%26applied_value_results%3D358%26is_custom%3Dfalse
+                    - generic [ref=e229]: Desde 10% OFF
+                - listitem [ref=e230]:
+                  - link "Desde 5% OFF" [ref=e231]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_Discount_5-100_NoIndex_True#applied_filter_id%3Ddiscount%26applied_filter_name%3DDescuentos%26applied_filter_order%3D6%26applied_value_id%3D5-100%26applied_value_name%3DDesde+5%25+OFF%26applied_value_order%3D9%26applied_value_results%3D392%26is_custom%3Dfalse
+                    - generic [ref=e232]: Desde 5% OFF
+            - generic [ref=e233]:
+              - heading "Costo de envío" [level=3] [ref=e234]
+              - list [ref=e235]:
+                - listitem [ref=e236]:
+                  - link "Gratis" [ref=e237]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_CostoEnvio_Gratis_NoIndex_True#applied_filter_id%3Dshipping_cost%26applied_filter_name%3DCosto+de+env%C3%ADo%26applied_filter_order%3D7%26applied_value_id%3Dfree%26applied_value_name%3DGratis%26applied_value_order%3D1%26applied_value_results%3D1640%26is_custom%3Dfalse
+                    - generic [ref=e238]: Gratis
+            - generic [ref=e239]:
+              - heading "Envío" [level=3] [ref=e240]
+              - list [ref=e241]:
+                - listitem [ref=e242]:
+                  - link "Mercado Envíos" [ref=e243]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_Envio_MercadoEnvios_NoIndex_True#applied_filter_id%3Dshipping%26applied_filter_name%3DEnv%C3%ADo%26applied_filter_order%3D8%26applied_value_id%3Dmercadoenvios%26applied_value_name%3DMercado+Env%C3%ADos%26applied_value_order%3D2%26applied_value_results%3D1965%26is_custom%3Dfalse
+                    - generic [ref=e244]: Mercado Envíos
+                - listitem [ref=e245]:
+                  - link "Full" [ref=e246]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_Envio_Full_NoIndex_True#applied_filter_id%3Dshipping%26applied_filter_name%3DEnv%C3%ADo%26applied_filter_order%3D8%26applied_value_id%3Dfulfillment%26applied_value_name%3DFull%26applied_value_order%3D1%26applied_value_results%3D13%26is_custom%3Dfalse
+                    - img "full" [ref=e247]
+            - generic [ref=e249]:
+              - heading "Memoria interna" [level=3] [ref=e250]
+              - list [ref=e251]:
+                - listitem [ref=e252]:
+                  - link "Menos de 256 GB" [ref=e253]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_INTERNAL*MEMORY_*-256GB_NoIndex_True#applied_filter_id%3DINTERNAL_MEMORY%26applied_filter_name%3DMemoria+interna%26applied_filter_order%3D9%26applied_value_id%3D%28*-256GB%29%26applied_value_name%3DMenos+de+256+GB%26applied_value_order%3D4%26applied_value_results%3D905%26is_custom%3Dfalse
+                    - generic [ref=e254]: Menos de 256 GB
+                - listitem [ref=e255]:
+                  - link "256 a 511 GB" [ref=e256]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_INTERNAL*MEMORY_256GB-512GB_NoIndex_True#applied_filter_id%3DINTERNAL_MEMORY%26applied_filter_name%3DMemoria+interna%26applied_filter_order%3D9%26applied_value_id%3D%5B256GB-512GB%29%26applied_value_name%3D256+a+511+GB%26applied_value_order%3D2%26applied_value_results%3D849%26is_custom%3Dfalse
+                    - generic [ref=e257]: 256 a 511 GB
+                - listitem [ref=e258]:
+                  - link "512 a 1 TB" [ref=e259]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_INTERNAL*MEMORY_512GB-1TB_NoIndex_True#applied_filter_id%3DINTERNAL_MEMORY%26applied_filter_name%3DMemoria+interna%26applied_filter_order%3D9%26applied_value_id%3D%5B512GB-1TB%29%26applied_value_name%3D512+a+1+TB%26applied_value_order%3D3%26applied_value_results%3D149%26is_custom%3Dfalse
+                    - generic [ref=e260]: 512 a 1 TB
+                - listitem [ref=e261]:
+                  - link "1 TB o más" [ref=e262]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_INTERNAL*MEMORY_1TB-*_NoIndex_True#applied_filter_id%3DINTERNAL_MEMORY%26applied_filter_name%3DMemoria+interna%26applied_filter_order%3D9%26applied_value_id%3D%5B1TB-*%29%26applied_value_name%3D1+TB+o+m%C3%A1s%26applied_value_order%3D1%26applied_value_results%3D69%26is_custom%3Dfalse
+                    - generic [ref=e263]: 1 TB o más
+                - listitem [ref=e264]:
+                  - generic [ref=e265]:
+                    - textbox "Mínimo" [ref=e269]
+                    - generic [ref=e270]: —
+                    - textbox "Máximo" [ref=e274]
+                    - generic [ref=e275]:
+                      - button "Aplicar" [disabled]:
+                        - img
+            - generic [ref=e276]:
+              - heading "Memoria RAM" [level=3] [ref=e277]
+              - list [ref=e278]:
+                - listitem [ref=e279]:
+                  - link "Menos de 8 GB" [ref=e280]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_NoIndex_True_RAM_*-8GB#applied_filter_id%3DRAM%26applied_filter_name%3DMemoria+RAM%26applied_filter_order%3D10%26applied_value_id%3D%28*-8GB%29%26applied_value_name%3DMenos+de+8+GB%26applied_value_order%3D3%26applied_value_results%3D964%26is_custom%3Dfalse
+                    - generic [ref=e281]: Menos de 8 GB
+                - listitem [ref=e282]:
+                  - link "8 a 11 GB" [ref=e283]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_NoIndex_True_RAM_8GB-12GB#applied_filter_id%3DRAM%26applied_filter_name%3DMemoria+RAM%26applied_filter_order%3D10%26applied_value_id%3D%5B8GB-12GB%29%26applied_value_name%3D8+a+11+GB%26applied_value_order%3D2%26applied_value_results%3D677%26is_custom%3Dfalse
+                    - generic [ref=e284]: 8 a 11 GB
+                - listitem [ref=e285]:
+                  - link "12 GB o más" [ref=e286]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_NoIndex_True_RAM_12GB-*#applied_filter_id%3DRAM%26applied_filter_name%3DMemoria+RAM%26applied_filter_order%3D10%26applied_value_id%3D%5B12GB-*%29%26applied_value_name%3D12+GB+o+m%C3%A1s%26applied_value_order%3D1%26applied_value_results%3D280%26is_custom%3Dfalse
+                    - generic [ref=e287]: 12 GB o más
+                - listitem [ref=e288]:
+                  - generic [ref=e289]:
+                    - textbox "Mínimo" [ref=e293]
+                    - generic [ref=e294]: —
+                    - textbox "Máximo" [ref=e298]
+                    - generic [ref=e299]:
+                      - button "Aplicar" [disabled]:
+                        - img
+            - generic [ref=e300]:
+              - heading "Color" [level=3] [ref=e301]
+              - list [ref=e302]:
+                - listitem [ref=e303]:
+                  - list [ref=e304]:
+                    - listitem [ref=e305]:
+                      - link [ref=e306]:
+                        - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_MAIN*COLOR_2450295_NoIndex_True#applied_filter_id%3DMAIN_COLOR%26applied_filter_name%3DColor%26applied_filter_order%3D11%26applied_value_id%3D2450295%26applied_value_name%3DNegro%26applied_value_order%3D1%26applied_value_results%3D405%26is_custom%3Dfalse
+                    - listitem [ref=e311]:
+                      - link [ref=e312]:
+                        - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_MAIN*COLOR_2450293_NoIndex_True#applied_filter_id%3DMAIN_COLOR%26applied_filter_name%3DColor%26applied_filter_order%3D11%26applied_value_id%3D2450293%26applied_value_name%3DAzul%26applied_value_order%3D2%26applied_value_results%3D243%26is_custom%3Dfalse
+                    - listitem [ref=e317]:
+                      - link [ref=e318]:
+                        - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_MAIN*COLOR_2450308_NoIndex_True#applied_filter_id%3DMAIN_COLOR%26applied_filter_name%3DColor%26applied_filter_order%3D11%26applied_value_id%3D2450308%26applied_value_name%3DBlanco%26applied_value_order%3D3%26applied_value_results%3D194%26is_custom%3Dfalse
+                    - listitem [ref=e323]:
+                      - link [ref=e324]:
+                        - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_MAIN*COLOR_2450294_NoIndex_True#applied_filter_id%3DMAIN_COLOR%26applied_filter_name%3DColor%26applied_filter_order%3D11%26applied_value_id%3D2450294%26applied_value_name%3DGris%26applied_value_order%3D4%26applied_value_results%3D176%26is_custom%3Dfalse
+                    - listitem [ref=e329]:
+                      - link [ref=e330]:
+                        - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_MAIN*COLOR_2450327_NoIndex_True#applied_filter_id%3DMAIN_COLOR%26applied_filter_name%3DColor%26applied_filter_order%3D11%26applied_value_id%3D2450327%26applied_value_name%3DNaranja%26applied_value_order%3D5%26applied_value_results%3D101%26is_custom%3Dfalse
+                    - listitem [ref=e335]:
+                      - link [ref=e336]:
+                        - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_MAIN*COLOR_2450314_NoIndex_True#applied_filter_id%3DMAIN_COLOR%26applied_filter_name%3DColor%26applied_filter_order%3D11%26applied_value_id%3D2450314%26applied_value_name%3DVerde%26applied_value_order%3D6%26applied_value_results%3D87%26is_custom%3Dfalse
+                    - listitem [ref=e341]:
+                      - link [ref=e342]:
+                        - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_MAIN*COLOR_2450311_NoIndex_True#applied_filter_id%3DMAIN_COLOR%26applied_filter_name%3DColor%26applied_filter_order%3D11%26applied_value_id%3D2450311%26applied_value_name%3DVioleta%26applied_value_order%3D7%26applied_value_results%3D84%26is_custom%3Dfalse
+                    - listitem [ref=e347]:
+                      - link [ref=e348]:
+                        - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_MAIN*COLOR_2450289_NoIndex_True#applied_filter_id%3DMAIN_COLOR%26applied_filter_name%3DColor%26applied_filter_order%3D11%26applied_value_id%3D2450289%26applied_value_name%3DDorado%26applied_value_order%3D8%26applied_value_results%3D73%26is_custom%3Dfalse
+                    - listitem [ref=e353]:
+                      - link [ref=e354]:
+                        - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_MAIN*COLOR_2450312_NoIndex_True#applied_filter_id%3DMAIN_COLOR%26applied_filter_name%3DColor%26applied_filter_order%3D11%26applied_value_id%3D2450312%26applied_value_name%3DRosa%26applied_value_order%3D9%26applied_value_results%3D66%26is_custom%3Dfalse
+                    - listitem [ref=e359]:
+                      - link [ref=e360]:
+                        - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_MAIN*COLOR_2450281_NoIndex_True#applied_filter_id%3DMAIN_COLOR%26applied_filter_name%3DColor%26applied_filter_order%3D11%26applied_value_id%3D2450281%26applied_value_name%3DBeige%26applied_value_order%3D10%26applied_value_results%3D52%26is_custom%3Dfalse
+                - listitem [ref=e365]:
+                  - link "Mostrar más Color" [ref=e366]:
+                    - /url: https://listado.mercadolibre.com.pe/iphone_FiltersAvailableSidebar?filter=MAIN_COLOR
+                    - text: Mostrar más
+            - generic [ref=e367]:
+              - heading "Línea" [level=3] [ref=e368]
+              - list [ref=e369]:
+                - listitem [ref=e370]:
+                  - link "iPhone 17" [ref=e371]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/linea-iphone-17/iphone_NoIndex_True#applied_filter_id%3DLINE%26applied_filter_name%3DL%C3%ADnea%26applied_filter_order%3D12%26applied_value_id%3D59610203%26applied_value_name%3DiPhone+17%26applied_value_order%3D8%26applied_value_results%3D429%26is_custom%3Dfalse
+                    - generic [ref=e372]: iPhone 17
+                - listitem [ref=e373]:
+                  - link "iPhone 13" [ref=e374]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/linea-iphone-13/iphone_NoIndex_True#applied_filter_id%3DLINE%26applied_filter_name%3DL%C3%ADnea%26applied_filter_order%3D12%26applied_value_id%3D13834194%26applied_value_name%3DiPhone+13%26applied_value_order%3D4%26applied_value_results%3D268%26is_custom%3Dfalse
+                    - generic [ref=e375]: iPhone 13
+                - listitem [ref=e376]:
+                  - link "iPhone 16" [ref=e377]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone-16/iphone_NoIndex_True#applied_filter_id%3DLINE%26applied_filter_name%3DL%C3%ADnea%26applied_filter_order%3D12%26applied_value_id%3D42068752%26applied_value_name%3DiPhone+16%26applied_value_order%3D7%26applied_value_results%3D244%26is_custom%3Dfalse
+                    - generic [ref=e378]: iPhone 16
+                - listitem [ref=e379]:
+                  - link "iPhone 15" [ref=e380]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone-15/iphone_NoIndex_True#applied_filter_id%3DLINE%26applied_filter_name%3DL%C3%ADnea%26applied_filter_order%3D12%26applied_value_id%3D25320927%26applied_value_name%3DiPhone+15%26applied_value_order%3D6%26applied_value_results%3D237%26is_custom%3Dfalse
+                    - generic [ref=e381]: iPhone 15
+                - listitem [ref=e382]:
+                  - link "iPhone 14" [ref=e383]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/linea-iphone-14/iphone_NoIndex_True#applied_filter_id%3DLINE%26applied_filter_name%3DL%C3%ADnea%26applied_filter_order%3D12%26applied_value_id%3D13876686%26applied_value_name%3DiPhone+14%26applied_value_order%3D5%26applied_value_results%3D237%26is_custom%3Dfalse
+                    - generic [ref=e384]: iPhone 14
+                - listitem [ref=e385]:
+                  - link "iPhone" [ref=e386]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone/iphone_NoIndex_True#applied_filter_id%3DLINE%26applied_filter_name%3DL%C3%ADnea%26applied_filter_order%3D12%26applied_value_id%3D58993%26applied_value_name%3DiPhone%26applied_value_order%3D3%26applied_value_results%3D188%26is_custom%3Dfalse
+                    - generic [ref=e387]: iPhone
+                - listitem [ref=e388]:
+                  - link "iPhone 8" [ref=e389]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/linea-iphone-8/iphone_NoIndex_True#applied_filter_id%3DLINE%26applied_filter_name%3DL%C3%ADnea%26applied_filter_order%3D12%26applied_value_id%3D7092839%26applied_value_name%3DiPhone+8%26applied_value_order%3D11%26applied_value_results%3D10%26is_custom%3Dfalse
+                    - generic [ref=e390]: iPhone 8
+                - listitem [ref=e391]:
+                  - link "iPhone 7" [ref=e392]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/linea-iphone-7/iphone_NoIndex_True#applied_filter_id%3DLINE%26applied_filter_name%3DL%C3%ADnea%26applied_filter_order%3D12%26applied_value_id%3D7364137%26applied_value_name%3DiPhone+7%26applied_value_order%3D10%26applied_value_results%3D6%26is_custom%3Dfalse
+                    - generic [ref=e393]: iPhone 7
+                - listitem [ref=e394]:
+                  - link "Apple" [ref=e395]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/linea-apple/iphone_NoIndex_True#applied_filter_id%3DLINE%26applied_filter_name%3DL%C3%ADnea%26applied_filter_order%3D12%26applied_value_id%3D9863001%26applied_value_name%3DApple%26applied_value_order%3D2%26applied_value_results%3D5%26is_custom%3Dfalse
+                    - generic [ref=e396]: Apple
+                - listitem [ref=e397]:
+                  - link "Mostrar más Línea" [ref=e398]:
+                    - /url: https://listado.mercadolibre.com.pe/iphone_FiltersAvailableSidebar?filter=LINE
+                    - text: Mostrar más
+            - generic [ref=e399]:
+              - heading "Red móvil" [level=3] [ref=e400]
+              - list [ref=e401]:
+                - listitem [ref=e402]:
+                  - link "2G" [ref=e403]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/2g/iphone_NoIndex_True#applied_filter_id%3DMOBILE_NETWORK%26applied_filter_name%3DRed+m%C3%B3vil%26applied_filter_order%3D13%26applied_value_id%3D7472026%26applied_value_name%3D2G%26applied_value_order%3D1%26applied_value_results%3D1%26is_custom%3Dfalse
+                    - generic [ref=e404]: 2G
+                - listitem [ref=e405]:
+                  - link "3G" [ref=e406]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/red-3g/iphone_NoIndex_True#applied_filter_id%3DMOBILE_NETWORK%26applied_filter_name%3DRed+m%C3%B3vil%26applied_filter_order%3D13%26applied_value_id%3D367874%26applied_value_name%3D3G%26applied_value_order%3D2%26applied_value_results%3D2%26is_custom%3Dfalse
+                    - generic [ref=e407]: 3G
+                - listitem [ref=e408]:
+                  - link "4G" [ref=e409]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/red-4g/iphone_NoIndex_True#applied_filter_id%3DMOBILE_NETWORK%26applied_filter_name%3DRed+m%C3%B3vil%26applied_filter_order%3D13%26applied_value_id%3D9133368%26applied_value_name%3D4G%26applied_value_order%3D3%26applied_value_results%3D6%26is_custom%3Dfalse
+                    - generic [ref=e410]: 4G
+                - listitem [ref=e411]:
+                  - link "5G" [ref=e412]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/5g/iphone_NoIndex_True#applied_filter_id%3DMOBILE_NETWORK%26applied_filter_name%3DRed+m%C3%B3vil%26applied_filter_order%3D13%26applied_value_id%3D7472027%26applied_value_name%3D5G%26applied_value_order%3D4%26applied_value_results%3D1729%26is_custom%3Dfalse
+                    - generic [ref=e413]: 5G
+                - listitem [ref=e414]:
+                  - link "4G/5G" [ref=e415]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/4g-5g/iphone_NoIndex_True#applied_filter_id%3DMOBILE_NETWORK%26applied_filter_name%3DRed+m%C3%B3vil%26applied_filter_order%3D13%26applied_value_id%3D37449572%26applied_value_name%3D4G%2F5G%26applied_value_order%3D5%26applied_value_results%3D8%26is_custom%3Dfalse
+                    - generic [ref=e416]: 4G/5G
+                - listitem [ref=e417]:
+                  - link "4G/LTE" [ref=e418]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/4g-lte/iphone_NoIndex_True#applied_filter_id%3DMOBILE_NETWORK%26applied_filter_name%3DRed+m%C3%B3vil%26applied_filter_order%3D13%26applied_value_id%3D367876%26applied_value_name%3D4G%2FLTE%26applied_value_order%3D6%26applied_value_results%3D117%26is_custom%3Dfalse
+                    - generic [ref=e419]: 4G/LTE
+            - generic [ref=e420]:
+              - heading "Compañía telefónica" [level=3] [ref=e421]
+              - list [ref=e422]:
+                - listitem [ref=e423]:
+                  - link "Liberado" [ref=e424]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/liberado/iphone_NoIndex_True#applied_filter_id%3DCARRIER%26applied_filter_name%3DCompa%C3%B1%C3%ADa+telef%C3%B3nica%26applied_filter_order%3D14%26applied_value_id%3D298335%26applied_value_name%3DLiberado%26applied_value_order%3D4%26applied_value_results%3D1891%26is_custom%3Dfalse
+                    - generic [ref=e425]: Liberado
+                - listitem [ref=e426]:
+                  - link "Claro" [ref=e427]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/claro/iphone_NoIndex_True#applied_filter_id%3DCARRIER%26applied_filter_name%3DCompa%C3%B1%C3%ADa+telef%C3%B3nica%26applied_filter_order%3D14%26applied_value_id%3D298333%26applied_value_name%3DClaro%26applied_value_order%3D2%26applied_value_results%3D14%26is_custom%3Dfalse
+                    - generic [ref=e428]: Claro
+                - listitem [ref=e429]:
+                  - link "Entel" [ref=e430]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/entel/iphone_NoIndex_True#applied_filter_id%3DCARRIER%26applied_filter_name%3DCompa%C3%B1%C3%ADa+telef%C3%B3nica%26applied_filter_order%3D14%26applied_value_id%3D7294495%26applied_value_name%3DEntel%26applied_value_order%3D3%26applied_value_results%3D6%26is_custom%3Dfalse
+                    - generic [ref=e431]: Entel
+                - listitem [ref=e432]:
+                  - link "Movistar" [ref=e433]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/movistar/iphone_NoIndex_True#applied_filter_id%3DCARRIER%26applied_filter_name%3DCompa%C3%B1%C3%ADa+telef%C3%B3nica%26applied_filter_order%3D14%26applied_value_id%3D303170%26applied_value_name%3DMovistar%26applied_value_order%3D5%26applied_value_results%3D5%26is_custom%3Dfalse
+                    - generic [ref=e434]: Movistar
+                - listitem [ref=e435]:
+                  - link "Virgin Mobile" [ref=e436]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/virgin-mobile/iphone_NoIndex_True#applied_filter_id%3DCARRIER%26applied_filter_name%3DCompa%C3%B1%C3%ADa+telef%C3%B3nica%26applied_filter_order%3D14%26applied_value_id%3D7294494%26applied_value_name%3DVirgin+Mobile%26applied_value_order%3D6%26applied_value_results%3D2%26is_custom%3Dfalse
+                    - generic [ref=e437]: Virgin Mobile
+                - listitem [ref=e438]:
+                  - link "Bitel" [ref=e439]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/bitel/iphone_NoIndex_True#applied_filter_id%3DCARRIER%26applied_filter_name%3DCompa%C3%B1%C3%ADa+telef%C3%B3nica%26applied_filter_order%3D14%26applied_value_id%3D7294502%26applied_value_name%3DBitel%26applied_value_order%3D1%26applied_value_results%3D1%26is_custom%3Dfalse
+                    - generic [ref=e440]: Bitel
+            - generic [ref=e441]:
+              - heading "Resolución de la cámara trasera principal" [level=3] [ref=e442]
+              - list [ref=e443]:
+                - listitem [ref=e444]:
+                  - link "48 Mpx o menos" [ref=e445]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_MAIN*REAR*CAMERA*RESOLUTION_*-48Mpx_NoIndex_True#applied_filter_id%3DMAIN_REAR_CAMERA_RESOLUTION%26applied_filter_name%3DResoluci%C3%B3n+de+la+c%C3%A1mara+trasera+principal%26applied_filter_order%3D15%26applied_value_id%3D%28*-48Mpx%29%26applied_value_name%3D48+Mpx+o+menos%26applied_value_order%3D1%26applied_value_results%3D644%26is_custom%3Dfalse
+                    - generic [ref=e446]: 48 Mpx o menos
+                - listitem [ref=e447]:
+                  - link "48 Mpx o más" [ref=e448]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_MAIN*REAR*CAMERA*RESOLUTION_48Mpx-*_NoIndex_True#applied_filter_id%3DMAIN_REAR_CAMERA_RESOLUTION%26applied_filter_name%3DResoluci%C3%B3n+de+la+c%C3%A1mara+trasera+principal%26applied_filter_order%3D15%26applied_value_id%3D%5B48Mpx-*%29%26applied_value_name%3D48+Mpx+o+m%C3%A1s%26applied_value_order%3D2%26applied_value_results%3D875%26is_custom%3Dfalse
+                    - generic [ref=e449]: 48 Mpx o más
+                - listitem [ref=e450]:
+                  - generic [ref=e451]:
+                    - textbox "Mínimo" [ref=e455]
+                    - generic [ref=e456]: —
+                    - textbox "Máximo" [ref=e460]
+                    - generic [ref=e461]:
+                      - button "Aplicar" [disabled]:
+                        - img
+            - generic [ref=e462]:
+              - heading "Tamaño de la pantalla" [level=3] [ref=e463]
+              - list [ref=e464]:
+                - listitem [ref=e465]:
+                  - link "Menos de 6,3" [ref=e466]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_DISPLAY*SIZE_*-6.3%22_NoIndex_True#applied_filter_id%3DDISPLAY_SIZE%26applied_filter_name%3DTama%C3%B1o+de+la+pantalla%26applied_filter_order%3D16%26applied_value_id%3D%28*-6.3%22%29%26applied_value_name%3DMenos+de+6%2C3+%22%26applied_value_order%3D4%26applied_value_results%3D862%26is_custom%3Dfalse
+                    - generic [ref=e467]: Menos de 6,3 "
+                - listitem [ref=e468]:
+                  - link "6,3 a 6,4" [ref=e469]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_DISPLAY*SIZE_6.3%22-6.5%22_NoIndex_True#applied_filter_id%3DDISPLAY_SIZE%26applied_filter_name%3DTama%C3%B1o+de+la+pantalla%26applied_filter_order%3D16%26applied_value_id%3D%5B6.3%22-6.5%22%29%26applied_value_name%3D6%2C3+a+6%2C4+%22%26applied_value_order%3D1%26applied_value_results%3D266%26is_custom%3Dfalse
+                    - generic [ref=e470]: 6,3 a 6,4 "
+                - listitem [ref=e471]:
+                  - link "6,5 a 6,8" [ref=e472]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_DISPLAY*SIZE_6.5%22-6.9%22_NoIndex_True#applied_filter_id%3DDISPLAY_SIZE%26applied_filter_name%3DTama%C3%B1o+de+la+pantalla%26applied_filter_order%3D16%26applied_value_id%3D%5B6.5%22-6.9%22%29%26applied_value_name%3D6%2C5+a+6%2C8+%22%26applied_value_order%3D2%26applied_value_results%3D290%26is_custom%3Dfalse
+                    - generic [ref=e473]: 6,5 a 6,8 "
+                - listitem [ref=e474]:
+                  - link "6,9 o más" [ref=e475]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_DISPLAY*SIZE_6.9%22-*_NoIndex_True#applied_filter_id%3DDISPLAY_SIZE%26applied_filter_name%3DTama%C3%B1o+de+la+pantalla%26applied_filter_order%3D16%26applied_value_id%3D%5B6.9%22-*%29%26applied_value_name%3D6%2C9+%22+o+m%C3%A1s%26applied_value_order%3D3%26applied_value_results%3D251%26is_custom%3Dfalse
+                    - generic [ref=e476]: 6,9 " o más
+                - listitem [ref=e477]:
+                  - generic [ref=e478]:
+                    - textbox "Mínimo" [ref=e482]
+                    - generic [ref=e483]: —
+                    - textbox "Máximo" [ref=e487]
+                    - generic [ref=e488]:
+                      - button "Aplicar" [disabled]:
+                        - img
+            - generic [ref=e489]:
+              - heading "Nombre del sistema operativo" [level=3] [ref=e490]
+              - list [ref=e491]:
+                - listitem [ref=e492]:
+                  - link "iOS" [ref=e493]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/ios/iphone_NoIndex_True#applied_filter_id%3DOPERATING_SYSTEM_NAME%26applied_filter_name%3DNombre+del+sistema+operativo%26applied_filter_order%3D17%26applied_value_id%3D7404961%26applied_value_name%3DiOS%26applied_value_order%3D2%26applied_value_results%3D1831%26is_custom%3Dfalse
+                    - generic [ref=e494]: iOS
+                - listitem [ref=e495]:
+                  - link "Android" [ref=e496]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/android/iphone_NoIndex_True#applied_filter_id%3DOPERATING_SYSTEM_NAME%26applied_filter_name%3DNombre+del+sistema+operativo%26applied_filter_order%3D17%26applied_value_id%3D7403813%26applied_value_name%3DAndroid%26applied_value_order%3D1%26applied_value_results%3D2%26is_custom%3Dfalse
+                    - generic [ref=e497]: Android
+            - generic [ref=e498]:
+              - heading "Resolución de la cámara frontal principal" [level=3] [ref=e499]
+              - list [ref=e500]:
+                - listitem [ref=e501]:
+                  - link "18 Mpx o menos" [ref=e502]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_MAIN*FRONT*CAMERA*RESOLUTION_*-18Mpx_NoIndex_True#applied_filter_id%3DMAIN_FRONT_CAMERA_RESOLUTION%26applied_filter_name%3DResoluci%C3%B3n+de+la+c%C3%A1mara+frontal+principal%26applied_filter_order%3D18%26applied_value_id%3D%28*-18Mpx%29%26applied_value_name%3D18+Mpx+o+menos%26applied_value_order%3D2%26applied_value_results%3D1122%26is_custom%3Dfalse
+                    - generic [ref=e503]: 18 Mpx o menos
+                - listitem [ref=e504]:
+                  - link "18 a 47 Mpx" [ref=e505]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_MAIN*FRONT*CAMERA*RESOLUTION_18Mpx-48Mpx_NoIndex_True#applied_filter_id%3DMAIN_FRONT_CAMERA_RESOLUTION%26applied_filter_name%3DResoluci%C3%B3n+de+la+c%C3%A1mara+frontal+principal%26applied_filter_order%3D18%26applied_value_id%3D%5B18Mpx-48Mpx%29%26applied_value_name%3D18+a+47+Mpx%26applied_value_order%3D1%26applied_value_results%3D292%26is_custom%3Dfalse
+                    - generic [ref=e506]: 18 a 47 Mpx
+                - listitem [ref=e507]:
+                  - link "48 Mpx o más" [ref=e508]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_MAIN*FRONT*CAMERA*RESOLUTION_48Mpx-*_NoIndex_True#applied_filter_id%3DMAIN_FRONT_CAMERA_RESOLUTION%26applied_filter_name%3DResoluci%C3%B3n+de+la+c%C3%A1mara+frontal+principal%26applied_filter_order%3D18%26applied_value_id%3D%5B48Mpx-*%29%26applied_value_name%3D48+Mpx+o+m%C3%A1s%26applied_value_order%3D3%26applied_value_results%3D71%26is_custom%3Dfalse
+                    - generic [ref=e509]: 48 Mpx o más
+                - listitem [ref=e510]:
+                  - generic [ref=e511]:
+                    - textbox "Mínimo" [ref=e515]
+                    - generic [ref=e516]: —
+                    - textbox "Máximo" [ref=e520]
+                    - generic [ref=e521]:
+                      - button "Aplicar" [disabled]:
+                        - img
+            - generic [ref=e522]:
+              - heading "Wi-Fi" [level=3] [ref=e523]
+              - list [ref=e524]:
+                - listitem [ref=e525]:
+                  - link "Con Wi-Fi" [ref=e526]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_NoIndex_True_WITH*WIFI_242085#applied_filter_id%3DWITH_WIFI%26applied_filter_name%3DWi-Fi%26applied_filter_order%3D19%26applied_value_id%3D242085%26applied_value_name%3DCon+Wi-Fi%26applied_value_order%3D1%26applied_value_results%3D1641%26is_custom%3Dfalse
+                    - generic [ref=e527]: Con Wi-Fi
+            - generic [ref=e528]:
+              - heading "Otras características" [level=3] [ref=e529]
+              - list [ref=e530]:
+                - listitem [ref=e531]:
+                  - link "Es Dual SIM" [ref=e532]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/es-dual-sim/iphone_NoIndex_True#applied_filter_id%3DIS_DUAL_SIM%26applied_filter_name%3DOtras+caracter%C3%ADsticas%26applied_filter_order%3D19%26applied_value_id%3D242085%26applied_value_name%3DEs+Dual+SIM%26applied_value_order%3D21%26applied_value_results%3D1256%26is_custom%3Dfalse
+                    - generic [ref=e533]: Es Dual SIM
+                - listitem [ref=e534]:
+                  - link "Es resistente al polvo" [ref=e535]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/es-resistente-al-polvo/iphone_NoIndex_True#applied_filter_id%3DIS_DUST_RESISTANT%26applied_filter_name%3DOtras+caracter%C3%ADsticas%26applied_filter_order%3D19%26applied_value_id%3D242085%26applied_value_name%3DEs+resistente+al+polvo%26applied_value_order%3D23%26applied_value_results%3D1560%26is_custom%3Dfalse
+                    - generic [ref=e536]: Es resistente al polvo
+                - listitem [ref=e537]:
+                  - link "Es resistente al agua" [ref=e538]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/es-resistente-al-agua/iphone_NoIndex_True#applied_filter_id%3DIS_WATER_RESISTANT%26applied_filter_name%3DOtras+caracter%C3%ADsticas%26applied_filter_order%3D19%26applied_value_id%3D242085%26applied_value_name%3DEs+resistente+al+agua%26applied_value_order%3D22%26applied_value_results%3D1237%26is_custom%3Dfalse
+                    - generic [ref=e539]: Es resistente al agua
+                - listitem [ref=e540]:
+                  - link "Con conector jack 3.5 mm" [ref=e541]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/con-conector-jack-35-mm/iphone_NoIndex_True#applied_filter_id%3DWITH_3_5_MM_JACK_CONNECTOR%26applied_filter_name%3DOtras+caracter%C3%ADsticas%26applied_filter_order%3D19%26applied_value_id%3D242085%26applied_value_name%3DCon+conector+jack+3.5+mm%26applied_value_order%3D8%26applied_value_results%3D17%26is_custom%3Dfalse
+                    - generic [ref=e542]: Con conector jack 3.5 mm
+                - listitem [ref=e543]:
+                  - link "Con acelerómetro" [ref=e544]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_NoIndex_True_WITH*ACCELEROMETER_242085#applied_filter_id%3DWITH_ACCELEROMETER%26applied_filter_name%3DOtras+caracter%C3%ADsticas%26applied_filter_order%3D19%26applied_value_id%3D242085%26applied_value_name%3DCon+aceler%C3%B3metro%26applied_value_order%3D0%26applied_value_results%3D1568%26is_custom%3Dfalse
+                    - generic [ref=e545]: Con acelerómetro
+                - listitem [ref=e546]:
+                  - link "Con barómetro" [ref=e547]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_NoIndex_True_WITH*BAROMETER_242085#applied_filter_id%3DWITH_BAROMETER%26applied_filter_name%3DOtras+caracter%C3%ADsticas%26applied_filter_order%3D19%26applied_value_id%3D242085%26applied_value_name%3DCon+bar%C3%B3metro%26applied_value_order%3D1%26applied_value_results%3D1524%26is_custom%3Dfalse
+                    - generic [ref=e548]: Con barómetro
+                - listitem [ref=e549]:
+                  - link "Con Bluetooth" [ref=e550]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_NoIndex_True_WITH*BLUETOOTH_242085#applied_filter_id%3DWITH_BLUETOOTH%26applied_filter_name%3DOtras+caracter%C3%ADsticas%26applied_filter_order%3D19%26applied_value_id%3D242085%26applied_value_name%3DCon+Bluetooth%26applied_value_order%3D3%26applied_value_results%3D1643%26is_custom%3Dfalse
+                    - generic [ref=e551]: Con Bluetooth
+                - listitem [ref=e552]:
+                  - link "Con cámara" [ref=e553]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_NoIndex_True_WITH*CAMERA_242085#applied_filter_id%3DWITH_CAMERA%26applied_filter_name%3DOtras+caracter%C3%ADsticas%26applied_filter_order%3D19%26applied_value_id%3D242085%26applied_value_name%3DCon+c%C3%A1mara%26applied_value_order%3D10%26applied_value_results%3D1642%26is_custom%3Dfalse
+                    - generic [ref=e554]: Con cámara
+                - listitem [ref=e555]:
+                  - link "Con brújula" [ref=e556]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_NoIndex_True_WITH*COMPASS_242085#applied_filter_id%3DWITH_COMPASS%26applied_filter_name%3DOtras+caracter%C3%ADsticas%26applied_filter_order%3D19%26applied_value_id%3D242085%26applied_value_name%3DCon+br%C3%BAjula%26applied_value_order%3D5%26applied_value_results%3D1551%26is_custom%3Dfalse
+                    - generic [ref=e557]: Con brújula
+                - listitem [ref=e558]:
+                  - link "Mostrar más Otras características" [ref=e559]:
+                    - /url: https://listado.mercadolibre.com.pe/iphone_FiltersAvailableSidebar?filter=group_1
+                    - text: Mostrar más
+            - generic [ref=e560]:
+              - heading "Retiro gratis" [level=3] [ref=e561]
+              - list [ref=e562]:
+                - listitem [ref=e563]:
+                  - link "Lima Metropolitana" [ref=e564]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_NoIndex_True_pickup*state_PE-LMA#applied_filter_id%3Dpickup_state%26applied_filter_name%3DRetiro+gratis%26applied_filter_order%3D21%26applied_value_id%3DPE-LMA%26applied_value_name%3DLima+Metropolitana%26applied_value_order%3D12%26applied_value_results%3D898%26is_custom%3Dfalse
+                    - generic [ref=e565]: Lima Metropolitana
+                - listitem [ref=e566]:
+                  - link "Arequipa" [ref=e567]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_NoIndex_True_pickup*state_PE-ARE#applied_filter_id%3Dpickup_state%26applied_filter_name%3DRetiro+gratis%26applied_filter_order%3D21%26applied_value_id%3DPE-ARE%26applied_value_name%3DArequipa%26applied_value_order%3D3%26applied_value_results%3D33%26is_custom%3Dfalse
+                    - generic [ref=e568]: Arequipa
+                - listitem [ref=e569]:
+                  - link "La Libertad" [ref=e570]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_NoIndex_True_pickup*state_PE-LAL#applied_filter_id%3Dpickup_state%26applied_filter_name%3DRetiro+gratis%26applied_filter_order%3D21%26applied_value_id%3DPE-LAL%26applied_value_name%3DLa+Libertad%26applied_value_order%3D10%26applied_value_results%3D25%26is_custom%3Dfalse
+                    - generic [ref=e571]: La Libertad
+                - listitem [ref=e572]:
+                  - link "Ica" [ref=e573]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_NoIndex_True_pickup*state_PE-ICA#applied_filter_id%3Dpickup_state%26applied_filter_name%3DRetiro+gratis%26applied_filter_order%3D21%26applied_value_id%3DPE-ICA%26applied_value_name%3DIca%26applied_value_order%3D8%26applied_value_results%3D19%26is_custom%3Dfalse
+                    - generic [ref=e574]: Ica
+                - listitem [ref=e575]:
+                  - link "Lambayeque" [ref=e576]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_NoIndex_True_pickup*state_PE-LAM#applied_filter_id%3Dpickup_state%26applied_filter_name%3DRetiro+gratis%26applied_filter_order%3D21%26applied_value_id%3DPE-LAM%26applied_value_name%3DLambayeque%26applied_value_order%3D11%26applied_value_results%3D19%26is_custom%3Dfalse
+                    - generic [ref=e577]: Lambayeque
+                - listitem [ref=e578]:
+                  - link "Cusco" [ref=e579]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_NoIndex_True_pickup*state_PE-CUS#applied_filter_id%3Dpickup_state%26applied_filter_name%3DRetiro+gratis%26applied_filter_order%3D21%26applied_value_id%3DPE-CUS%26applied_value_name%3DCusco%26applied_value_order%3D6%26applied_value_results%3D9%26is_custom%3Dfalse
+                    - generic [ref=e580]: Cusco
+                - listitem [ref=e581]:
+                  - link "Lima Provincias" [ref=e582]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_NoIndex_True_pickup*state_PE-LIM#applied_filter_id%3Dpickup_state%26applied_filter_name%3DRetiro+gratis%26applied_filter_order%3D21%26applied_value_id%3DPE-LIM%26applied_value_name%3DLima+Provincias%26applied_value_order%3D13%26applied_value_results%3D9%26is_custom%3Dfalse
+                    - generic [ref=e583]: Lima Provincias
+                - listitem [ref=e584]:
+                  - link "Piura" [ref=e585]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_NoIndex_True_pickup*state_PE-PIU#applied_filter_id%3Dpickup_state%26applied_filter_name%3DRetiro+gratis%26applied_filter_order%3D21%26applied_value_id%3DPE-PIU%26applied_value_name%3DPiura%26applied_value_order%3D16%26applied_value_results%3D8%26is_custom%3Dfalse
+                    - generic [ref=e586]: Piura
+                - listitem [ref=e587]:
+                  - link "Junin" [ref=e588]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_NoIndex_True_pickup*state_PE-JUN#applied_filter_id%3Dpickup_state%26applied_filter_name%3DRetiro+gratis%26applied_filter_order%3D21%26applied_value_id%3DPE-JUN%26applied_value_name%3DJunin%26applied_value_order%3D9%26applied_value_results%3D7%26is_custom%3Dfalse
+                    - generic [ref=e589]: Junin
+                - listitem [ref=e590]:
+                  - link "Mostrar más Retiro gratis" [ref=e591]:
+                    - /url: https://listado.mercadolibre.com.pe/iphone_FiltersAvailableSidebar?filter=pickup_state
+                    - text: Mostrar más
+            - generic [ref=e592]:
+              - heading "Detalles de la publicación" [level=3] [ref=e593]
+              - list [ref=e594]:
+                - listitem [ref=e595]:
+                  - link "Mejores vendedores" [ref=e596]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_BestSellers_YES_NoIndex_True#applied_filter_id%3Dpower_seller%26applied_filter_name%3DFiltro+por+calidad+de+vendedores%26applied_filter_order%3D1%26applied_value_id%3Dyes%26applied_value_name%3DMejores+vendedores%26applied_value_order%3D1%26applied_value_results%3D240%26is_custom%3Dfalse
+                    - generic [ref=e597]: Mejores vendedores
+                - listitem [ref=e598]:
+                  - link "Cuotas sin interés" [ref=e599]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_Installments_NoInterest_NoIndex_True#applied_filter_id%3Dinstallments%26applied_filter_name%3DPago%26applied_filter_order%3D2%26applied_value_id%3Dno_interest%26applied_value_name%3DCuotas+sin+inter%C3%A9s%26applied_value_order%3D1%26applied_value_results%3D656%26is_custom%3Dfalse
+                    - generic [ref=e600]: Cuotas sin interés
+                - listitem [ref=e601]:
+                  - link "En cuotas" [ref=e602]:
+                    - /url: https://listado.mercadolibre.com.pe/celulares-telefonos/celulares-smartphones/apple/iphone_Installments_YES_NoIndex_True#applied_filter_id%3Dinstallments%26applied_filter_name%3DPago%26applied_filter_order%3D2%26applied_value_id%3Dyes%26applied_value_name%3DEn+cuotas%26applied_value_order%3D2%26applied_value_results%3D1971%26is_custom%3Dfalse
+                    - generic [ref=e603]: En cuotas
+            - generic [ref=e604]:
+              - heading "Otras personas buscaron" [level=3] [ref=e605]
+              - list [ref=e606]:
+                - listitem [ref=e607]:
+                  - link "iphone se 256 gb" [ref=e608]:
+                    - /url: https://listado.mercadolibre.com.pe/iphone-se-256-gb#D[R:iphone,P:1,Q:5]
+                    - generic [ref=e609]: iphone se 256 gb
+                - listitem [ref=e610]:
+                  - link "iphone cuotas" [ref=e611]:
+                    - /url: https://listado.mercadolibre.com.pe/iphone-cuotas#D[R:iphone,P:2,Q:5]
+                    - generic [ref=e612]: iphone cuotas
+                - listitem [ref=e613]:
+                  - link "iphone segunda" [ref=e614]:
+                    - /url: https://listado.mercadolibre.com.pe/iphone-segunda#D[R:iphone,P:3,Q:5]
+                    - generic [ref=e615]: iphone segunda
+                - listitem [ref=e616]:
+                  - link "iphone en oferta" [ref=e617]:
+                    - /url: https://listado.mercadolibre.com.pe/iphone-en-oferta#D[R:iphone,P:4,Q:5]
+                    - generic [ref=e618]: iphone en oferta
+                - listitem [ref=e619]:
+                  - link "iphone azul" [ref=e620]:
+                    - /url: https://listado.mercadolibre.com.pe/iphone-azul#D[R:iphone,P:5,Q:5]
+                    - generic [ref=e621]: iphone azul
+        - generic [ref=e622]:
+          - generic [ref=e623]:
+            - heading "Resultados" [level=2] [ref=e624]
+            - generic [ref=e627]:
+              - generic [ref=e628]: Ordenar por
+              - combobox "Más relevantes" [ref=e632] [cursor=pointer]:
+                - generic [ref=e633]: Más relevantes
+                - img [ref=e635]
+          - list [ref=e637]:
+            - listitem [ref=e638]:
+              - generic [ref=e639]:
+                - heading "¿Quieres ir a la tienda Apple?" [level=2] [ref=e640]
+                - generic [ref=e641]:
+                  - generic [ref=e642]:
+                    - link [ref=e643]:
+                      - /url: https://www.mercadolibre.com.pe/tienda/apple#origin=search_intervention&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef
+                      - generic [ref=e644]: Ir a la tienda
+                      - img [ref=e647]
+                    - generic [ref=e649]:
+                      - generic [ref=e650]: Apple
+                      - img "Tienda oficial" [ref=e651]
+                  - generic [ref=e653]:
+                    - generic [ref=e654]:
+                      - generic [ref=e655]: +100 Productos
+                      - generic [ref=e657]: +10mil Ventas
+                    - generic [ref=e658]:
+                      - button "Seguir" [ref=e660] [cursor=pointer]:
+                        - generic [ref=e662]: Seguir
+                      - link "Ir a la tienda" [ref=e663] [cursor=pointer]:
+                        - /url: https://www.mercadolibre.com.pe/tienda/apple#origin=search_intervention&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef
+                        - generic [ref=e665]: Ir a la tienda
+            - listitem [ref=e666]:
+              - generic [ref=e668]:
+                - generic [ref=e669]:
+                  - img [ref=e671]
+                  - generic: APPLE TIENDA OFICIAL
+                - generic [ref=e672]:
+                  - heading "Apple iPhone 17e (256 Gb) - Negro - Distribuidor Autorizado" [level=3] [ref=e673]:
+                    - link "Apple iPhone 17e (256 Gb) - Negro - Distribuidor Autorizado" [ref=e674]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17e-256-gb-negro-distribuidor-autorizado/p/MPE1066130044#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=1&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1082475524&sid=search
+                  - generic [ref=e675]:
+                    - text: Apple
+                    - img "Tienda oficial" [ref=e676]
+                  - generic [ref=e678]:
+                    - 'img "Antes: 3199 soles" [ref=e679]':
+                      - generic [ref=e680]: S/
+                      - generic [ref=e681]: "3.199"
+                    - generic [ref=e682]:
+                      - 'img "Ahora: 2899 soles" [ref=e683]':
+                        - generic [ref=e684]: S/
+                        - generic [ref=e685]: "2.899"
+                      - generic [ref=e686]: 9% OFF
+                    - generic [ref=e687]:
+                      - text: 12 cuotas de
+                      - img "241 soles con 58 céntimos" [ref=e688]:
+                        - generic [ref=e690]: S/
+                        - generic [ref=e691]: "241"
+                        - generic [ref=e692]: ","
+                        - generic [ref=e693]: "58"
+                      - text: sin interés
+                  - generic [ref=e696]:
+                    - img [ref=e697]
+                    - text: Cupón
+                    - img "100 soles" [ref=e699]:
+                      - generic [ref=e701]: S/
+                      - generic [ref=e702]: "100"
+                    - text: "OFF"
+                  - generic [ref=e705]:
+                    - text: Llega gratis mañana
+                    - img "Enviado por FULL" [ref=e706]
+                - switch "Favorito" [ref=e709] [cursor=pointer]:
+                  - img [ref=e710]
+            - listitem [ref=e712]:
+              - generic [ref=e714]:
+                - img [ref=e717]
+                - generic [ref=e718]:
+                  - heading "Apple iPhone 17 (256 GB) - Azul neblina - Sólo eSIM" [level=3] [ref=e719]:
+                    - link "Apple iPhone 17 (256 GB) - Azul neblina - Sólo eSIM" [ref=e720]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-256-gb-azul-neblina-solo-esim/p/MPE54107040#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=2&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1025651518&sid=search
+                  - generic [ref=e721]:
+                    - img [ref=e722]
+                    - text: "4.8"
+                  - generic [ref=e724]:
+                    - 'img "Antes: 4599 soles" [ref=e725]':
+                      - generic [ref=e726]: S/
+                      - generic [ref=e727]: "4.599"
+                    - generic [ref=e728]:
+                      - 'img "Ahora: 3096 soles" [ref=e729]':
+                        - generic [ref=e730]: S/
+                        - generic [ref=e731]: "3.096"
+                      - generic [ref=e732]: 32% OFF
+                    - generic [ref=e733]:
+                      - text: 6 cuotas de
+                      - img "516 soles con 01 céntimo" [ref=e734]:
+                        - generic [ref=e736]: S/
+                        - generic [ref=e737]: "516"
+                        - generic [ref=e738]: ","
+                        - generic [ref=e739]: "01"
+                      - text: sin interés
+                  - generic [ref=e742]:
+                    - img [ref=e743]
+                    - text: Cupón
+                    - img "100 soles" [ref=e745]:
+                      - generic [ref=e747]: S/
+                      - generic [ref=e748]: "100"
+                    - text: "OFF"
+                  - generic [ref=e751]: Llega gratis hoy
+                  - generic [ref=e752]:
+                    - generic [ref=e753] [cursor=pointer]: Otra opción de compra
+                    - 'link "Antes: 8000 soles Ahora: 3365 soles 57% OFF 12 cuotas de 280 soles con 42 céntimos sin interés" [ref=e754]':
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-256-gb-azul-neblina-solo-esim/p/MPE54107040?offer_type=BEST_INSTALLMENTS#wid=MPE1082244360&sid=search
+                      - generic [ref=e755]:
+                        - 'img "Antes: 8000 soles" [ref=e756]':
+                          - generic [ref=e757]: S/
+                          - generic [ref=e758]: "8.000"
+                        - generic [ref=e759]:
+                          - 'img "Ahora: 3365 soles" [ref=e760]':
+                            - generic [ref=e761]: S/
+                            - generic [ref=e762]: "3.365"
+                          - generic [ref=e763]: 57% OFF
+                        - generic [ref=e764]:
+                          - text: 12 cuotas de
+                          - img "280 soles con 42 céntimos" [ref=e765]:
+                            - generic [ref=e767]: S/
+                            - generic [ref=e768]: "280"
+                            - generic [ref=e769]: ","
+                            - generic [ref=e770]: "42"
+                          - text: sin interés
+                - switch "Favorito" [ref=e772] [cursor=pointer]:
+                  - img [ref=e773]
+            - listitem [ref=e775]:
+              - generic [ref=e777]:
+                - img [ref=e780]
+                - generic [ref=e781]:
+                  - heading "Apple iPhone 17 Pro Max (256 GB) - Color plata" [level=3] [ref=e782]:
+                    - link "Apple iPhone 17 Pro Max (256 GB) - Color plata" [ref=e783]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-pro-max-256-gb-color-plata/p/MPE55308605#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=3&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE887214606&sid=search
+                  - generic [ref=e784]:
+                    - img [ref=e785]
+                    - text: "4.8"
+                  - generic [ref=e787]:
+                    - 'img "Antes: 7000 soles" [ref=e788]':
+                      - generic [ref=e789]: S/
+                      - generic [ref=e790]: "7.000"
+                    - generic [ref=e791]:
+                      - 'img "Ahora: 5035 soles" [ref=e792]':
+                        - generic [ref=e793]: S/
+                        - generic [ref=e794]: "5.035"
+                      - generic [ref=e795]: 28% OFF
+                    - generic [ref=e796]:
+                      - text: 6 cuotas de
+                      - img "839 soles con 17 céntimos" [ref=e797]:
+                        - generic [ref=e799]: S/
+                        - generic [ref=e800]: "839"
+                        - generic [ref=e801]: ","
+                        - generic [ref=e802]: "17"
+                      - text: sin interés
+                  - generic [ref=e805]:
+                    - img [ref=e806]
+                    - text: Cupón
+                    - img "100 soles" [ref=e808]:
+                      - generic [ref=e810]: S/
+                      - generic [ref=e811]: "100"
+                    - text: "OFF"
+                  - generic [ref=e814]: Llega gratis hoy
+                  - generic [ref=e815]:
+                    - generic [ref=e816] [cursor=pointer]: Otra opción de compra
+                    - link "5250 soles 12 cuotas de 437 soles con 50 céntimos sin interés" [ref=e817]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-pro-max-256-gb-color-plata/p/MPE55308605?offer_type=BEST_INSTALLMENTS#wid=MPE935756162&sid=search
+                      - generic [ref=e818]:
+                        - img "5250 soles" [ref=e820]:
+                          - generic [ref=e821]: S/
+                          - generic [ref=e822]: "5.250"
+                        - generic [ref=e823]:
+                          - text: 12 cuotas de
+                          - img "437 soles con 50 céntimos" [ref=e824]:
+                            - generic [ref=e826]: S/
+                            - generic [ref=e827]: "437"
+                            - generic [ref=e828]: ","
+                            - generic [ref=e829]: "50"
+                          - text: sin interés
+                - switch "Favorito" [ref=e831] [cursor=pointer]:
+                  - img [ref=e832]
+            - listitem [ref=e834]:
+              - generic [ref=e836]:
+                - img [ref=e839]
+                - generic [ref=e840]:
+                  - heading "Apple iPhone 17 (256 GB) - Lavanda" [level=3] [ref=e841]:
+                    - link "Apple iPhone 17 (256 GB) - Lavanda" [ref=e842]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-256-gb-lavanda/p/MPE55308835#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=4&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1070817980&sid=search
+                  - generic [ref=e843]:
+                    - img [ref=e844]
+                    - text: "4.8"
+                  - generic [ref=e846]:
+                    - img "3139 soles" [ref=e848]:
+                      - generic [ref=e849]: S/
+                      - generic [ref=e850]: "3.139"
+                    - generic [ref=e851]:
+                      - text: 6 cuotas de
+                      - img "523 soles con 21 céntimos" [ref=e852]:
+                        - generic [ref=e854]: S/
+                        - generic [ref=e855]: "523"
+                        - generic [ref=e856]: ","
+                        - generic [ref=e857]: "21"
+                      - text: sin interés
+                  - generic [ref=e860]:
+                    - img [ref=e861]
+                    - text: Cupón
+                    - img "100 soles" [ref=e863]:
+                      - generic [ref=e865]: S/
+                      - generic [ref=e866]: "100"
+                    - text: "OFF"
+                  - generic [ref=e869]: Llega gratis hoy
+                  - generic [ref=e870]:
+                    - generic [ref=e871] [cursor=pointer]: Otra opción de compra
+                    - link "3275 soles 12 cuotas de 272 soles con 94 céntimos sin interés" [ref=e872]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-256-gb-lavanda/p/MPE55308835?offer_type=BEST_INSTALLMENTS#wid=MPE1078041658&sid=search
+                      - generic [ref=e873]:
+                        - img "3275 soles" [ref=e875]:
+                          - generic [ref=e876]: S/
+                          - generic [ref=e877]: "3.275"
+                        - generic [ref=e878]:
+                          - text: 12 cuotas de
+                          - img "272 soles con 94 céntimos" [ref=e879]:
+                            - generic [ref=e881]: S/
+                            - generic [ref=e882]: "272"
+                            - generic [ref=e883]: ","
+                            - generic [ref=e884]: "94"
+                          - text: sin interés
+                - switch "Favorito" [ref=e886] [cursor=pointer]:
+                  - img [ref=e887]
+            - listitem [ref=e889]:
+              - generic [ref=e891]:
+                - img [ref=e894]
+                - generic [ref=e895]:
+                  - heading "Apple iPhone 17 (256 GB) - Negro" [level=3] [ref=e896]:
+                    - link "Apple iPhone 17 (256 GB) - Negro" [ref=e897]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-256-gb-negro/p/MPE55308917#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=5&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1071055188&sid=search
+                  - generic [ref=e898]:
+                    - img [ref=e899]
+                    - text: "4.8"
+                  - generic [ref=e901]:
+                    - img "3059 soles" [ref=e903]:
+                      - generic [ref=e904]: S/
+                      - generic [ref=e905]: "3.059"
+                    - generic [ref=e906]:
+                      - text: 6 cuotas de
+                      - img "509 soles con 83 céntimos" [ref=e907]:
+                        - generic [ref=e909]: S/
+                        - generic [ref=e910]: "509"
+                        - generic [ref=e911]: ","
+                        - generic [ref=e912]: "83"
+                      - text: sin interés
+                  - generic [ref=e915]:
+                    - img [ref=e916]
+                    - text: Cupón
+                    - img "100 soles" [ref=e918]:
+                      - generic [ref=e920]: S/
+                      - generic [ref=e921]: "100"
+                    - text: "OFF"
+                  - generic [ref=e924]: Llega gratis hoy
+                  - generic [ref=e925]:
+                    - generic [ref=e926] [cursor=pointer]: Otra opción de compra
+                    - link "3275 soles 12 cuotas de 272 soles con 94 céntimos sin interés" [ref=e927]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-256-gb-negro/p/MPE55308917?offer_type=BEST_INSTALLMENTS#wid=MPE1078015442&sid=search
+                      - generic [ref=e928]:
+                        - img "3275 soles" [ref=e930]:
+                          - generic [ref=e931]: S/
+                          - generic [ref=e932]: "3.275"
+                        - generic [ref=e933]:
+                          - text: 12 cuotas de
+                          - img "272 soles con 94 céntimos" [ref=e934]:
+                            - generic [ref=e936]: S/
+                            - generic [ref=e937]: "272"
+                            - generic [ref=e938]: ","
+                            - generic [ref=e939]: "94"
+                          - text: sin interés
+                - switch "Favorito" [ref=e941] [cursor=pointer]:
+                  - img [ref=e942]
+            - listitem [ref=e944]:
+              - generic [ref=e946]:
+                - img [ref=e949]
+                - generic [ref=e950]:
+                  - heading "Apple iPhone 17 (256 GB) - Blanco" [level=3] [ref=e951]:
+                    - link "Apple iPhone 17 (256 GB) - Blanco" [ref=e952]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-256-gb-blanco/p/MPE55309009#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=6&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1065574006&sid=search
+                  - generic [ref=e953]:
+                    - img [ref=e954]
+                    - text: "4.8"
+                  - generic [ref=e956]:
+                    - img "3059 soles" [ref=e958]:
+                      - generic [ref=e959]: S/
+                      - generic [ref=e960]: "3.059"
+                    - generic [ref=e961]:
+                      - text: 6 cuotas de
+                      - img "509 soles con 83 céntimos" [ref=e962]:
+                        - generic [ref=e964]: S/
+                        - generic [ref=e965]: "509"
+                        - generic [ref=e966]: ","
+                        - generic [ref=e967]: "83"
+                      - text: sin interés
+                  - generic [ref=e970]:
+                    - img [ref=e971]
+                    - text: Cupón
+                    - img "100 soles" [ref=e973]:
+                      - generic [ref=e975]: S/
+                      - generic [ref=e976]: "100"
+                    - text: "OFF"
+                  - generic [ref=e979]: Llega gratis hoy
+                  - generic [ref=e980]:
+                    - generic [ref=e981] [cursor=pointer]: Otra opción de compra
+                    - link "3275 soles 12 cuotas de 272 soles con 94 céntimos sin interés" [ref=e982]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-256-gb-blanco/p/MPE55309009?offer_type=BEST_INSTALLMENTS#wid=MPE1081365448&sid=search
+                      - generic [ref=e983]:
+                        - img "3275 soles" [ref=e985]:
+                          - generic [ref=e986]: S/
+                          - generic [ref=e987]: "3.275"
+                        - generic [ref=e988]:
+                          - text: 12 cuotas de
+                          - img "272 soles con 94 céntimos" [ref=e989]:
+                            - generic [ref=e991]: S/
+                            - generic [ref=e992]: "272"
+                            - generic [ref=e993]: ","
+                            - generic [ref=e994]: "94"
+                          - text: sin interés
+                - switch "Favorito" [ref=e996] [cursor=pointer]:
+                  - img [ref=e997]
+            - listitem [ref=e999]:
+              - generic [ref=e1001]:
+                - img [ref=e1004]
+                - generic [ref=e1005]:
+                  - heading "Apple iPhone 16 (128 GB) - Negro" [level=3] [ref=e1006]:
+                    - link "Apple iPhone 16 (128 GB) - Negro" [ref=e1007]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-16-128-gb-negro/p/MPE40287808#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=7&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE821772976&sid=search
+                  - generic [ref=e1008]:
+                    - img [ref=e1009]
+                    - text: "4.8"
+                  - generic [ref=e1011]:
+                    - img "2659 soles" [ref=e1013]:
+                      - generic [ref=e1014]: S/
+                      - generic [ref=e1015]: "2.659"
+                    - generic [ref=e1016]:
+                      - text: 6 cuotas de
+                      - img "443 soles con 21 céntimos" [ref=e1017]:
+                        - generic [ref=e1019]: S/
+                        - generic [ref=e1020]: "443"
+                        - generic [ref=e1021]: ","
+                        - generic [ref=e1022]: "21"
+                      - text: sin interés
+                  - generic [ref=e1025]:
+                    - img [ref=e1026]
+                    - text: Cupón
+                    - img "100 soles" [ref=e1028]:
+                      - generic [ref=e1030]: S/
+                      - generic [ref=e1031]: "100"
+                    - text: "OFF"
+                  - generic [ref=e1034]: Llega gratis hoy
+                  - generic [ref=e1035]:
+                    - generic [ref=e1036] [cursor=pointer]: Otra opción de compra
+                    - link "2799 soles 12 cuotas de 233 soles con 27 céntimos sin interés" [ref=e1037]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-16-128-gb-negro/p/MPE40287808?offer_type=BEST_INSTALLMENTS#wid=MPE1082310094&sid=search
+                      - generic [ref=e1038]:
+                        - img "2799 soles" [ref=e1040]:
+                          - generic [ref=e1041]: S/
+                          - generic [ref=e1042]: "2.799"
+                        - generic [ref=e1043]:
+                          - text: 12 cuotas de
+                          - img "233 soles con 27 céntimos" [ref=e1044]:
+                            - generic [ref=e1046]: S/
+                            - generic [ref=e1047]: "233"
+                            - generic [ref=e1048]: ","
+                            - generic [ref=e1049]: "27"
+                          - text: sin interés
+                - switch "Favorito" [ref=e1051] [cursor=pointer]:
+                  - img [ref=e1052]
+            - listitem [ref=e1054]:
+              - generic [ref=e1056]:
+                - img [ref=e1059]
+                - generic [ref=e1060]:
+                  - heading "Apple iPhone 16 (128 GB) - Verde azulado" [level=3] [ref=e1061]:
+                    - link "Apple iPhone 16 (128 GB) - Verde azulado" [ref=e1062]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-16-128-gb-verde-azulado/p/MPE40287792#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=8&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE960612792&sid=search
+                  - generic [ref=e1063]:
+                    - img [ref=e1064]
+                    - text: "4.8"
+                  - generic [ref=e1066]:
+                    - img "2659 soles" [ref=e1068]:
+                      - generic [ref=e1069]: S/
+                      - generic [ref=e1070]: "2.659"
+                    - generic [ref=e1071]:
+                      - text: 6 cuotas de
+                      - img "443 soles con 21 céntimos" [ref=e1072]:
+                        - generic [ref=e1074]: S/
+                        - generic [ref=e1075]: "443"
+                        - generic [ref=e1076]: ","
+                        - generic [ref=e1077]: "21"
+                      - text: sin interés
+                  - generic [ref=e1080]:
+                    - img [ref=e1081]
+                    - text: Cupón
+                    - img "100 soles" [ref=e1083]:
+                      - generic [ref=e1085]: S/
+                      - generic [ref=e1086]: "100"
+                    - text: "OFF"
+                  - generic [ref=e1089]: Llega gratis hoy
+                  - generic [ref=e1090]:
+                    - generic [ref=e1091] [cursor=pointer]: Otra opción de compra
+                    - link "2799 soles 12 cuotas de 233 soles con 27 céntimos sin interés" [ref=e1092]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-16-128-gb-verde-azulado/p/MPE40287792?offer_type=BEST_INSTALLMENTS#wid=MPE1082245284&sid=search
+                      - generic [ref=e1093]:
+                        - img "2799 soles" [ref=e1095]:
+                          - generic [ref=e1096]: S/
+                          - generic [ref=e1097]: "2.799"
+                        - generic [ref=e1098]:
+                          - text: 12 cuotas de
+                          - img "233 soles con 27 céntimos" [ref=e1099]:
+                            - generic [ref=e1101]: S/
+                            - generic [ref=e1102]: "233"
+                            - generic [ref=e1103]: ","
+                            - generic [ref=e1104]: "27"
+                          - text: sin interés
+                - switch "Favorito" [ref=e1106] [cursor=pointer]:
+                  - img [ref=e1107]
+            - listitem [ref=e1109]:
+              - generic [ref=e1111]:
+                - img [ref=e1114]
+                - generic [ref=e1115]:
+                  - heading "Apple iPhone 17 (256 GB) - Azul neblina" [level=3] [ref=e1116]:
+                    - link "Apple iPhone 17 (256 GB) - Azul neblina" [ref=e1117]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-256-gb-azul-neblina/p/MPE55308852#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=9&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1065379084&sid=search
+                  - generic [ref=e1118]:
+                    - img [ref=e1119]
+                    - text: "4.8"
+                  - generic [ref=e1121]:
+                    - img "3139 soles" [ref=e1123]:
+                      - generic [ref=e1124]: S/
+                      - generic [ref=e1125]: "3.139"
+                    - generic [ref=e1126]:
+                      - text: 6 cuotas de
+                      - img "523 soles con 21 céntimos" [ref=e1127]:
+                        - generic [ref=e1129]: S/
+                        - generic [ref=e1130]: "523"
+                        - generic [ref=e1131]: ","
+                        - generic [ref=e1132]: "21"
+                      - text: sin interés
+                  - generic [ref=e1135]:
+                    - img [ref=e1136]
+                    - text: Cupón
+                    - img "100 soles" [ref=e1138]:
+                      - generic [ref=e1140]: S/
+                      - generic [ref=e1141]: "100"
+                    - text: "OFF"
+                  - generic [ref=e1144]: Llega gratis hoy
+                  - generic [ref=e1145]:
+                    - generic [ref=e1146] [cursor=pointer]: Otra opción de compra
+                    - link "3275 soles 12 cuotas de 272 soles con 94 céntimos sin interés" [ref=e1147]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-256-gb-azul-neblina/p/MPE55308852?offer_type=BEST_INSTALLMENTS#wid=MPE1078028780&sid=search
+                      - generic [ref=e1148]:
+                        - img "3275 soles" [ref=e1150]:
+                          - generic [ref=e1151]: S/
+                          - generic [ref=e1152]: "3.275"
+                        - generic [ref=e1153]:
+                          - text: 12 cuotas de
+                          - img "272 soles con 94 céntimos" [ref=e1154]:
+                            - generic [ref=e1156]: S/
+                            - generic [ref=e1157]: "272"
+                            - generic [ref=e1158]: ","
+                            - generic [ref=e1159]: "94"
+                          - text: sin interés
+                - switch "Favorito" [ref=e1161] [cursor=pointer]:
+                  - img [ref=e1162]
+            - listitem [ref=e1164]:
+              - generic [ref=e1166]:
+                - img [ref=e1169]
+                - generic [ref=e1170]:
+                  - heading "Apple iPhone 17 Pro Max (256 GB) - Azul profundo" [level=3] [ref=e1171]:
+                    - link "Apple iPhone 17 Pro Max (256 GB) - Azul profundo" [ref=e1172]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-pro-max-256-gb-azul-profundo/p/MPE55308632#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=10&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE933000548&sid=search
+                  - generic [ref=e1173]:
+                    - img [ref=e1174]
+                    - text: "4.8"
+                  - generic [ref=e1176]:
+                    - img "5009 soles" [ref=e1178]:
+                      - generic [ref=e1179]: S/
+                      - generic [ref=e1180]: "5.009"
+                    - generic [ref=e1181]:
+                      - text: 6 cuotas de
+                      - img "834 soles con 83 céntimos" [ref=e1182]:
+                        - generic [ref=e1184]: S/
+                        - generic [ref=e1185]: "834"
+                        - generic [ref=e1186]: ","
+                        - generic [ref=e1187]: "83"
+                      - text: sin interés
+                  - generic [ref=e1190]:
+                    - img [ref=e1191]
+                    - text: Cupón
+                    - img "100 soles" [ref=e1193]:
+                      - generic [ref=e1195]: S/
+                      - generic [ref=e1196]: "100"
+                    - text: "OFF"
+                  - generic [ref=e1199]: Llega gratis mañana
+                  - generic [ref=e1200]:
+                    - generic [ref=e1201] [cursor=pointer]: Otra opción de compra
+                    - 'link "Antes: 6800 soles Ahora: 5397 soles 20% OFF 12 cuotas de 449 soles con 82 céntimos sin interés" [ref=e1202]':
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-pro-max-256-gb-azul-profundo/p/MPE55308632?offer_type=BEST_INSTALLMENTS#wid=MPE857366020&sid=search
+                      - generic [ref=e1203]:
+                        - 'img "Antes: 6800 soles" [ref=e1204]':
+                          - generic [ref=e1205]: S/
+                          - generic [ref=e1206]: "6.800"
+                        - generic [ref=e1207]:
+                          - 'img "Ahora: 5397 soles" [ref=e1208]':
+                            - generic [ref=e1209]: S/
+                            - generic [ref=e1210]: "5.397"
+                          - generic [ref=e1211]: 20% OFF
+                        - generic [ref=e1212]:
+                          - text: 12 cuotas de
+                          - img "449 soles con 82 céntimos" [ref=e1213]:
+                            - generic [ref=e1215]: S/
+                            - generic [ref=e1216]: "449"
+                            - generic [ref=e1217]: ","
+                            - generic [ref=e1218]: "82"
+                          - text: sin interés
+                - switch "Favorito" [ref=e1220] [cursor=pointer]:
+                  - img [ref=e1221]
+            - listitem [ref=e1223]:
+              - generic [ref=e1225]:
+                - generic [ref=e1226]:
+                  - img [ref=e1228]
+                  - generic: MÁS VENDIDO
+                - generic [ref=e1229]:
+                  - heading "Apple iPhone 17 (256 GB) - Salvia" [level=3] [ref=e1230]:
+                    - link "Apple iPhone 17 (256 GB) - Salvia" [ref=e1231]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-256-gb-salvia/p/MPE55308843#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=11&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1065613008&sid=search
+                  - generic [ref=e1232]:
+                    - img [ref=e1233]
+                    - text: "4.8"
+                  - generic [ref=e1235]:
+                    - img "3139 soles" [ref=e1237]:
+                      - generic [ref=e1238]: S/
+                      - generic [ref=e1239]: "3.139"
+                    - generic [ref=e1240]:
+                      - text: 6 cuotas de
+                      - img "523 soles con 21 céntimos" [ref=e1241]:
+                        - generic [ref=e1243]: S/
+                        - generic [ref=e1244]: "523"
+                        - generic [ref=e1245]: ","
+                        - generic [ref=e1246]: "21"
+                      - text: sin interés
+                  - generic [ref=e1249]:
+                    - img [ref=e1250]
+                    - text: Cupón
+                    - img "100 soles" [ref=e1252]:
+                      - generic [ref=e1254]: S/
+                      - generic [ref=e1255]: "100"
+                    - text: "OFF"
+                  - generic [ref=e1258]: Llega gratis hoy
+                  - generic [ref=e1259]:
+                    - generic [ref=e1260] [cursor=pointer]: Otra opción de compra
+                    - link "3275 soles 12 cuotas de 272 soles con 94 céntimos sin interés" [ref=e1261]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-256-gb-salvia/p/MPE55308843?offer_type=BEST_INSTALLMENTS#wid=MPE1078015444&sid=search
+                      - generic [ref=e1262]:
+                        - img "3275 soles" [ref=e1264]:
+                          - generic [ref=e1265]: S/
+                          - generic [ref=e1266]: "3.275"
+                        - generic [ref=e1267]:
+                          - text: 12 cuotas de
+                          - img "272 soles con 94 céntimos" [ref=e1268]:
+                            - generic [ref=e1270]: S/
+                            - generic [ref=e1271]: "272"
+                            - generic [ref=e1272]: ","
+                            - generic [ref=e1273]: "94"
+                          - text: sin interés
+                - switch "Favorito" [ref=e1275] [cursor=pointer]:
+                  - img [ref=e1276]
+            - listitem [ref=e1278]:
+              - generic [ref=e1280]:
+                - img [ref=e1283]
+                - generic [ref=e1284]:
+                  - heading "Apple iPhone 17 (256 GB) - Blanco - Sólo eSIM" [level=3] [ref=e1285]:
+                    - link "Apple iPhone 17 (256 GB) - Blanco - Sólo eSIM" [ref=e1286]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-256-gb-blanco-solo-esim/p/MPE54107038#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=12&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1025690252&sid=search
+                  - generic [ref=e1287]:
+                    - img [ref=e1288]
+                    - text: "4.8"
+                  - generic [ref=e1290]:
+                    - 'img "Antes: 4599 soles" [ref=e1291]':
+                      - generic [ref=e1292]: S/
+                      - generic [ref=e1293]: "4.599"
+                    - generic [ref=e1294]:
+                      - 'img "Ahora: 3096 soles" [ref=e1295]':
+                        - generic [ref=e1296]: S/
+                        - generic [ref=e1297]: "3.096"
+                      - generic [ref=e1298]: 32% OFF
+                    - generic [ref=e1299]:
+                      - text: 6 cuotas de
+                      - img "516 soles con 01 céntimo" [ref=e1300]:
+                        - generic [ref=e1302]: S/
+                        - generic [ref=e1303]: "516"
+                        - generic [ref=e1304]: ","
+                        - generic [ref=e1305]: "01"
+                      - text: sin interés
+                  - generic [ref=e1308]:
+                    - img [ref=e1309]
+                    - text: Cupón
+                    - img "100 soles" [ref=e1311]:
+                      - generic [ref=e1313]: S/
+                      - generic [ref=e1314]: "100"
+                    - text: "OFF"
+                  - generic [ref=e1317]: Llega gratis hoy
+                  - generic [ref=e1318]:
+                    - generic [ref=e1319] [cursor=pointer]: Otra opción de compra
+                    - 'link "Antes: 8000 soles Ahora: 3365 soles 57% OFF 12 cuotas de 280 soles con 42 céntimos sin interés" [ref=e1320]':
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-256-gb-blanco-solo-esim/p/MPE54107038?offer_type=BEST_INSTALLMENTS#wid=MPE1082244362&sid=search
+                      - generic [ref=e1321]:
+                        - 'img "Antes: 8000 soles" [ref=e1322]':
+                          - generic [ref=e1323]: S/
+                          - generic [ref=e1324]: "8.000"
+                        - generic [ref=e1325]:
+                          - 'img "Ahora: 3365 soles" [ref=e1326]':
+                            - generic [ref=e1327]: S/
+                            - generic [ref=e1328]: "3.365"
+                          - generic [ref=e1329]: 57% OFF
+                        - generic [ref=e1330]:
+                          - text: 12 cuotas de
+                          - img "280 soles con 42 céntimos" [ref=e1331]:
+                            - generic [ref=e1333]: S/
+                            - generic [ref=e1334]: "280"
+                            - generic [ref=e1335]: ","
+                            - generic [ref=e1336]: "42"
+                          - text: sin interés
+                - switch "Favorito" [ref=e1338] [cursor=pointer]:
+                  - img [ref=e1339]
+            - listitem [ref=e1341]:
+              - generic [ref=e1343]:
+                - generic [ref=e1344]:
+                  - img [ref=e1346]
+                  - generic: APPLE TIENDA OFICIAL
+                - generic [ref=e1347]:
+                  - heading "Apple iPhone 17 Pro Max (256 GB) - Color plata - Distribuidor Autorizado" [level=3] [ref=e1348]:
+                    - link "Apple iPhone 17 Pro Max (256 GB) - Color plata - Distribuidor Autorizado" [ref=e1349]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-pro-max-256-gb-color-plata-distribuidor-autorizado/p/MPE1055308605#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=13&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1083293238&sid=search
+                  - generic [ref=e1350]:
+                    - text: Apple
+                    - img "Tienda oficial" [ref=e1351]
+                  - generic [ref=e1353]:
+                    - img [ref=e1354]
+                    - text: "4.9"
+                  - generic [ref=e1356]:
+                    - 'img "Antes: 6399 soles" [ref=e1357]':
+                      - generic [ref=e1358]: S/
+                      - generic [ref=e1359]: "6.399"
+                    - generic [ref=e1360]:
+                      - 'img "Ahora: 5699 soles" [ref=e1361]':
+                        - generic [ref=e1362]: S/
+                        - generic [ref=e1363]: "5.699"
+                      - generic [ref=e1364]: 10% OFF
+                    - generic [ref=e1365]:
+                      - text: 6 cuotas de
+                      - img "949 soles con 83 céntimos" [ref=e1366]:
+                        - generic [ref=e1368]: S/
+                        - generic [ref=e1369]: "949"
+                        - generic [ref=e1370]: ","
+                        - generic [ref=e1371]: "83"
+                      - text: sin interés
+                  - generic [ref=e1374]:
+                    - img [ref=e1375]
+                    - text: Cupón
+                    - img "100 soles" [ref=e1377]:
+                      - generic [ref=e1379]: S/
+                      - generic [ref=e1380]: "100"
+                    - text: "OFF"
+                  - generic [ref=e1383]:
+                    - text: Llega gratis mañana
+                    - img "Enviado por FULL" [ref=e1384]
+                  - generic [ref=e1386]:
+                    - generic [ref=e1387] [cursor=pointer]: Otra opción de compra
+                    - 'link "Antes: 6554 soles Ahora: 6139 soles 6% OFF 12 cuotas de 511 soles con 58 céntimos sin interés" [ref=e1388]':
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-pro-max-256-gb-color-plata-distribuidor-autorizado/p/MPE1055308605?offer_type=BEST_INSTALLMENTS#wid=MPE869196024&sid=search
+                      - generic [ref=e1389]:
+                        - 'img "Antes: 6554 soles" [ref=e1390]':
+                          - generic [ref=e1391]: S/
+                          - generic [ref=e1392]: "6.554"
+                        - generic [ref=e1393]:
+                          - 'img "Ahora: 6139 soles" [ref=e1394]':
+                            - generic [ref=e1395]: S/
+                            - generic [ref=e1396]: "6.139"
+                          - generic [ref=e1397]: 6% OFF
+                        - generic [ref=e1398]:
+                          - text: 12 cuotas de
+                          - img "511 soles con 58 céntimos" [ref=e1399]:
+                            - generic [ref=e1401]: S/
+                            - generic [ref=e1402]: "511"
+                            - generic [ref=e1403]: ","
+                            - generic [ref=e1404]: "58"
+                          - text: sin interés
+                - switch "Favorito" [ref=e1406] [cursor=pointer]:
+                  - img [ref=e1407]
+            - listitem [ref=e1409]:
+              - generic [ref=e1411]:
+                - img [ref=e1414]
+                - generic [ref=e1415]:
+                  - heading "Apple iPhone 17 Pro Max (256 GB) - Azul profundo - Sólo eSIM" [level=3] [ref=e1416]:
+                    - link "Apple iPhone 17 Pro Max (256 GB) - Azul profundo - Sólo eSIM" [ref=e1417]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-pro-max-256-gb-azul-profundo-solo-esim/p/MPE54106939#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=14&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE636150297&sid=search
+                  - generic [ref=e1418]:
+                    - text: CASEMOTIONS PE
+                    - img "Tienda oficial" [ref=e1419]
+                  - generic [ref=e1421]:
+                    - img [ref=e1422]
+                    - text: "4.9"
+                  - generic [ref=e1424]:
+                    - 'img "Antes: 6999 soles" [ref=e1425]':
+                      - generic [ref=e1426]: S/
+                      - generic [ref=e1427]: "6.999"
+                    - generic [ref=e1428]:
+                      - 'img "Ahora: 5049 soles" [ref=e1429]':
+                        - generic [ref=e1430]: S/
+                        - generic [ref=e1431]: "5.049"
+                      - generic [ref=e1432]: 27% OFF
+                    - generic [ref=e1433]:
+                      - text: 6 cuotas de
+                      - img "841 soles con 50 céntimos" [ref=e1434]:
+                        - generic [ref=e1436]: S/
+                        - generic [ref=e1437]: "841"
+                        - generic [ref=e1438]: ","
+                        - generic [ref=e1439]: "50"
+                      - text: sin interés
+                  - generic [ref=e1442]:
+                    - img [ref=e1443]
+                    - text: Cupón
+                    - img "100 soles" [ref=e1445]:
+                      - generic [ref=e1447]: S/
+                      - generic [ref=e1448]: "100"
+                    - text: "OFF"
+                  - generic [ref=e1451]: Llega gratis hoy
+                  - generic [ref=e1452]:
+                    - generic [ref=e1453] [cursor=pointer]: Otra opción de compra
+                    - link "5329 soles 12 cuotas de 444 soles con 08 céntimos sin interés" [ref=e1454]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-pro-max-256-gb-azul-profundo-solo-esim/p/MPE54106939?offer_type=BEST_INSTALLMENTS#wid=MPE1042668506&sid=search
+                      - generic [ref=e1455]:
+                        - img "5329 soles" [ref=e1457]:
+                          - generic [ref=e1458]: S/
+                          - generic [ref=e1459]: "5.329"
+                        - generic [ref=e1460]:
+                          - text: 12 cuotas de
+                          - img "444 soles con 08 céntimos" [ref=e1461]:
+                            - generic [ref=e1463]: S/
+                            - generic [ref=e1464]: "444"
+                            - generic [ref=e1465]: ","
+                            - generic [ref=e1466]: "08"
+                          - text: sin interés
+                - switch "Favorito" [ref=e1468] [cursor=pointer]:
+                  - img [ref=e1469]
+            - listitem [ref=e1471]:
+              - generic [ref=e1473]:
+                - img [ref=e1476]
+                - generic [ref=e1477]:
+                  - heading "Apple iPhone 16 (128 GB) - Blanco" [level=3] [ref=e1478]:
+                    - link "Apple iPhone 16 (128 GB) - Blanco" [ref=e1479]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-16-128-gb-blanco/p/MPE40287791#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=15&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1084703000&sid=search
+                  - generic [ref=e1480]:
+                    - img [ref=e1481]
+                    - text: "4.8"
+                  - generic [ref=e1483]:
+                    - img "2655 soles" [ref=e1485]:
+                      - generic [ref=e1486]: S/
+                      - generic [ref=e1487]: "2.655"
+                    - generic [ref=e1488]:
+                      - text: 6 cuotas de
+                      - img "442 soles con 50 céntimos" [ref=e1489]:
+                        - generic [ref=e1491]: S/
+                        - generic [ref=e1492]: "442"
+                        - generic [ref=e1493]: ","
+                        - generic [ref=e1494]: "50"
+                      - text: sin interés
+                  - generic [ref=e1497]:
+                    - img [ref=e1498]
+                    - text: Cupón
+                    - img "100 soles" [ref=e1500]:
+                      - generic [ref=e1502]: S/
+                      - generic [ref=e1503]: "100"
+                    - text: "OFF"
+                  - generic [ref=e1506]: Llega gratis hoy
+                  - generic [ref=e1507]:
+                    - generic [ref=e1508] [cursor=pointer]: Otra opción de compra
+                    - link "2799 soles 12 cuotas de 233 soles con 25 céntimos sin interés" [ref=e1509]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-16-128-gb-blanco/p/MPE40287791?offer_type=BEST_INSTALLMENTS#wid=MPE1085035016&sid=search
+                      - generic [ref=e1510]:
+                        - img "2799 soles" [ref=e1512]:
+                          - generic [ref=e1513]: S/
+                          - generic [ref=e1514]: "2.799"
+                        - generic [ref=e1515]:
+                          - text: 12 cuotas de
+                          - img "233 soles con 25 céntimos" [ref=e1516]:
+                            - generic [ref=e1518]: S/
+                            - generic [ref=e1519]: "233"
+                            - generic [ref=e1520]: ","
+                            - generic [ref=e1521]: "25"
+                          - text: sin interés
+                - switch "Favorito" [ref=e1523] [cursor=pointer]:
+                  - img [ref=e1524]
+            - listitem [ref=e1526]:
+              - generic [ref=e1528]:
+                - generic [ref=e1529]:
+                  - img [ref=e1531]
+                  - generic: APPLE TIENDA OFICIAL
+                - generic [ref=e1532]:
+                  - heading "Apple iPhone 17 (256 GB) - Blanco - Distribuidor Autorizado" [level=3] [ref=e1533]:
+                    - link "Apple iPhone 17 (256 GB) - Blanco - Distribuidor Autorizado" [ref=e1534]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-256-gb-blanco-distribuidor-autorizado/p/MPE1055309009#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=16&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1082474964&sid=search
+                  - generic [ref=e1535]:
+                    - text: Apple
+                    - img "Tienda oficial" [ref=e1536]
+                  - generic [ref=e1538]:
+                    - img [ref=e1539]
+                    - text: "4.9"
+                  - generic [ref=e1541]:
+                    - 'img "Antes: 4299 soles" [ref=e1542]':
+                      - generic [ref=e1543]: S/
+                      - generic [ref=e1544]: "4.299"
+                    - generic [ref=e1545]:
+                      - 'img "Ahora: 3799 soles" [ref=e1546]':
+                        - generic [ref=e1547]: S/
+                        - generic [ref=e1548]: "3.799"
+                      - generic [ref=e1549]: 11% OFF
+                    - generic [ref=e1550]:
+                      - text: 12 cuotas de
+                      - img "316 soles con 58 céntimos" [ref=e1551]:
+                        - generic [ref=e1553]: S/
+                        - generic [ref=e1554]: "316"
+                        - generic [ref=e1555]: ","
+                        - generic [ref=e1556]: "58"
+                      - text: sin interés
+                  - generic [ref=e1559]:
+                    - img [ref=e1560]
+                    - text: Cupón
+                    - img "100 soles" [ref=e1562]:
+                      - generic [ref=e1564]: S/
+                      - generic [ref=e1565]: "100"
+                    - text: "OFF"
+                  - generic [ref=e1568]:
+                    - text: Llega gratis mañana
+                    - img "Enviado por FULL" [ref=e1569]
+                - switch "Favorito" [ref=e1572] [cursor=pointer]:
+                  - img [ref=e1573]
+            - listitem [ref=e1575]:
+              - generic [ref=e1577]:
+                - img [ref=e1580]
+                - generic [ref=e1581]:
+                  - heading "Apple iPhone 17 Pro Max (256 GB) - Naranja cósmico" [level=3] [ref=e1582]:
+                    - link "Apple iPhone 17 Pro Max (256 GB) - Naranja cósmico" [ref=e1583]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-pro-max-256-gb-naranja-cosmico/p/MPE55308620#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=17&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1084697022&sid=search
+                  - generic [ref=e1584]:
+                    - img [ref=e1585]
+                    - text: "4.8"
+                  - generic [ref=e1587]:
+                    - img "4700 soles" [ref=e1589]:
+                      - generic [ref=e1590]: S/
+                      - generic [ref=e1591]: "4.700"
+                    - generic [ref=e1592]:
+                      - text: 12 cuotas de
+                      - img "391 soles con 67 céntimos" [ref=e1593]:
+                        - generic [ref=e1595]: S/
+                        - generic [ref=e1596]: "391"
+                        - generic [ref=e1597]: ","
+                        - generic [ref=e1598]: "67"
+                      - text: sin interés
+                  - generic [ref=e1601]:
+                    - img [ref=e1602]
+                    - text: Cupón
+                    - img "100 soles" [ref=e1604]:
+                      - generic [ref=e1606]: S/
+                      - generic [ref=e1607]: "100"
+                    - text: "OFF"
+                  - generic [ref=e1609]:
+                    - text: Envío gratis
+                    - generic [ref=e1610]: Envío gratis
+                - switch "Favorito" [ref=e1612] [cursor=pointer]:
+                  - img [ref=e1613]
+            - listitem [ref=e1615]:
+              - generic [ref=e1617]:
+                - generic [ref=e1618]:
+                  - generic:
+                    - generic: Disponible en 3 colores
+                  - img [ref=e1620]
+                - generic [ref=e1621]:
+                  - heading "Apple iPhone 17 Pro (256 GB) - Color plata - Sólo eSIM" [level=3] [ref=e1622]:
+                    - link "Apple iPhone 17 Pro (256 GB) - Color plata - Sólo eSIM" [ref=e1623]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-pro-256-gb-color-plata-solo-esim/p/MPE54106840#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=18&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1080823898&sid=search
+                  - generic [ref=e1624]:
+                    - img [ref=e1625]
+                    - text: "4.8"
+                  - generic [ref=e1627]:
+                    - 'img "Antes: 8000 soles" [ref=e1628]':
+                      - generic [ref=e1629]: S/
+                      - generic [ref=e1630]: "8.000"
+                    - generic [ref=e1631]:
+                      - 'img "Ahora: 4669 soles" [ref=e1632]':
+                        - generic [ref=e1633]: S/
+                        - generic [ref=e1634]: "4.669"
+                      - generic [ref=e1635]: 41% OFF
+                    - generic [ref=e1636]:
+                      - text: 6 cuotas de
+                      - img "778 soles con 17 céntimos" [ref=e1637]:
+                        - generic [ref=e1639]: S/
+                        - generic [ref=e1640]: "778"
+                        - generic [ref=e1641]: ","
+                        - generic [ref=e1642]: "17"
+                      - text: sin interés
+                  - generic [ref=e1645]:
+                    - img [ref=e1646]
+                    - text: Cupón
+                    - img "100 soles" [ref=e1648]:
+                      - generic [ref=e1650]: S/
+                      - generic [ref=e1651]: "100"
+                    - text: "OFF"
+                  - generic [ref=e1654]: Llega gratis hoy
+                  - generic [ref=e1655]:
+                    - generic [ref=e1656] [cursor=pointer]: Otra opción de compra
+                    - 'link "Antes: 8000 soles Ahora: 5079 soles 36% OFF 12 cuotas de 423 soles con 25 céntimos sin interés" [ref=e1657]':
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-pro-256-gb-color-plata-solo-esim/p/MPE54106840?offer_type=BEST_INSTALLMENTS#wid=MPE1080823904&sid=search
+                      - generic [ref=e1658]:
+                        - 'img "Antes: 8000 soles" [ref=e1659]':
+                          - generic [ref=e1660]: S/
+                          - generic [ref=e1661]: "8.000"
+                        - generic [ref=e1662]:
+                          - 'img "Ahora: 5079 soles" [ref=e1663]':
+                            - generic [ref=e1664]: S/
+                            - generic [ref=e1665]: "5.079"
+                          - generic [ref=e1666]: 36% OFF
+                        - generic [ref=e1667]:
+                          - text: 12 cuotas de
+                          - img "423 soles con 25 céntimos" [ref=e1668]:
+                            - generic [ref=e1670]: S/
+                            - generic [ref=e1671]: "423"
+                            - generic [ref=e1672]: ","
+                            - generic [ref=e1673]: "25"
+                          - text: sin interés
+                - switch "Favorito" [ref=e1675] [cursor=pointer]:
+                  - img [ref=e1676]
+            - listitem [ref=e1678]:
+              - generic [ref=e1680]:
+                - img [ref=e1683]
+                - generic [ref=e1684]:
+                  - heading "Apple iPhone 17 (256 GB) - Negro - Sólo eSIM" [level=3] [ref=e1685]:
+                    - link "Apple iPhone 17 (256 GB) - Negro - Sólo eSIM" [ref=e1686]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-256-gb-negro-solo-esim/p/MPE54107042#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=19&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1082891178&sid=search
+                  - generic [ref=e1687]:
+                    - img [ref=e1688]
+                    - text: "4.8"
+                  - generic [ref=e1690]:
+                    - 'img "Antes: 8000 soles" [ref=e1691]':
+                      - generic [ref=e1692]: S/
+                      - generic [ref=e1693]: "8.000"
+                    - generic [ref=e1694]:
+                      - 'img "Ahora: 3150 soles" [ref=e1695]':
+                        - generic [ref=e1696]: S/
+                        - generic [ref=e1697]: "3.150"
+                      - generic [ref=e1698]: 60% OFF
+                    - generic [ref=e1699]:
+                      - text: 6 cuotas de
+                      - img "525 soles" [ref=e1700]:
+                        - generic [ref=e1702]: S/
+                        - generic [ref=e1703]: "525"
+                      - text: sin interés
+                  - generic [ref=e1706]:
+                    - img [ref=e1707]
+                    - text: Cupón
+                    - img "100 soles" [ref=e1709]:
+                      - generic [ref=e1711]: S/
+                      - generic [ref=e1712]: "100"
+                    - text: "OFF"
+                  - generic [ref=e1715]: Llega gratis hoy
+                  - generic [ref=e1716]:
+                    - generic [ref=e1717] [cursor=pointer]: Otra opción de compra
+                    - 'link "Antes: 8000 soles Ahora: 3365 soles 57% OFF 12 cuotas de 280 soles con 42 céntimos sin interés" [ref=e1718]':
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-256-gb-negro-solo-esim/p/MPE54107042?offer_type=BEST_INSTALLMENTS#wid=MPE1082244370&sid=search
+                      - generic [ref=e1719]:
+                        - 'img "Antes: 8000 soles" [ref=e1720]':
+                          - generic [ref=e1721]: S/
+                          - generic [ref=e1722]: "8.000"
+                        - generic [ref=e1723]:
+                          - 'img "Ahora: 3365 soles" [ref=e1724]':
+                            - generic [ref=e1725]: S/
+                            - generic [ref=e1726]: "3.365"
+                          - generic [ref=e1727]: 57% OFF
+                        - generic [ref=e1728]:
+                          - text: 12 cuotas de
+                          - img "280 soles con 42 céntimos" [ref=e1729]:
+                            - generic [ref=e1731]: S/
+                            - generic [ref=e1732]: "280"
+                            - generic [ref=e1733]: ","
+                            - generic [ref=e1734]: "42"
+                          - text: sin interés
+                - switch "Favorito" [ref=e1736] [cursor=pointer]:
+                  - img [ref=e1737]
+            - listitem [ref=e1739]:
+              - generic [ref=e1741]:
+                - img [ref=e1744]
+                - generic [ref=e1745]:
+                  - heading "Apple iPhone 16 (128 GB) - color azul" [level=3] [ref=e1746]:
+                    - link "Apple iPhone 16 (128 GB) - color azul" [ref=e1747]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-16-128-gb-color-azul/p/MPE40287800#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=20&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1084689620&sid=search
+                  - generic [ref=e1748]:
+                    - img [ref=e1749]
+                    - text: "4.8"
+                  - generic [ref=e1751]:
+                    - img "2655 soles" [ref=e1753]:
+                      - generic [ref=e1754]: S/
+                      - generic [ref=e1755]: "2.655"
+                    - generic [ref=e1756]:
+                      - text: 6 cuotas de
+                      - img "442 soles con 50 céntimos" [ref=e1757]:
+                        - generic [ref=e1759]: S/
+                        - generic [ref=e1760]: "442"
+                        - generic [ref=e1761]: ","
+                        - generic [ref=e1762]: "50"
+                      - text: sin interés
+                  - generic [ref=e1765]:
+                    - img [ref=e1766]
+                    - text: Cupón
+                    - img "100 soles" [ref=e1768]:
+                      - generic [ref=e1770]: S/
+                      - generic [ref=e1771]: "100"
+                    - text: "OFF"
+                  - generic [ref=e1774]: Llega gratis hoy
+                  - generic [ref=e1775]:
+                    - generic [ref=e1776] [cursor=pointer]: Otra opción de compra
+                    - link "2799 soles 12 cuotas de 233 soles con 27 céntimos sin interés" [ref=e1777]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-16-128-gb-color-azul/p/MPE40287800?offer_type=BEST_INSTALLMENTS#wid=MPE1082258372&sid=search
+                      - generic [ref=e1778]:
+                        - img "2799 soles" [ref=e1780]:
+                          - generic [ref=e1781]: S/
+                          - generic [ref=e1782]: "2.799"
+                        - generic [ref=e1783]:
+                          - text: 12 cuotas de
+                          - img "233 soles con 27 céntimos" [ref=e1784]:
+                            - generic [ref=e1786]: S/
+                            - generic [ref=e1787]: "233"
+                            - generic [ref=e1788]: ","
+                            - generic [ref=e1789]: "27"
+                          - text: sin interés
+                - switch "Favorito" [ref=e1791] [cursor=pointer]:
+                  - img [ref=e1792]
+            - listitem [ref=e1794]:
+              - generic [ref=e1796]:
+                - generic [ref=e1797]:
+                  - img [ref=e1799]
+                  - generic: APPLE TIENDA OFICIAL
+                - generic [ref=e1800]:
+                  - heading "Apple iPhone 17 Pro Max (256 GB) - Naranja cósmico - Distribuidor Autorizado" [level=3] [ref=e1801]:
+                    - link "Apple iPhone 17 Pro Max (256 GB) - Naranja cósmico - Distribuidor Autorizado" [ref=e1802]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-pro-max-256-gb-naranja-cosmico-distribuidor-autorizado/p/MPE1055308620#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=21&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1083397140&sid=search
+                  - generic [ref=e1803]:
+                    - text: Apple
+                    - img "Tienda oficial" [ref=e1804]
+                  - generic [ref=e1806]:
+                    - img [ref=e1807]
+                    - text: "4.9"
+                  - generic [ref=e1809]:
+                    - 'img "Antes: 6399 soles" [ref=e1810]':
+                      - generic [ref=e1811]: S/
+                      - generic [ref=e1812]: "6.399"
+                    - generic [ref=e1813]:
+                      - 'img "Ahora: 5699 soles" [ref=e1814]':
+                        - generic [ref=e1815]: S/
+                        - generic [ref=e1816]: "5.699"
+                      - generic [ref=e1817]: 10% OFF
+                    - generic [ref=e1818]:
+                      - text: 6 cuotas de
+                      - img "949 soles con 83 céntimos" [ref=e1819]:
+                        - generic [ref=e1821]: S/
+                        - generic [ref=e1822]: "949"
+                        - generic [ref=e1823]: ","
+                        - generic [ref=e1824]: "83"
+                      - text: sin interés
+                  - generic [ref=e1827]:
+                    - img [ref=e1828]
+                    - text: Cupón
+                    - img "100 soles" [ref=e1830]:
+                      - generic [ref=e1832]: S/
+                      - generic [ref=e1833]: "100"
+                    - text: "OFF"
+                  - generic [ref=e1836]:
+                    - text: Llega gratis mañana
+                    - img "Enviado por FULL" [ref=e1837]
+                  - generic [ref=e1839]:
+                    - generic [ref=e1840] [cursor=pointer]: Otra opción de compra
+                    - 'link "Antes: 6554 soles Ahora: 6139 soles 6% OFF 12 cuotas de 511 soles con 58 céntimos sin interés" [ref=e1841]':
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-pro-max-256-gb-naranja-cosmico-distribuidor-autorizado/p/MPE1055308620?offer_type=BEST_INSTALLMENTS#wid=MPE948392122&sid=search
+                      - generic [ref=e1842]:
+                        - 'img "Antes: 6554 soles" [ref=e1843]':
+                          - generic [ref=e1844]: S/
+                          - generic [ref=e1845]: "6.554"
+                        - generic [ref=e1846]:
+                          - 'img "Ahora: 6139 soles" [ref=e1847]':
+                            - generic [ref=e1848]: S/
+                            - generic [ref=e1849]: "6.139"
+                          - generic [ref=e1850]: 6% OFF
+                        - generic [ref=e1851]:
+                          - text: 12 cuotas de
+                          - img "511 soles con 58 céntimos" [ref=e1852]:
+                            - generic [ref=e1854]: S/
+                            - generic [ref=e1855]: "511"
+                            - generic [ref=e1856]: ","
+                            - generic [ref=e1857]: "58"
+                          - text: sin interés
+                - switch "Favorito" [ref=e1859] [cursor=pointer]:
+                  - img [ref=e1860]
+            - listitem [ref=e1862]:
+              - generic [ref=e1864]:
+                - generic [ref=e1865]:
+                  - img [ref=e1867]
+                  - generic: APPLE TIENDA OFICIAL
+                - generic [ref=e1868]:
+                  - heading "Apple iPhone 15 128 GB Negro - Distribuidor Autorizado" [level=3] [ref=e1869]:
+                    - link "Apple iPhone 15 128 GB Negro - Distribuidor Autorizado" [ref=e1870]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-15-128-gb-negro-distribuidor-autorizado/p/MPE1027172677#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=22&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1082462416&sid=search
+                  - generic [ref=e1871]:
+                    - text: Apple
+                    - img "Tienda oficial" [ref=e1872]
+                  - generic [ref=e1874]:
+                    - img [ref=e1875]
+                    - text: "4.9"
+                  - generic [ref=e1877]:
+                    - 'img "Antes: 3199 soles" [ref=e1878]':
+                      - generic [ref=e1879]: S/
+                      - generic [ref=e1880]: "3.199"
+                    - generic [ref=e1881]:
+                      - 'img "Ahora: 2799 soles" [ref=e1882]':
+                        - generic [ref=e1883]: S/
+                        - generic [ref=e1884]: "2.799"
+                      - generic [ref=e1885]: 12% OFF
+                    - generic [ref=e1886]:
+                      - text: 12 cuotas de
+                      - img "233 soles con 25 céntimos" [ref=e1887]:
+                        - generic [ref=e1889]: S/
+                        - generic [ref=e1890]: "233"
+                        - generic [ref=e1891]: ","
+                        - generic [ref=e1892]: "25"
+                      - text: sin interés
+                  - generic [ref=e1895]:
+                    - img [ref=e1896]
+                    - text: Cupón
+                    - img "100 soles" [ref=e1898]:
+                      - generic [ref=e1900]: S/
+                      - generic [ref=e1901]: "100"
+                    - text: "OFF"
+                  - generic [ref=e1904]:
+                    - text: Llega gratis mañana
+                    - img "Enviado por FULL" [ref=e1905]
+                - switch "Favorito" [ref=e1908] [cursor=pointer]:
+                  - img [ref=e1909]
+            - listitem [ref=e1911]:
+              - generic [ref=e1913]:
+                - generic [ref=e1914]:
+                  - img [ref=e1916]
+                  - generic: APPLE TIENDA OFICIAL
+                - generic [ref=e1917]:
+                  - heading "Apple iPhone 16 (128 GB) - Blanco - Distribuidor Autorizado" [level=3] [ref=e1918]:
+                    - link "Apple iPhone 16 (128 GB) - Blanco - Distribuidor Autorizado" [ref=e1919]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-16-128-gb-blanco-distribuidor-autorizado/p/MPE1040287791#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=23&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1082475520&sid=search
+                  - generic [ref=e1920]:
+                    - text: Apple
+                    - img "Tienda oficial" [ref=e1921]
+                  - generic [ref=e1923]:
+                    - img [ref=e1924]
+                    - text: "4.9"
+                  - generic [ref=e1926]:
+                    - 'img "Antes: 3699 soles" [ref=e1927]':
+                      - generic [ref=e1928]: S/
+                      - generic [ref=e1929]: "3.699"
+                    - generic [ref=e1930]:
+                      - 'img "Ahora: 3299 soles" [ref=e1931]':
+                        - generic [ref=e1932]: S/
+                        - generic [ref=e1933]: "3.299"
+                      - generic [ref=e1934]: 10% OFF
+                    - generic [ref=e1935]:
+                      - text: 12 cuotas de
+                      - img "274 soles con 92 céntimos" [ref=e1936]:
+                        - generic [ref=e1938]: S/
+                        - generic [ref=e1939]: "274"
+                        - generic [ref=e1940]: ","
+                        - generic [ref=e1941]: "92"
+                      - text: sin interés
+                  - generic [ref=e1944]:
+                    - img [ref=e1945]
+                    - text: Cupón
+                    - img "100 soles" [ref=e1947]:
+                      - generic [ref=e1949]: S/
+                      - generic [ref=e1950]: "100"
+                    - text: "OFF"
+                  - generic [ref=e1953]:
+                    - text: Llega gratis mañana
+                    - img "Enviado por FULL" [ref=e1954]
+                - switch "Favorito" [ref=e1957] [cursor=pointer]:
+                  - img [ref=e1958]
+            - listitem [ref=e1960]:
+              - generic [ref=e1962]:
+                - img [ref=e1965]
+                - generic [ref=e1966]:
+                  - heading "Apple iPhone 17 Pro (256 GB) - Color plata" [level=3] [ref=e1967]:
+                    - link "Apple iPhone 17 Pro (256 GB) - Color plata" [ref=e1968]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-pro-256-gb-color-plata/p/MPE55308767#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=24&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1085334218&sid=search
+                  - generic [ref=e1969]:
+                    - img [ref=e1970]
+                    - text: "4.7"
+                  - generic [ref=e1972]:
+                    - img "4500 soles" [ref=e1974]:
+                      - generic [ref=e1975]: S/
+                      - generic [ref=e1976]: "4.500"
+                    - generic [ref=e1977]:
+                      - text: 6 cuotas de
+                      - img "750 soles" [ref=e1978]:
+                        - generic [ref=e1980]: S/
+                        - generic [ref=e1981]: "750"
+                      - text: sin interés
+                  - generic [ref=e1984]:
+                    - img [ref=e1985]
+                    - text: Cupón
+                    - img "100 soles" [ref=e1987]:
+                      - generic [ref=e1989]: S/
+                      - generic [ref=e1990]: "100"
+                    - text: "OFF"
+                  - generic [ref=e1992]:
+                    - text: Envío gratis
+                    - generic [ref=e1993]: Envío gratis
+                  - generic [ref=e1994]:
+                    - generic [ref=e1995] [cursor=pointer]: Otra opción de compra
+                    - link "4829 soles 12 cuotas de 402 soles con 44 céntimos sin interés" [ref=e1996]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-pro-256-gb-color-plata/p/MPE55308767?offer_type=BEST_INSTALLMENTS#wid=MPE1083100648&sid=search
+                      - generic [ref=e1997]:
+                        - img "4829 soles" [ref=e1999]:
+                          - generic [ref=e2000]: S/
+                          - generic [ref=e2001]: "4.829"
+                        - generic [ref=e2002]:
+                          - text: 12 cuotas de
+                          - img "402 soles con 44 céntimos" [ref=e2003]:
+                            - generic [ref=e2005]: S/
+                            - generic [ref=e2006]: "402"
+                            - generic [ref=e2007]: ","
+                            - generic [ref=e2008]: "44"
+                          - text: sin interés
+                - switch "Favorito" [ref=e2010] [cursor=pointer]:
+                  - img [ref=e2011]
+            - listitem [ref=e2013]:
+              - generic [ref=e2015]:
+                - generic [ref=e2016]:
+                  - img [ref=e2018]
+                  - generic: APPLE TIENDA OFICIAL
+                - generic [ref=e2019]:
+                  - heading "Apple iPhone 17 Pro (256 GB) - Azul profundo - Distribuidor Autorizado" [level=3] [ref=e2020]:
+                    - link "Apple iPhone 17 Pro (256 GB) - Azul profundo - Distribuidor Autorizado" [ref=e2021]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-pro-256-gb-azul-profundo-distribuidor-autorizado/p/MPE1055308781#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=25&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1083293236&sid=search
+                  - generic [ref=e2022]:
+                    - text: Apple
+                    - img "Tienda oficial" [ref=e2023]
+                  - generic [ref=e2025]:
+                    - img [ref=e2026]
+                    - text: "4.9"
+                  - generic [ref=e2028]:
+                    - 'img "Antes: 5799 soles" [ref=e2029]':
+                      - generic [ref=e2030]: S/
+                      - generic [ref=e2031]: "5.799"
+                    - generic [ref=e2032]:
+                      - 'img "Ahora: 5299 soles" [ref=e2033]':
+                        - generic [ref=e2034]: S/
+                        - generic [ref=e2035]: "5.299"
+                      - generic [ref=e2036]: 8% OFF
+                    - generic [ref=e2037]:
+                      - text: 6 cuotas de
+                      - img "883 soles con 17 céntimos" [ref=e2038]:
+                        - generic [ref=e2040]: S/
+                        - generic [ref=e2041]: "883"
+                        - generic [ref=e2042]: ","
+                        - generic [ref=e2043]: "17"
+                      - text: sin interés
+                  - generic [ref=e2046]:
+                    - img [ref=e2047]
+                    - text: Cupón
+                    - img "100 soles" [ref=e2049]:
+                      - generic [ref=e2051]: S/
+                      - generic [ref=e2052]: "100"
+                    - text: "OFF"
+                  - generic [ref=e2055]:
+                    - text: Llega gratis mañana
+                    - img "Enviado por FULL" [ref=e2056]
+                  - generic [ref=e2058]:
+                    - generic [ref=e2059] [cursor=pointer]: Otra opción de compra
+                    - 'link "Antes: 6008 soles Ahora: 5629 soles 6% OFF 12 cuotas de 469 soles con 08 céntimos sin interés" [ref=e2060]':
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-pro-256-gb-azul-profundo-distribuidor-autorizado/p/MPE1055308781?offer_type=BEST_INSTALLMENTS#wid=MPE854623002&sid=search
+                      - generic [ref=e2061]:
+                        - 'img "Antes: 6008 soles" [ref=e2062]':
+                          - generic [ref=e2063]: S/
+                          - generic [ref=e2064]: "6.008"
+                        - generic [ref=e2065]:
+                          - 'img "Ahora: 5629 soles" [ref=e2066]':
+                            - generic [ref=e2067]: S/
+                            - generic [ref=e2068]: "5.629"
+                          - generic [ref=e2069]: 6% OFF
+                        - generic [ref=e2070]:
+                          - text: 12 cuotas de
+                          - img "469 soles con 08 céntimos" [ref=e2071]:
+                            - generic [ref=e2073]: S/
+                            - generic [ref=e2074]: "469"
+                            - generic [ref=e2075]: ","
+                            - generic [ref=e2076]: "08"
+                          - text: sin interés
+                - switch "Favorito" [ref=e2078] [cursor=pointer]:
+                  - img [ref=e2079]
+            - listitem [ref=e2081]:
+              - generic [ref=e2083]:
+                - generic [ref=e2084]:
+                  - img [ref=e2086]
+                  - generic: APPLE TIENDA OFICIAL
+                - generic [ref=e2087]:
+                  - heading "Apple iPhone 17 (256 GB) - Negro - Distribuidor Autorizado" [level=3] [ref=e2088]:
+                    - link "Apple iPhone 17 (256 GB) - Negro - Distribuidor Autorizado" [ref=e2089]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-256-gb-negro-distribuidor-autorizado/p/MPE1055308917#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=26&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1082462432&sid=search
+                  - generic [ref=e2090]:
+                    - text: Apple
+                    - img "Tienda oficial" [ref=e2091]
+                  - generic [ref=e2093]:
+                    - img [ref=e2094]
+                    - text: "4.9"
+                  - generic [ref=e2096]:
+                    - 'img "Antes: 4299 soles" [ref=e2097]':
+                      - generic [ref=e2098]: S/
+                      - generic [ref=e2099]: "4.299"
+                    - generic [ref=e2100]:
+                      - 'img "Ahora: 3799 soles" [ref=e2101]':
+                        - generic [ref=e2102]: S/
+                        - generic [ref=e2103]: "3.799"
+                      - generic [ref=e2104]: 11% OFF
+                    - generic [ref=e2105]:
+                      - text: 12 cuotas de
+                      - img "316 soles con 58 céntimos" [ref=e2106]:
+                        - generic [ref=e2108]: S/
+                        - generic [ref=e2109]: "316"
+                        - generic [ref=e2110]: ","
+                        - generic [ref=e2111]: "58"
+                      - text: sin interés
+                  - generic [ref=e2114]:
+                    - img [ref=e2115]
+                    - text: Cupón
+                    - img "100 soles" [ref=e2117]:
+                      - generic [ref=e2119]: S/
+                      - generic [ref=e2120]: "100"
+                    - text: "OFF"
+                  - generic [ref=e2123]:
+                    - text: Llega gratis mañana
+                    - img "Enviado por FULL" [ref=e2124]
+                - switch "Favorito" [ref=e2127] [cursor=pointer]:
+                  - img [ref=e2128]
+            - listitem [ref=e2130]:
+              - generic [ref=e2132]:
+                - img [ref=e2135]
+                - generic [ref=e2136]:
+                  - heading "Apple iPhone 17 Pro (256 GB) - Naranja cósmico" [level=3] [ref=e2137]:
+                    - link "Apple iPhone 17 Pro (256 GB) - Naranja cósmico" [ref=e2138]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-pro-256-gb-naranja-cosmico/p/MPE55308774#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=27&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1084703820&sid=search
+                  - generic [ref=e2139]:
+                    - img [ref=e2140]
+                    - text: "4.7"
+                  - generic [ref=e2142]:
+                    - img "4300 soles" [ref=e2144]:
+                      - generic [ref=e2145]: S/
+                      - generic [ref=e2146]: "4.300"
+                    - generic [ref=e2147]:
+                      - text: 12 cuotas de
+                      - img "358 soles con 33 céntimos" [ref=e2148]:
+                        - generic [ref=e2150]: S/
+                        - generic [ref=e2151]: "358"
+                        - generic [ref=e2152]: ","
+                        - generic [ref=e2153]: "33"
+                      - text: sin interés
+                  - generic [ref=e2156]:
+                    - img [ref=e2157]
+                    - text: Cupón
+                    - img "100 soles" [ref=e2159]:
+                      - generic [ref=e2161]: S/
+                      - generic [ref=e2162]: "100"
+                    - text: "OFF"
+                  - generic [ref=e2164]:
+                    - text: Envío gratis
+                    - generic [ref=e2165]: Envío gratis
+                - switch "Favorito" [ref=e2167] [cursor=pointer]:
+                  - img [ref=e2168]
+            - listitem [ref=e2170]:
+              - generic [ref=e2172]:
+                - generic [ref=e2173]:
+                  - img [ref=e2175]
+                  - generic:
+                    - generic:
+                      - img
+                      - text: ¡ÚLTIMA!
+                - generic [ref=e2176]:
+                  - heading "Apple Iphone 15 128 Gb Rosa - Distribuidor Autorizado" [level=3] [ref=e2177]:
+                    - link "Apple Iphone 15 128 Gb Rosa - Distribuidor Autorizado" [ref=e2178]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-15-128-gb-rosa-distribuidor-autorizado/p/MPE1027172678#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=28&type=product&float_highlight=last_unit&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE958259068&sid=search
+                  - generic [ref=e2179]:
+                    - text: Apple
+                    - img "Tienda oficial" [ref=e2180]
+                  - generic [ref=e2182]:
+                    - img [ref=e2183]
+                    - text: "4.9"
+                  - generic [ref=e2185]:
+                    - img "3281 soles" [ref=e2187]:
+                      - generic [ref=e2188]: S/
+                      - generic [ref=e2189]: "3.281"
+                    - generic [ref=e2190]:
+                      - text: 12 cuotas de
+                      - img "273 soles con 50 céntimos" [ref=e2191]:
+                        - generic [ref=e2193]: S/
+                        - generic [ref=e2194]: "273"
+                        - generic [ref=e2195]: ","
+                        - generic [ref=e2196]: "50"
+                      - text: sin interés
+                  - generic [ref=e2199]:
+                    - img [ref=e2200]
+                    - text: Cupón
+                    - img "100 soles" [ref=e2202]:
+                      - generic [ref=e2204]: S/
+                      - generic [ref=e2205]: "100"
+                    - text: "OFF"
+                  - generic [ref=e2208]: Llega gratis mañana
+                - switch "Favorito" [ref=e2210] [cursor=pointer]:
+                  - img [ref=e2211]
+            - listitem [ref=e2213]:
+              - generic [ref=e2215]:
+                - img [ref=e2218]
+                - generic [ref=e2219]:
+                  - heading "Apple iPhone 17 Pro (256 GB) - Azul profundo" [level=3] [ref=e2220]:
+                    - link "Apple iPhone 17 Pro (256 GB) - Azul profundo" [ref=e2221]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-pro-256-gb-azul-profundo/p/MPE55308781#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=29&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1084703824&sid=search
+                  - generic [ref=e2222]:
+                    - img [ref=e2223]
+                    - text: "4.7"
+                  - generic [ref=e2225]:
+                    - img "4300 soles" [ref=e2227]:
+                      - generic [ref=e2228]: S/
+                      - generic [ref=e2229]: "4.300"
+                    - generic [ref=e2230]:
+                      - text: 12 cuotas de
+                      - img "358 soles con 33 céntimos" [ref=e2231]:
+                        - generic [ref=e2233]: S/
+                        - generic [ref=e2234]: "358"
+                        - generic [ref=e2235]: ","
+                        - generic [ref=e2236]: "33"
+                      - text: sin interés
+                  - generic [ref=e2239]:
+                    - img [ref=e2240]
+                    - text: Cupón
+                    - img "100 soles" [ref=e2242]:
+                      - generic [ref=e2244]: S/
+                      - generic [ref=e2245]: "100"
+                    - text: "OFF"
+                  - generic [ref=e2247]:
+                    - text: Envío gratis
+                    - generic [ref=e2248]: Envío gratis
+                - switch "Favorito" [ref=e2250] [cursor=pointer]:
+                  - img [ref=e2251]
+            - listitem [ref=e2253]:
+              - generic [ref=e2255]:
+                - img [ref=e2258]
+                - generic [ref=e2259]:
+                  - heading "Apple iPhone 16 (128 GB) - Rosa" [level=3] [ref=e2260]:
+                    - link "Apple iPhone 16 (128 GB) - Rosa" [ref=e2261]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-16-128-gb-rosa/p/MPE40287802#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=30&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1080869224&sid=search
+                  - generic [ref=e2262]:
+                    - img [ref=e2263]
+                    - text: "4.8"
+                  - generic [ref=e2265]:
+                    - img "2829 soles" [ref=e2267]:
+                      - generic [ref=e2268]: S/
+                      - generic [ref=e2269]: "2.829"
+                    - generic [ref=e2270]:
+                      - text: 6 cuotas de
+                      - img "471 soles con 54 céntimos" [ref=e2271]:
+                        - generic [ref=e2273]: S/
+                        - generic [ref=e2274]: "471"
+                        - generic [ref=e2275]: ","
+                        - generic [ref=e2276]: "54"
+                      - text: sin interés
+                  - generic [ref=e2279]:
+                    - img [ref=e2280]
+                    - text: Cupón
+                    - img "100 soles" [ref=e2282]:
+                      - generic [ref=e2284]: S/
+                      - generic [ref=e2285]: "100"
+                    - text: "OFF"
+                  - generic [ref=e2288]: Llega gratis hoy
+                  - generic [ref=e2289]:
+                    - generic [ref=e2290] [cursor=pointer]: Otra opción de compra
+                    - link "2999 soles 12 cuotas de 249 soles con 94 céntimos sin interés" [ref=e2291]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-16-128-gb-rosa/p/MPE40287802?offer_type=BEST_INSTALLMENTS#wid=MPE1081283762&sid=search
+                      - generic [ref=e2292]:
+                        - img "2999 soles" [ref=e2294]:
+                          - generic [ref=e2295]: S/
+                          - generic [ref=e2296]: "2.999"
+                        - generic [ref=e2297]:
+                          - text: 12 cuotas de
+                          - img "249 soles con 94 céntimos" [ref=e2298]:
+                            - generic [ref=e2300]: S/
+                            - generic [ref=e2301]: "249"
+                            - generic [ref=e2302]: ","
+                            - generic [ref=e2303]: "94"
+                          - text: sin interés
+                - switch "Favorito" [ref=e2305] [cursor=pointer]:
+                  - img [ref=e2306]
+            - listitem [ref=e2308]:
+              - generic [ref=e2310]:
+                - generic [ref=e2311]:
+                  - img [ref=e2313]
+                  - generic:
+                    - generic:
+                      - img
+                      - text: ÚLTIMAS 5
+                - generic [ref=e2314]:
+                  - heading "Apple iPhone 17 (256 GB) - Lavanda - Distribuidor Autorizado" [level=3] [ref=e2315]:
+                    - link "Apple iPhone 17 (256 GB) - Lavanda - Distribuidor Autorizado" [ref=e2316]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-256-gb-lavanda-distribuidor-autorizado/p/MPE1055308835#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=31&type=product&float_highlight=last_units&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE931232104&sid=search
+                  - generic [ref=e2317]:
+                    - text: Apple
+                    - img "Tienda oficial" [ref=e2318]
+                  - generic [ref=e2320]:
+                    - img [ref=e2321]
+                    - text: "4.9"
+                  - generic [ref=e2323]:
+                    - 'img "Antes: 4372 soles" [ref=e2324]':
+                      - generic [ref=e2325]: S/
+                      - generic [ref=e2326]: "4.372"
+                    - generic [ref=e2327]:
+                      - 'img "Ahora: 3909 soles" [ref=e2328]':
+                        - generic [ref=e2329]: S/
+                        - generic [ref=e2330]: "3.909"
+                      - generic [ref=e2331]: 10% OFF
+                    - generic [ref=e2332]:
+                      - text: 6 cuotas de
+                      - img "651 soles con 50 céntimos" [ref=e2333]:
+                        - generic [ref=e2335]: S/
+                        - generic [ref=e2336]: "651"
+                        - generic [ref=e2337]: ","
+                        - generic [ref=e2338]: "50"
+                      - text: sin interés
+                  - generic [ref=e2341]:
+                    - img [ref=e2342]
+                    - text: Cupón
+                    - img "100 soles" [ref=e2344]:
+                      - generic [ref=e2346]: S/
+                      - generic [ref=e2347]: "100"
+                    - text: "OFF"
+                  - generic [ref=e2350]: Llega gratis mañana
+                  - generic [ref=e2351]:
+                    - generic [ref=e2352] [cursor=pointer]: Otra opción de compra
+                    - 'link "Antes: 4372 soles Ahora: 4099 soles 6% OFF 12 cuotas de 341 soles con 58 céntimos sin interés" [ref=e2353]':
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-256-gb-lavanda-distribuidor-autorizado/p/MPE1055308835?offer_type=BEST_INSTALLMENTS#wid=MPE931401032&sid=search
+                      - generic [ref=e2354]:
+                        - 'img "Antes: 4372 soles" [ref=e2355]':
+                          - generic [ref=e2356]: S/
+                          - generic [ref=e2357]: "4.372"
+                        - generic [ref=e2358]:
+                          - 'img "Ahora: 4099 soles" [ref=e2359]':
+                            - generic [ref=e2360]: S/
+                            - generic [ref=e2361]: "4.099"
+                          - generic [ref=e2362]: 6% OFF
+                        - generic [ref=e2363]:
+                          - text: 12 cuotas de
+                          - img "341 soles con 58 céntimos" [ref=e2364]:
+                            - generic [ref=e2366]: S/
+                            - generic [ref=e2367]: "341"
+                            - generic [ref=e2368]: ","
+                            - generic [ref=e2369]: "58"
+                          - text: sin interés
+                - switch "Favorito" [ref=e2371] [cursor=pointer]:
+                  - img [ref=e2372]
+            - listitem [ref=e2374]:
+              - generic [ref=e2376]:
+                - generic [ref=e2377]:
+                  - img [ref=e2379]
+                  - generic: APPLE TIENDA OFICIAL
+                - generic [ref=e2380]:
+                  - heading "Apple iPhone 17 (256 GB) - Salvia - Distribuidor Autorizado" [level=3] [ref=e2381]:
+                    - link "Apple iPhone 17 (256 GB) - Salvia - Distribuidor Autorizado" [ref=e2382]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-256-gb-salvia-distribuidor-autorizado/p/MPE1055308843#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=32&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1082488460&sid=search
+                  - generic [ref=e2383]:
+                    - text: Apple
+                    - img "Tienda oficial" [ref=e2384]
+                  - generic [ref=e2386]:
+                    - img [ref=e2387]
+                    - text: "4.9"
+                  - generic [ref=e2389]:
+                    - 'img "Antes: 4299 soles" [ref=e2390]':
+                      - generic [ref=e2391]: S/
+                      - generic [ref=e2392]: "4.299"
+                    - generic [ref=e2393]:
+                      - 'img "Ahora: 3799 soles" [ref=e2394]':
+                        - generic [ref=e2395]: S/
+                        - generic [ref=e2396]: "3.799"
+                      - generic [ref=e2397]: 11% OFF
+                    - generic [ref=e2398]:
+                      - text: 12 cuotas de
+                      - img "316 soles con 58 céntimos" [ref=e2399]:
+                        - generic [ref=e2401]: S/
+                        - generic [ref=e2402]: "316"
+                        - generic [ref=e2403]: ","
+                        - generic [ref=e2404]: "58"
+                      - text: sin interés
+                  - generic [ref=e2407]:
+                    - img [ref=e2408]
+                    - text: Cupón
+                    - img "100 soles" [ref=e2410]:
+                      - generic [ref=e2412]: S/
+                      - generic [ref=e2413]: "100"
+                    - text: "OFF"
+                  - generic [ref=e2416]:
+                    - text: Llega gratis mañana
+                    - img "Enviado por FULL" [ref=e2417]
+                - switch "Favorito" [ref=e2420] [cursor=pointer]:
+                  - img [ref=e2421]
+            - listitem [ref=e2423]:
+              - generic [ref=e2425]:
+                - img [ref=e2428]
+                - generic [ref=e2429]:
+                  - heading "Apple iPhone 17 Pro Max (512 GB) - Color plata - Sólo eSIM" [level=3] [ref=e2430]:
+                    - link "Apple iPhone 17 Pro Max (512 GB) - Color plata - Sólo eSIM" [ref=e2431]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-pro-max-512-gb-color-plata-solo-esim/p/MPE54106941#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=33&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1084970828&sid=search
+                  - generic [ref=e2432]:
+                    - img [ref=e2433]
+                    - text: "4.9"
+                  - generic [ref=e2435]:
+                    - img "6390 soles" [ref=e2437]:
+                      - generic [ref=e2438]: S/
+                      - generic [ref=e2439]: "6.390"
+                    - generic [ref=e2440]:
+                      - text: 6 cuotas de
+                      - img "1065 soles" [ref=e2441]:
+                        - generic [ref=e2443]: S/
+                        - generic [ref=e2444]: "1.065"
+                      - text: sin interés
+                  - generic [ref=e2447]:
+                    - img [ref=e2448]
+                    - text: Cupón
+                    - img "100 soles" [ref=e2450]:
+                      - generic [ref=e2452]: S/
+                      - generic [ref=e2453]: "100"
+                    - text: "OFF"
+                  - generic [ref=e2456]: Llega gratis mañana
+                - switch "Favorito" [ref=e2458] [cursor=pointer]:
+                  - img [ref=e2459]
+            - listitem [ref=e2461]:
+              - generic [ref=e2463]:
+                - generic [ref=e2464]:
+                  - img [ref=e2466]
+                  - generic: APPLE TIENDA OFICIAL
+                - generic [ref=e2467]:
+                  - heading "Apple iPhone 17 Pro Max (256 GB) - Azul profundo - Distribuidor Autorizado" [level=3] [ref=e2468]:
+                    - link "Apple iPhone 17 Pro Max (256 GB) - Azul profundo - Distribuidor Autorizado" [ref=e2469]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-pro-max-256-gb-azul-profundo-distribuidor-autorizado/p/MPE1055308632#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=34&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1084061862&sid=search
+                  - generic [ref=e2470]:
+                    - text: Apple
+                    - img "Tienda oficial" [ref=e2471]
+                  - generic [ref=e2473]:
+                    - img [ref=e2474]
+                    - text: "4.9"
+                  - generic [ref=e2476]:
+                    - 'img "Antes: 6399 soles" [ref=e2477]':
+                      - generic [ref=e2478]: S/
+                      - generic [ref=e2479]: "6.399"
+                    - generic [ref=e2480]:
+                      - 'img "Ahora: 5699 soles" [ref=e2481]':
+                        - generic [ref=e2482]: S/
+                        - generic [ref=e2483]: "5.699"
+                      - generic [ref=e2484]: 10% OFF
+                    - generic [ref=e2485]:
+                      - text: 6 cuotas de
+                      - img "949 soles con 83 céntimos" [ref=e2486]:
+                        - generic [ref=e2488]: S/
+                        - generic [ref=e2489]: "949"
+                        - generic [ref=e2490]: ","
+                        - generic [ref=e2491]: "83"
+                      - text: sin interés
+                  - generic [ref=e2494]:
+                    - img [ref=e2495]
+                    - text: Cupón
+                    - img "100 soles" [ref=e2497]:
+                      - generic [ref=e2499]: S/
+                      - generic [ref=e2500]: "100"
+                    - text: "OFF"
+                  - generic [ref=e2503]:
+                    - text: Llega gratis mañana
+                    - img "Enviado por FULL" [ref=e2504]
+                  - generic [ref=e2506]:
+                    - generic [ref=e2507] [cursor=pointer]: Otra opción de compra
+                    - 'link "Antes: 6554 soles Ahora: 6139 soles 6% OFF 12 cuotas de 511 soles con 58 céntimos sin interés" [ref=e2508]':
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-pro-max-256-gb-azul-profundo-distribuidor-autorizado/p/MPE1055308632?offer_type=BEST_INSTALLMENTS#wid=MPE847239036&sid=search
+                      - generic [ref=e2509]:
+                        - 'img "Antes: 6554 soles" [ref=e2510]':
+                          - generic [ref=e2511]: S/
+                          - generic [ref=e2512]: "6.554"
+                        - generic [ref=e2513]:
+                          - 'img "Ahora: 6139 soles" [ref=e2514]':
+                            - generic [ref=e2515]: S/
+                            - generic [ref=e2516]: "6.139"
+                          - generic [ref=e2517]: 6% OFF
+                        - generic [ref=e2518]:
+                          - text: 12 cuotas de
+                          - img "511 soles con 58 céntimos" [ref=e2519]:
+                            - generic [ref=e2521]: S/
+                            - generic [ref=e2522]: "511"
+                            - generic [ref=e2523]: ","
+                            - generic [ref=e2524]: "58"
+                          - text: sin interés
+                - switch "Favorito" [ref=e2526] [cursor=pointer]:
+                  - img [ref=e2527]
+            - listitem [ref=e2529]:
+              - generic [ref=e2531]:
+                - generic [ref=e2532]:
+                  - img [ref=e2534]
+                  - generic: APPLE TIENDA OFICIAL
+                - generic [ref=e2535]:
+                  - heading "Apple iPhone 16 (128 GB) - Negro - Distribuidor Autorizado" [level=3] [ref=e2536]:
+                    - link "Apple iPhone 16 (128 GB) - Negro - Distribuidor Autorizado" [ref=e2537]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-16-128-gb-negro-distribuidor-autorizado/p/MPE1040287808#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=35&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1082488360&sid=search
+                  - generic [ref=e2538]:
+                    - text: Apple
+                    - img "Tienda oficial" [ref=e2539]
+                  - generic [ref=e2541]:
+                    - img [ref=e2542]
+                    - text: "4.9"
+                  - generic [ref=e2544]:
+                    - 'img "Antes: 3699 soles" [ref=e2545]':
+                      - generic [ref=e2546]: S/
+                      - generic [ref=e2547]: "3.699"
+                    - generic [ref=e2548]:
+                      - 'img "Ahora: 3299 soles" [ref=e2549]':
+                        - generic [ref=e2550]: S/
+                        - generic [ref=e2551]: "3.299"
+                      - generic [ref=e2552]: 10% OFF
+                    - generic [ref=e2553]:
+                      - text: 12 cuotas de
+                      - img "274 soles con 92 céntimos" [ref=e2554]:
+                        - generic [ref=e2556]: S/
+                        - generic [ref=e2557]: "274"
+                        - generic [ref=e2558]: ","
+                        - generic [ref=e2559]: "92"
+                      - text: sin interés
+                  - generic [ref=e2562]:
+                    - img [ref=e2563]
+                    - text: Cupón
+                    - img "100 soles" [ref=e2565]:
+                      - generic [ref=e2567]: S/
+                      - generic [ref=e2568]: "100"
+                    - text: "OFF"
+                  - generic [ref=e2571]:
+                    - text: Llega gratis mañana
+                    - img "Enviado por FULL" [ref=e2572]
+                - switch "Favorito" [ref=e2575] [cursor=pointer]:
+                  - img [ref=e2576]
+            - listitem [ref=e2578]:
+              - generic [ref=e2580]:
+                - generic [ref=e2581]:
+                  - img [ref=e2583]
+                  - generic: APPLE TIENDA OFICIAL
+                - generic [ref=e2584]:
+                  - heading "Apple iPhone 15 (128 GB) - Azul - Distribuidor Autorizado" [level=3] [ref=e2585]:
+                    - link "Apple iPhone 15 (128 GB) - Azul - Distribuidor Autorizado" [ref=e2586]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-15-128-gb-azul-distribuidor-autorizado/p/MPE1027172667#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=36&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1082501500&sid=search
+                  - generic [ref=e2587]:
+                    - text: Apple
+                    - img "Tienda oficial" [ref=e2588]
+                  - generic [ref=e2590]:
+                    - img [ref=e2591]
+                    - text: "4.9"
+                  - generic [ref=e2593]:
+                    - 'img "Antes: 3199 soles" [ref=e2594]':
+                      - generic [ref=e2595]: S/
+                      - generic [ref=e2596]: "3.199"
+                    - generic [ref=e2597]:
+                      - 'img "Ahora: 2799 soles" [ref=e2598]':
+                        - generic [ref=e2599]: S/
+                        - generic [ref=e2600]: "2.799"
+                      - generic [ref=e2601]: 12% OFF
+                    - generic [ref=e2602]:
+                      - text: 12 cuotas de
+                      - img "233 soles con 25 céntimos" [ref=e2603]:
+                        - generic [ref=e2605]: S/
+                        - generic [ref=e2606]: "233"
+                        - generic [ref=e2607]: ","
+                        - generic [ref=e2608]: "25"
+                      - text: sin interés
+                  - generic [ref=e2611]:
+                    - img [ref=e2612]
+                    - text: Cupón
+                    - img "100 soles" [ref=e2614]:
+                      - generic [ref=e2616]: S/
+                      - generic [ref=e2617]: "100"
+                    - text: "OFF"
+                  - generic [ref=e2620]:
+                    - text: Llega gratis mañana
+                    - img "Enviado por FULL" [ref=e2621]
+                - switch "Favorito" [ref=e2624] [cursor=pointer]:
+                  - img [ref=e2625]
+            - listitem [ref=e2627]:
+              - generic [ref=e2629]:
+                - generic [ref=e2630]:
+                  - generic:
+                    - generic: Disponible en 3 colores
+                  - img [ref=e2632]
+                - generic [ref=e2633]:
+                  - heading "Apple iPhone 16 Pro Max (256 GB) - Titanio del desierto" [level=3] [ref=e2634]:
+                    - link "Apple iPhone 16 Pro Max (256 GB) - Titanio del desierto" [ref=e2635]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-16-pro-max-256-gb-titanio-del-desierto/p/MPE40287856#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=37&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1075603558&sid=search
+                  - generic [ref=e2636]:
+                    - img [ref=e2637]
+                    - text: "4.8"
+                  - generic [ref=e2639]:
+                    - img "5999 soles" [ref=e2641]:
+                      - generic [ref=e2642]: S/
+                      - generic [ref=e2643]: "5.999"
+                    - generic [ref=e2644]:
+                      - text: 6 cuotas de
+                      - img "999 soles con 83 céntimos" [ref=e2645]:
+                        - generic [ref=e2647]: S/
+                        - generic [ref=e2648]: "999"
+                        - generic [ref=e2649]: ","
+                        - generic [ref=e2650]: "83"
+                      - text: sin interés
+                  - generic [ref=e2653]:
+                    - img [ref=e2654]
+                    - text: Cupón
+                    - img "100 soles" [ref=e2656]:
+                      - generic [ref=e2658]: S/
+                      - generic [ref=e2659]: "100"
+                    - text: "OFF"
+                  - generic [ref=e2662]: Llega gratis mañana
+                - switch "Favorito" [ref=e2664] [cursor=pointer]:
+                  - img [ref=e2665]
+            - listitem [ref=e2667]:
+              - generic [ref=e2669]:
+                - img [ref=e2672]
+                - generic [ref=e2673]:
+                  - heading "Apple iPhone 14 Pro Max (128 GB) - Morado oscuro - Excelente (Reacondicionado)" [level=3] [ref=e2674]:
+                    - link "Apple iPhone 14 Pro Max (128 GB) - Morado oscuro - Excelente (Reacondicionado)" [ref=e2675]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-14-pro-max-128-gb-morado-oscuro-excelente-reacondicionado/p/MPE2000136850#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=38&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE636095553&sid=search
+                  - generic [ref=e2676]:
+                    - img "2897 soles" [ref=e2678]:
+                      - generic [ref=e2679]: S/
+                      - generic [ref=e2680]: "2.897"
+                    - generic [ref=e2681]:
+                      - text: 6 cuotas de
+                      - img "482 soles con 98 céntimos" [ref=e2682]:
+                        - generic [ref=e2684]: S/
+                        - generic [ref=e2685]: "482"
+                        - generic [ref=e2686]: ","
+                        - generic [ref=e2687]: "98"
+                      - text: sin interés
+                  - generic [ref=e2690]:
+                    - img [ref=e2691]
+                    - text: Cupón
+                    - img "100 soles" [ref=e2693]:
+                      - generic [ref=e2695]: S/
+                      - generic [ref=e2696]: "100"
+                    - text: "OFF"
+                  - generic [ref=e2698]:
+                    - text: Envío gratis
+                    - generic [ref=e2699]: Envío gratis
+                  - generic [ref=e2700]: Reacondicionado
+                  - generic [ref=e2701]:
+                    - generic [ref=e2702] [cursor=pointer]: Otra opción de compra
+                    - 'link "Antes: 6598 soles Ahora: 2999 soles 54% OFF 12 cuotas de 249 soles con 92 céntimos sin interés" [ref=e2703]':
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-14-pro-max-128-gb-morado-oscuro-excelente-reacondicionado/p/MPE2000136850?offer_type=BEST_INSTALLMENTS#wid=MPE1062275842&sid=search
+                      - generic [ref=e2704]:
+                        - 'img "Antes: 6598 soles" [ref=e2705]':
+                          - generic [ref=e2706]: S/
+                          - generic [ref=e2707]: "6.598"
+                        - generic [ref=e2708]:
+                          - 'img "Ahora: 2999 soles" [ref=e2709]':
+                            - generic [ref=e2710]: S/
+                            - generic [ref=e2711]: "2.999"
+                          - generic [ref=e2712]: 54% OFF
+                        - generic [ref=e2713]:
+                          - text: 12 cuotas de
+                          - img "249 soles con 92 céntimos" [ref=e2714]:
+                            - generic [ref=e2716]: S/
+                            - generic [ref=e2717]: "249"
+                            - generic [ref=e2718]: ","
+                            - generic [ref=e2719]: "92"
+                          - text: sin interés
+                - switch "Favorito" [ref=e2721] [cursor=pointer]:
+                  - img [ref=e2722]
+            - listitem [ref=e2724]:
+              - generic [ref=e2726]:
+                - generic [ref=e2727]:
+                  - img [ref=e2729]
+                  - generic:
+                    - generic:
+                      - img
+                      - text: OFERTA IMPERDIBLE
+                - generic [ref=e2730]:
+                  - heading "Apple iPhone 14 (128 GB) - Medianoche - Excelente (Reacondicionado)" [level=3] [ref=e2731]:
+                    - link "Apple iPhone 14 (128 GB) - Medianoche - Excelente (Reacondicionado)" [ref=e2732]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-14-128-gb-medianoche-excelente-reacondicionado/p/MPE2000081745#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=39&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE998716270&sid=search
+                  - generic [ref=e2733]:
+                    - text: Reolink
+                    - img "Tienda oficial" [ref=e2734]
+                  - generic [ref=e2736]:
+                    - img [ref=e2737]
+                    - text: "4.6"
+                  - generic [ref=e2739]:
+                    - 'img "Antes: 2329 soles" [ref=e2740]':
+                      - generic [ref=e2741]: S/
+                      - generic [ref=e2742]: "2.329"
+                    - generic [ref=e2743]:
+                      - 'img "Ahora: 1499 soles" [ref=e2744]':
+                        - generic [ref=e2745]: S/
+                        - generic [ref=e2746]: "1.499"
+                      - generic [ref=e2747]: 35% OFF
+                    - generic [ref=e2748]:
+                      - text: 6 cuotas de
+                      - img "249 soles con 83 céntimos" [ref=e2749]:
+                        - generic [ref=e2751]: S/
+                        - generic [ref=e2752]: "249"
+                        - generic [ref=e2753]: ","
+                        - generic [ref=e2754]: "83"
+                      - text: sin interés
+                  - generic [ref=e2757]:
+                    - img [ref=e2758]
+                    - text: Cupón
+                    - img "100 soles" [ref=e2760]:
+                      - generic [ref=e2762]: S/
+                      - generic [ref=e2763]: "100"
+                    - text: "OFF"
+                  - generic [ref=e2766]: Llega gratis mañana
+                  - generic [ref=e2767]: Reacondicionado
+                - switch "Favorito" [ref=e2769] [cursor=pointer]:
+                  - img [ref=e2770]
+            - listitem [ref=e2772]:
+              - generic [ref=e2774]:
+                - img [ref=e2777]
+                - generic [ref=e2778]:
+                  - heading "Apple iPhone 17 (256 GB) - Lavanda - Sólo eSIM" [level=3] [ref=e2779]:
+                    - link "Apple iPhone 17 (256 GB) - Lavanda - Sólo eSIM" [ref=e2780]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-256-gb-lavanda-solo-esim/p/MPE54107044#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=40&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1082891176&sid=search
+                  - generic [ref=e2781]:
+                    - img [ref=e2782]
+                    - text: "4.8"
+                  - generic [ref=e2784]:
+                    - 'img "Antes: 8000 soles" [ref=e2785]':
+                      - generic [ref=e2786]: S/
+                      - generic [ref=e2787]: "8.000"
+                    - generic [ref=e2788]:
+                      - 'img "Ahora: 3150 soles" [ref=e2789]':
+                        - generic [ref=e2790]: S/
+                        - generic [ref=e2791]: "3.150"
+                      - generic [ref=e2792]: 60% OFF
+                    - generic [ref=e2793]:
+                      - text: 6 cuotas de
+                      - img "525 soles" [ref=e2794]:
+                        - generic [ref=e2796]: S/
+                        - generic [ref=e2797]: "525"
+                      - text: sin interés
+                  - generic [ref=e2800]:
+                    - img [ref=e2801]
+                    - text: Cupón
+                    - img "100 soles" [ref=e2803]:
+                      - generic [ref=e2805]: S/
+                      - generic [ref=e2806]: "100"
+                    - text: "OFF"
+                  - generic [ref=e2809]: Llega gratis hoy
+                - switch "Favorito" [ref=e2811] [cursor=pointer]:
+                  - img [ref=e2812]
+            - listitem [ref=e2814]:
+              - generic [ref=e2816]:
+                - img [ref=e2819]
+                - generic [ref=e2820]:
+                  - heading "Apple iPhone 17 Pro Max (256 GB) - Color plata - Sólo eSIM" [level=3] [ref=e2821]:
+                    - link "Apple iPhone 17 Pro Max (256 GB) - Color plata - Sólo eSIM" [ref=e2822]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-pro-max-256-gb-color-plata-solo-esim/p/MPE54106937#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=41&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1084681050&sid=search
+                  - generic [ref=e2823]:
+                    - img [ref=e2824]
+                    - text: "4.9"
+                  - generic [ref=e2826]:
+                    - 'img "Antes: 6855 soles" [ref=e2827]':
+                      - generic [ref=e2828]: S/
+                      - generic [ref=e2829]: "6.855"
+                    - generic [ref=e2830]:
+                      - 'img "Ahora: 4949 soles" [ref=e2831]':
+                        - generic [ref=e2832]: S/
+                        - generic [ref=e2833]: "4.949"
+                      - generic [ref=e2834]: 27% OFF
+                    - generic [ref=e2835]:
+                      - text: 6 cuotas de
+                      - img "824 soles con 83 céntimos" [ref=e2836]:
+                        - generic [ref=e2838]: S/
+                        - generic [ref=e2839]: "824"
+                        - generic [ref=e2840]: ","
+                        - generic [ref=e2841]: "83"
+                      - text: sin interés
+                  - generic [ref=e2844]:
+                    - img [ref=e2845]
+                    - text: Cupón
+                    - img "100 soles" [ref=e2847]:
+                      - generic [ref=e2849]: S/
+                      - generic [ref=e2850]: "100"
+                    - text: "OFF"
+                  - generic [ref=e2853]: Llega gratis mañana
+                  - generic [ref=e2854]:
+                    - generic [ref=e2855] [cursor=pointer]: Otra opción de compra
+                    - link "5295 soles 12 cuotas de 441 soles con 25 céntimos sin interés" [ref=e2856]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-pro-max-256-gb-color-plata-solo-esim/p/MPE54106937?offer_type=BEST_INSTALLMENTS#wid=MPE1080693022&sid=search
+                      - generic [ref=e2857]:
+                        - img "5295 soles" [ref=e2859]:
+                          - generic [ref=e2860]: S/
+                          - generic [ref=e2861]: "5.295"
+                        - generic [ref=e2862]:
+                          - text: 12 cuotas de
+                          - img "441 soles con 25 céntimos" [ref=e2863]:
+                            - generic [ref=e2865]: S/
+                            - generic [ref=e2866]: "441"
+                            - generic [ref=e2867]: ","
+                            - generic [ref=e2868]: "25"
+                          - text: sin interés
+                - switch "Favorito" [ref=e2870] [cursor=pointer]:
+                  - img [ref=e2871]
+            - listitem [ref=e2873]:
+              - generic [ref=e2875]:
+                - generic [ref=e2876]:
+                  - generic:
+                    - generic: Disponible en 4 colores
+                  - img [ref=e2878]
+                - generic [ref=e2879]:
+                  - heading "Apple iPhone 15 128 GB Negro" [level=3] [ref=e2880]:
+                    - link "Apple iPhone 15 128 GB Negro" [ref=e2881]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-15-128-gb-negro/p/MPE27172677#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=42&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1078558128&sid=search
+                  - generic [ref=e2882]:
+                    - img [ref=e2883]
+                    - text: "4.8"
+                  - generic [ref=e2885]:
+                    - 'img "Antes: 2999 soles" [ref=e2886]':
+                      - generic [ref=e2887]: S/
+                      - generic [ref=e2888]: "2.999"
+                    - generic [ref=e2889]:
+                      - 'img "Ahora: 2499 soles" [ref=e2890]':
+                        - generic [ref=e2891]: S/
+                        - generic [ref=e2892]: "2.499"
+                      - generic [ref=e2893]: 16% OFF
+                    - generic [ref=e2894]:
+                      - text: 6 cuotas de
+                      - img "416 soles con 50 céntimos" [ref=e2895]:
+                        - generic [ref=e2897]: S/
+                        - generic [ref=e2898]: "416"
+                        - generic [ref=e2899]: ","
+                        - generic [ref=e2900]: "50"
+                      - text: sin interés
+                  - generic [ref=e2903]:
+                    - img [ref=e2904]
+                    - text: Cupón
+                    - img "100 soles" [ref=e2906]:
+                      - generic [ref=e2908]: S/
+                      - generic [ref=e2909]: "100"
+                    - text: "OFF"
+                  - generic [ref=e2911]:
+                    - text: Envío gratis
+                    - generic [ref=e2912]: Envío gratis
+                  - generic [ref=e2913]:
+                    - generic [ref=e2914] [cursor=pointer]: Otra opción de compra
+                    - 'link "Antes: 3152 soles Ahora: 2640 soles 16% OFF 12 cuotas de 220 soles sin interés" [ref=e2915]':
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-15-128-gb-negro/p/MPE27172677?offer_type=BEST_INSTALLMENTS#wid=MPE636059315&sid=search
+                      - generic [ref=e2916]:
+                        - 'img "Antes: 3152 soles" [ref=e2917]':
+                          - generic [ref=e2918]: S/
+                          - generic [ref=e2919]: "3.152"
+                        - generic [ref=e2920]:
+                          - 'img "Ahora: 2640 soles" [ref=e2921]':
+                            - generic [ref=e2922]: S/
+                            - generic [ref=e2923]: "2.640"
+                          - generic [ref=e2924]: 16% OFF
+                        - generic [ref=e2925]:
+                          - text: 12 cuotas de
+                          - img "220 soles" [ref=e2926]:
+                            - generic [ref=e2928]: S/
+                            - generic [ref=e2929]: "220"
+                          - text: sin interés
+                - switch "Favorito" [ref=e2931] [cursor=pointer]:
+                  - img [ref=e2932]
+            - listitem [ref=e2934]:
+              - generic [ref=e2936]:
+                - generic [ref=e2937]:
+                  - generic:
+                    - generic: Disponible en 4 colores
+                  - img [ref=e2939]
+                - generic [ref=e2940]:
+                  - heading "Apple iPhone 15 Pro Max (256 GB) - Titanio Azul - Excelente (Reacondicionado)" [level=3] [ref=e2941]:
+                    - link "Apple iPhone 15 Pro Max (256 GB) - Titanio Azul - Excelente (Reacondicionado)" [ref=e2942]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-15-pro-max-256-gb-titanio-azul-excelente-reacondicionado/p/MPE2000048511#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=43&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1067476686&sid=search
+                  - generic [ref=e2943]:
+                    - img "3199 soles" [ref=e2945]:
+                      - generic [ref=e2946]: S/
+                      - generic [ref=e2947]: "3.199"
+                    - generic [ref=e2948]:
+                      - text: 12 cuotas de
+                      - img "266 soles con 58 céntimos" [ref=e2949]:
+                        - generic [ref=e2951]: S/
+                        - generic [ref=e2952]: "266"
+                        - generic [ref=e2953]: ","
+                        - generic [ref=e2954]: "58"
+                      - text: sin interés
+                  - generic [ref=e2957]:
+                    - img [ref=e2958]
+                    - text: Cupón
+                    - img "100 soles" [ref=e2960]:
+                      - generic [ref=e2962]: S/
+                      - generic [ref=e2963]: "100"
+                    - text: "OFF"
+                  - generic [ref=e2966]: Llega gratis mañana
+                  - generic [ref=e2967]: Reacondicionado
+                - switch "Favorito" [ref=e2969] [cursor=pointer]:
+                  - img [ref=e2970]
+            - listitem [ref=e2972]:
+              - generic [ref=e2974]:
+                - generic [ref=e2975]:
+                  - img [ref=e2977]
+                  - generic:
+                    - generic:
+                      - img
+                      - text: ÚLTIMAS 3
+                - generic [ref=e2978]:
+                  - heading "Apple iPhone 17 Pro (512 GB) - Azul profundo - Distribuidor Autorizado" [level=3] [ref=e2979]:
+                    - link "Apple iPhone 17 Pro (512 GB) - Azul profundo - Distribuidor Autorizado" [ref=e2980]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-pro-512-gb-azul-profundo-distribuidor-autorizado/p/MPE1055308802#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=44&type=product&float_highlight=last_units&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE977109004&sid=search
+                  - generic [ref=e2981]:
+                    - text: Apple
+                    - img "Tienda oficial" [ref=e2982]
+                  - generic [ref=e2984]:
+                    - 'img "Antes: 7099 soles" [ref=e2985]':
+                      - generic [ref=e2986]: S/
+                      - generic [ref=e2987]: "7.099"
+                    - generic [ref=e2988]:
+                      - 'img "Ahora: 6582 soles" [ref=e2989]':
+                        - generic [ref=e2990]: S/
+                        - generic [ref=e2991]: "6.582"
+                      - generic [ref=e2992]: 7% OFF
+                    - generic [ref=e2993]:
+                      - text: 12 cuotas de
+                      - img "548 soles con 54 céntimos" [ref=e2994]:
+                        - generic [ref=e2996]: S/
+                        - generic [ref=e2997]: "548"
+                        - generic [ref=e2998]: ","
+                        - generic [ref=e2999]: "54"
+                      - text: sin interés
+                  - generic [ref=e3002]:
+                    - img [ref=e3003]
+                    - text: Cupón
+                    - img "100 soles" [ref=e3005]:
+                      - generic [ref=e3007]: S/
+                      - generic [ref=e3008]: "100"
+                    - text: "OFF"
+                  - generic [ref=e3011]: Llega gratis mañana
+                - switch "Favorito" [ref=e3013] [cursor=pointer]:
+                  - img [ref=e3014]
+            - listitem [ref=e3016]:
+              - generic [ref=e3018]:
+                - img [ref=e3021]
+                - generic [ref=e3022]:
+                  - heading "Apple iPhone 17 Pro Max (512 GB) - Color plata" [level=3] [ref=e3023]:
+                    - link "Apple iPhone 17 Pro Max (512 GB) - Color plata" [ref=e3024]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-pro-max-512-gb-color-plata/p/MPE55308649#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=45&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1084716348&sid=search
+                  - generic [ref=e3025]:
+                    - img [ref=e3026]
+                    - text: "4.8"
+                  - generic [ref=e3028]:
+                    - img "5500 soles" [ref=e3030]:
+                      - generic [ref=e3031]: S/
+                      - generic [ref=e3032]: "5.500"
+                    - generic [ref=e3033]:
+                      - text: 12 cuotas de
+                      - img "458 soles con 33 céntimos" [ref=e3034]:
+                        - generic [ref=e3036]: S/
+                        - generic [ref=e3037]: "458"
+                        - generic [ref=e3038]: ","
+                        - generic [ref=e3039]: "33"
+                      - text: sin interés
+                  - generic [ref=e3042]:
+                    - img [ref=e3043]
+                    - text: Cupón
+                    - img "100 soles" [ref=e3045]:
+                      - generic [ref=e3047]: S/
+                      - generic [ref=e3048]: "100"
+                    - text: "OFF"
+                  - generic [ref=e3050]:
+                    - text: Envío gratis
+                    - generic [ref=e3051]: Envío gratis
+                - switch "Favorito" [ref=e3053] [cursor=pointer]:
+                  - img [ref=e3054]
+            - listitem [ref=e3056]:
+              - generic [ref=e3058]:
+                - img [ref=e3061]
+                - generic [ref=e3062]:
+                  - heading "Apple iPhone 17 (256 GB) - Salvia - Sólo eSIM" [level=3] [ref=e3063]:
+                    - link "Apple iPhone 17 (256 GB) - Salvia - Sólo eSIM" [ref=e3064]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-256-gb-salvia-solo-esim/p/MPE54107041#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=46&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1082865114&sid=search
+                  - generic [ref=e3065]:
+                    - img [ref=e3066]
+                    - text: "4.8"
+                  - generic [ref=e3068]:
+                    - 'img "Antes: 8000 soles" [ref=e3069]':
+                      - generic [ref=e3070]: S/
+                      - generic [ref=e3071]: "8.000"
+                    - generic [ref=e3072]:
+                      - 'img "Ahora: 3150 soles" [ref=e3073]':
+                        - generic [ref=e3074]: S/
+                        - generic [ref=e3075]: "3.150"
+                      - generic [ref=e3076]: 60% OFF
+                    - generic [ref=e3077]:
+                      - text: 6 cuotas de
+                      - img "525 soles" [ref=e3078]:
+                        - generic [ref=e3080]: S/
+                        - generic [ref=e3081]: "525"
+                      - text: sin interés
+                  - generic [ref=e3084]:
+                    - img [ref=e3085]
+                    - text: Cupón
+                    - img "100 soles" [ref=e3087]:
+                      - generic [ref=e3089]: S/
+                      - generic [ref=e3090]: "100"
+                    - text: "OFF"
+                  - generic [ref=e3093]: Llega gratis hoy
+                  - generic [ref=e3094]:
+                    - generic [ref=e3095] [cursor=pointer]: Otra opción de compra
+                    - 'link "Antes: 8000 soles Ahora: 3365 soles 57% OFF 12 cuotas de 280 soles con 42 céntimos sin interés" [ref=e3096]':
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-256-gb-salvia-solo-esim/p/MPE54107041?offer_type=BEST_INSTALLMENTS#wid=MPE1082218494&sid=search
+                      - generic [ref=e3097]:
+                        - 'img "Antes: 8000 soles" [ref=e3098]':
+                          - generic [ref=e3099]: S/
+                          - generic [ref=e3100]: "8.000"
+                        - generic [ref=e3101]:
+                          - 'img "Ahora: 3365 soles" [ref=e3102]':
+                            - generic [ref=e3103]: S/
+                            - generic [ref=e3104]: "3.365"
+                          - generic [ref=e3105]: 57% OFF
+                        - generic [ref=e3106]:
+                          - text: 12 cuotas de
+                          - img "280 soles con 42 céntimos" [ref=e3107]:
+                            - generic [ref=e3109]: S/
+                            - generic [ref=e3110]: "280"
+                            - generic [ref=e3111]: ","
+                            - generic [ref=e3112]: "42"
+                          - text: sin interés
+                - switch "Favorito" [ref=e3114] [cursor=pointer]:
+                  - img [ref=e3115]
+            - listitem [ref=e3117]:
+              - generic [ref=e3119]:
+                - img [ref=e3122]
+                - generic [ref=e3123]:
+                  - heading "Apple iPhone 17 Pro Max (1 TB) - Naranja cósmico" [level=3] [ref=e3124]:
+                    - link "Apple iPhone 17 Pro Max (1 TB) - Naranja cósmico" [ref=e3125]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-pro-max-1-tb-naranja-cosmico/p/MPE55308703#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=47&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE907105194&sid=search
+                  - generic [ref=e3126]:
+                    - text: Cases World
+                    - img "Tienda oficial" [ref=e3127]
+                  - generic [ref=e3129]:
+                    - 'img "Antes: 8599 soles" [ref=e3130]':
+                      - generic [ref=e3131]: S/
+                      - generic [ref=e3132]: "8.599"
+                    - generic [ref=e3133]:
+                      - 'img "Ahora: 7325 soles" [ref=e3134]':
+                        - generic [ref=e3135]: S/
+                        - generic [ref=e3136]: "7.325"
+                      - generic [ref=e3137]: 14% OFF
+                    - generic [ref=e3138]:
+                      - text: 6 cuotas de
+                      - img "1220 soles" [ref=e3139]:
+                        - generic [ref=e3141]: S/
+                        - generic [ref=e3142]: "1.220"
+                      - text: sin interés
+                  - generic [ref=e3145]:
+                    - img [ref=e3146]
+                    - text: Cupón
+                    - img "100 soles" [ref=e3148]:
+                      - generic [ref=e3150]: S/
+                      - generic [ref=e3151]: "100"
+                    - text: "OFF"
+                  - generic [ref=e3154]: Llega gratis hoy
+                - switch "Favorito" [ref=e3156] [cursor=pointer]:
+                  - img [ref=e3157]
+            - listitem [ref=e3159]:
+              - generic [ref=e3161]:
+                - img [ref=e3164]
+                - generic [ref=e3165]:
+                  - heading "Apple iPhone 17 Pro Max (512 GB) - Naranja cósmico" [level=3] [ref=e3166]:
+                    - link "Apple iPhone 17 Pro Max (512 GB) - Naranja cósmico" [ref=e3167]:
+                      - /url: https://www.mercadolibre.com.pe/apple-iphone-17-pro-max-512-gb-naranja-cosmico/p/MPE55308659#polycard_client=search-desktop&be_origin=backend&search_layout=grid&position=48&type=product&tracking_id=b8918e6d-e4dd-405f-b6e8-6f76059a5fef&wid=MPE1083558058&sid=search
+                  - generic [ref=e3168]:
+                    - img [ref=e3169]
+                    - text: "4.8"
+                  - generic [ref=e3171]:
+                    - img "5900 soles" [ref=e3173]:
+                      - generic [ref=e3174]: S/
+                      - generic [ref=e3175]: "5.900"
+                    - generic [ref=e3176]:
+                      - text: 6 cuotas de
+                      - img "983 soles con 33 céntimos" [ref=e3177]:
+                        - generic [ref=e3179]: S/
+                        - generic [ref=e3180]: "983"
+                        - generic [ref=e3181]: ","
+                        - generic [ref=e3182]: "33"
+                      - text: sin interés
+                  - generic [ref=e3185]:
+                    - img [ref=e3186]
+                    - text: Cupón
+                    - img "100 soles" [ref=e3188]:
+                      - generic [ref=e3190]: S/
+                      - generic [ref=e3191]: "100"
+                    - text: "OFF"
+                  - generic [ref=e3193]:
+                    - text: Envío gratis
+                    - generic [ref=e3194]: Envío gratis
+                - switch "Favorito" [ref=e3196] [cursor=pointer]:
+                  - img [ref=e3197]
+          - navigation "Paginación" [ref=e3199]:
+            - list [ref=e3200]:
+              - listitem [ref=e3201]:
+                - link "Ir a la página 1" [ref=e3202]:
+                  - /url: ""
+                  - text: "1"
+              - listitem [ref=e3203]:
+                - link "Ir a la página 2" [ref=e3204] [cursor=pointer]:
+                  - /url: ""
+                  - text: "2"
+              - listitem [ref=e3205]:
+                - link "Ir a la página 3" [ref=e3206] [cursor=pointer]:
+                  - /url: ""
+                  - text: "3"
+              - listitem [ref=e3207]:
+                - link "Ir a la página 4" [ref=e3208] [cursor=pointer]:
+                  - /url: ""
+                  - text: "4"
+              - listitem [ref=e3209]:
+                - link "Ir a la página 5" [ref=e3210] [cursor=pointer]:
+                  - /url: ""
+                  - text: "5"
+              - listitem [ref=e3211]:
+                - link "Ir a la página 6" [ref=e3212] [cursor=pointer]:
+                  - /url: ""
+                  - text: "6"
+              - listitem [ref=e3213]:
+                - link "Ir a la página 7" [ref=e3214] [cursor=pointer]:
+                  - /url: ""
+                  - text: "7"
+              - listitem [ref=e3215]:
+                - link "Ir a la página 8" [ref=e3216] [cursor=pointer]:
+                  - /url: ""
+                  - text: "8"
+              - listitem [ref=e3217]:
+                - link "Ir a la página 9" [ref=e3218] [cursor=pointer]:
+                  - /url: ""
+                  - text: "9"
+              - listitem [ref=e3219]:
+                - link "Ir a la página 10" [ref=e3220] [cursor=pointer]:
+                  - /url: ""
+                  - text: "10"
+              - listitem [ref=e3221]:
+                - link "Siguiente" [ref=e3222] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e3223]: Siguiente
+                  - img [ref=e3224]
+          - generic [ref=e3227]:
+            - img [ref=e3230]
+            - paragraph [ref=e3235]: El envío gratis está sujeto al peso, precio y la distancia del envío.
+      - generic [ref=e3241]:
+        - generic [ref=e3244]:
+          - heading "iphone" [level=2] [ref=e3245]
+          - generic [ref=e3247]:
+            - generic [ref=e3249]:
+              - paragraph [ref=e3250]:
+                - text: El iPhone es
+                - strong [ref=e3252]: uno de los dispositivos móviles más influyentes y avanzados del mundo, diseñado por Apple para ofrecer una combinación excepcional de innovación, rendimiento y diseño sofisticado
+                - text: . Conocido por su potencia, pantallas de alta calidad y cámaras de última generación, el iPhone brinda una experiencia fluida y optimizada a través del sistema operativo iOS.
+              - paragraph [ref=e3253]
+              - paragraph [ref=e3254]:
+                - text: Desde su lanzamiento en 2007,
+                - strong [ref=e3256]: ha marcado el estándar en tecnología móvil, integrando características como seguridad biométrica, realidad aumentada y una conectividad impecable
+                - generic [ref=e3257]:
+                  - text: con el ecosistema Apple, consolidándose como un referente en el mercado de los
+                  - link "smartphones" [ref=e3258]:
+                    - /url: https://listado.mercadolibre.com.pe/smartphones
+                  - text: .
+              - paragraph [ref=e3259]
+              - paragraph [ref=e3260]
+              - heading "Características generales de iPhone" [level=3] [ref=e3261]:
+                - strong [ref=e3263]: Características generales de iPhone
+              - paragraph [ref=e3264]
+              - heading "Diseño" [level=4] [ref=e3265]:
+                - strong [ref=e3267]: Diseño
+              - paragraph [ref=e3268]:
+                - text: El iPhone
+                - strong [ref=e3270]: se distingue por su diseño elegante y minimalista, con una estructura de aluminio aeroespacial o acero inoxidable combinada con vidrio de alta resistencia
+                - text: . Sus bordes redondeados y acabados en diversos colores le otorgan una apariencia sofisticada y cómoda al tacto.
+              - paragraph [ref=e3271]:
+                - text: Además,
+                - strong [ref=e3273]: cuenta con certificación IP68 en la mayoría de los modelos
+                - text: ", garantizando resistencia al agua y al polvo para mayor durabilidad."
+              - paragraph [ref=e3274]
+              - heading "Pantalla de iPhone" [level=4] [ref=e3275]:
+                - strong [ref=e3277]: Pantalla de iPhone
+              - paragraph [ref=e3278]:
+                - strong [ref=e3280]: Equipado con pantallas Retina o Super Retina XDR, el iPhone ofrece imágenes nítidas y colores vibrantes con una alta fidelidad cromática
+                - text: . Gracias a tecnologías como True Tone y la amplia gama de colores P3, la pantalla ajusta el brillo y los tonos automáticamente según las condiciones de iluminación ambiental.
+              - paragraph [ref=e3281]:
+                - text: Dependiendo del modelo,
+                - strong [ref=e3283]: los tamaños de pantalla varían entre 5.4 y 6.7 pulgadas
+                - text: ", brindando opciones tanto compactas como de gran formato."
+              - paragraph [ref=e3284]
+              - heading "Procesador potente" [level=4] [ref=e3285]:
+                - strong [ref=e3287]: Procesador potente
+              - paragraph [ref=e3288]:
+                - text: Los iPhone están
+                - strong [ref=e3290]: equipados con procesadores de la serie A de Apple, como el A14, A15 o A16 Bionic
+                - text: ", optimizados para un rendimiento eficiente y rápido. Estos chips garantizan un desempeño superior en aplicaciones exigentes, desde videojuegos hasta edición de video en 4K. Además, integran un motor neuronal avanzado que mejora las capacidades de inteligencia artificial y aprendizaje automático."
+              - paragraph [ref=e3291]
+              - heading "Sistema operativo" [level=4] [ref=e3292]:
+                - strong [ref=e3294]: Sistema operativo
+              - paragraph [ref=e3295]:
+                - text: El iPhone
+                - strong [ref=e3297]: funciona con iOS
+                - text: ","
+                - strong [ref=e3299]: un sistema operativo reconocido por su estabilidad, seguridad y facilidad de uso
+                - text: . Apple proporciona actualizaciones constantes durante varios años, asegurando nuevas funciones, mejoras en el rendimiento y protección contra vulnerabilidades. Su perfecta integración con otros dispositivos Apple, como MacBooks, iPads y Apple Watches, maximiza la productividad y la conectividad del usuario.
+              - paragraph [ref=e3300]
+              - heading "Cámaras avanzadas" [level=4] [ref=e3301]:
+                - strong [ref=e3303]: Cámaras avanzadas
+              - paragraph [ref=e3304]:
+                - strong [ref=e3306]: El sistema fotográfico del iPhone está compuesto por sensores de alta resolución y tecnologías como Deep Fusion y Smart HDR
+                - text: para mejorar la calidad de las imágenes. Los modelos más recientes incluyen
+                - strong [ref=e3308]
+                - text: cámaras principales de 12 MP o más, con opciones de lentes gran angular y ultra gran angular. Además, ofrecen grabación en 4K, modo nocturno optimizado y compatibilidad con formatos profesionales como ProRAW y ProRes.
+              - paragraph [ref=e3309]
+              - heading "Autonomía de la batería" [level=4] [ref=e3310]:
+                - strong [ref=e3312]: Autonomía de la batería
+              - paragraph [ref=e3313]:
+                - text: Las baterías del iPhone están
+                - strong [ref=e3315]: diseñadas para ofrecer un rendimiento eficiente, con autonomía para un día completo de uso moderado
+                - generic [ref=e3316]:
+                  - text: . Los modelos más actuales son compatibles con carga rápida mediante cable y carga inalámbrica
+                  - link "MagSafe" [ref=e3317]:
+                    - /url: https://listado.mercadolibre.com.pe/magsafe
+                  - text: . Gracias a la optimización del hardware y software, el consumo energético se adapta a las necesidades del usuario, maximizando la duración de la batería.
+              - paragraph [ref=e3318]
+              - heading "Seguridad" [level=4] [ref=e3319]:
+                - strong [ref=e3321]: Seguridad
+              - paragraph [ref=e3322]:
+                - text: El iPhone
+                - strong [ref=e3324]: incorpora avanzados sistemas de autenticación biométrica para una protección óptima de los datos
+                - text: . Face ID, basado en sensores de reconocimiento facial en 3D, permite un desbloqueo seguro y rápido, mientras que Touch ID sigue presente en algunos modelos con lector de huellas dactilares. Ambos métodos ofrecen seguridad de nivel avanzado y son compatibles con aplicaciones y pagos móviles.
+              - paragraph [ref=e3325]
+              - heading "Opciones de almacenamiento" [level=4] [ref=e3326]:
+                - strong [ref=e3328]: Opciones de almacenamiento
+              - paragraph [ref=e3329]:
+                - text: Apple ofrece el iPhone en distintas
+                - strong [ref=e3331]: configuraciones de almacenamiento interno, que van desde 64 GB hasta 1 TB
+                - text: en los modelos más avanzados. Esto permite a los usuarios elegir la capacidad adecuada según sus necesidades de fotos, videos y aplicaciones. Aunque no cuenta con ranura para tarjetas microSD, el almacenamiento en la nube con iCloud proporciona una solución eficiente para gestionar archivos.
+              - paragraph [ref=e3332]
+              - heading "Conectividad de iPhone" [level=4] [ref=e3333]:
+                - strong [ref=e3335]: Conectividad de iPhone
+              - paragraph [ref=e3336]:
+                - text: El iPhone
+                - strong [ref=e3338]: integra tecnología de última generación en conectividad, con Wi-Fi 6 o 6E, Bluetooth 5.0 y compatibilidad con redes 5G
+                - text: en modelos recientes. Esto garantiza velocidades de navegación más rápidas, transmisión fluida de contenido y mejor estabilidad en conexiones en entornos concurridos. También cuenta con NFC para realizar pagos seguros mediante Apple Pay.
+              - paragraph [ref=e3339]
+              - heading "Sonido de alta calidad" [level=4] [ref=e3340]:
+                - strong [ref=e3342]: Sonido de alta calidad
+              - paragraph [ref=e3343]:
+                - strong [ref=e3345]: El sistema de audio del iPhone ofrece altavoces estéreo con un rango dinámico amplio y tecnología Dolby Atmos
+                - text: para una experiencia envolvente en música y videos. Además, su micrófono avanzado captura audio con gran nitidez, ideal para videollamadas y grabaciones. Algunas versiones también incluyen compatibilidad con Spatial Audio, mejorando la inmersión sonora.
+              - paragraph [ref=e3346]
+              - heading "Carga inalámbrica y MagSafe" [level=4] [ref=e3347]:
+                - strong [ref=e3349]: Carga inalámbrica y MagSafe
+              - paragraph [ref=e3350]:
+                - strong [ref=e3352]: Los modelos recientes del iPhone son compatibles con carga inalámbrica estándar Qi y la tecnología MagSafe
+                - generic [ref=e3353]:
+                  - text: . MagSafe utiliza imanes para alinear el
+                  - link "cargador" [ref=e3354]:
+                    - /url: https://listado.mercadolibre.com.pe/cargador
+                  - text: de forma precisa, además de permitir la compatibilidad con accesorios como carteras y soportes magnéticos. Esto mejora la comodidad en la carga y amplía las opciones de personalización del dispositivo.
+              - paragraph [ref=e3355]
+              - heading "Construcción sostenible" [level=4] [ref=e3356]:
+                - strong [ref=e3358]: Construcción sostenible
+              - paragraph [ref=e3359]:
+                - strong [ref=e3361]: Apple ha incrementado el uso de materiales reciclados en la fabricación del iPhone, incluyendo aluminio reciclado y tierras raras en componentes internos
+                - text: . Además, ha eliminado los adaptadores de corriente de la caja para reducir el impacto ambiental. Estas medidas forman parte del compromiso de la empresa hacia la neutralidad de carbono en su cadena de suministro.
+              - paragraph [ref=e3362]
+              - heading "Pantalla con tecnología True Tone" [level=4] [ref=e3363]:
+                - strong [ref=e3365]: Pantalla con tecnología True Tone
+              - paragraph [ref=e3366]:
+                - strong [ref=e3368]: La tecnología True Tone del iPhone ajusta automáticamente el balance de blancos de la pantalla según la luz ambiental.
+                - text: Esto mejora la experiencia visual, reduciendo la fatiga ocular en usos prolongados. Es especialmente útil para la lectura y el consumo de contenido en diferentes condiciones de iluminación.
+              - paragraph [ref=e3369]
+              - heading "Cámara frontal avanzada" [level=4] [ref=e3370]:
+                - strong [ref=e3372]: Cámara frontal avanzada
+              - paragraph [ref=e3373]:
+                - strong [ref=e3375]: La cámara frontal del iPhone incorpora tecnología TrueDepth, ofreciendo selfies de alta calidad y videollamadas con gran claridad
+                - text: . Además, incluye funciones como modo retrato, HDR y grabación de video en 4K
+                - strong [ref=e3377]: .
+                - text: También es clave para el sistema Face ID y aplicaciones de realidad aumentada.
+              - paragraph [ref=e3378]
+              - heading "Optimización energética" [level=4] [ref=e3379]:
+                - strong [ref=e3381]: Optimización energética
+              - paragraph [ref=e3382]:
+                - text: El iPhone está
+                - strong [ref=e3384]: diseñado con un equilibrio entre potencia y eficiencia energética,
+                - text: gracias a la integración de hardware optimizado y software inteligente. Funciones como el modo de bajo consumo ayudan a prolongar la duración de la batería en momentos críticos. Los chips Bionic gestionan el rendimiento según la demanda para evitar el desperdicio de energía.
+              - paragraph [ref=e3385]
+              - heading "Soporte para realidad aumentada (AR)" [level=4] [ref=e3386]:
+                - strong [ref=e3388]: Soporte para realidad aumentada (AR)
+              - paragraph [ref=e3389]:
+                - text: Gracias a su potente hardware y sensores avanzados, el iPhone es compatible con experiencias de realidad aumentada. Esto
+                - strong [ref=e3391]: permite utilizar aplicaciones interactivas en educación, entretenimiento y diseño
+                - text: ", aprovechando su motor neuronal para mejorar la fluidez en AR. Funcionalidades como el escaneo LiDAR en modelos Pro mejoran la detección del entorno en estas aplicaciones."
+              - paragraph [ref=e3392]
+              - heading "Resistencia al agua y al polvo" [level=4] [ref=e3393]:
+                - strong [ref=e3395]: Resistencia al agua y al polvo
+              - paragraph [ref=e3396]:
+                - text: La mayoría de los modelos de iPhone
+                - strong [ref=e3398]: cuentan con certificación IP68, lo que les permite resistir salpicaduras y sumergirse en agua por tiempos limitados sin sufrir daños
+                - text: . Esto lo hace ideal para usuarios activos o en entornos donde la exposición a líquidos es frecuente. Su construcción robusta también lo protege contra el polvo y otras partículas.
+              - paragraph [ref=e3399]
+              - heading "Variedad de colores y acabados" [level=4] [ref=e3400]:
+                - strong [ref=e3402]: Variedad de colores y acabados
+              - paragraph [ref=e3403]:
+                - text: Apple ofrece el iPhone en una gama de
+                - strong [ref=e3405]: colores atractivos, como negro, blanco, azul, rojo y tonos exclusivos según el modelo
+                - text: . Estos acabados están diseñados para resistir el desgaste y reducir la visibilidad de huellas dactilares. Esto permite a los usuarios elegir un estilo que se adapte a su personalidad y preferencias.
+              - paragraph [ref=e3406]
+              - heading "Ecosistema Apple" [level=4] [ref=e3407]:
+                - strong [ref=e3409]: Ecosistema Apple
+              - paragraph [ref=e3410]:
+                - text: El iPhone
+                - strong [ref=e3412]: se sincroniza de manera fluida con otros productos Apple, como iPads, MacBooks y Apple Watches
+                - text: . Funciones como AirDrop, Handoff y Continuidad facilitan la transición entre dispositivos sin interrupciones. A su vez, iCloud permite compartir y almacenar archivos de forma segura en todos los dispositivos conectados.
+              - paragraph [ref=e3413]
+              - heading "Carcasa y resistencia" [level=4] [ref=e3414]:
+                - strong [ref=e3416]: Carcasa y resistencia
+              - paragraph [ref=e3417]:
+                - text: El iPhone
+                - strong [ref=e3419]: combina materiales de alta calidad, como vidrio reforzado con tecnología Ceramic Shield y bordes de aluminio o acero inoxidable
+                - text: . Este diseño no solo aporta elegancia, sino que también mejora la durabilidad frente a caídas y rayones. Su construcción premium garantiza una larga vida útil del dispositivo.
+              - paragraph [ref=e3420]
+              - paragraph [ref=e3421]
+              - heading "Modelos de iPhone" [level=3] [ref=e3422]:
+                - strong [ref=e3424]: Modelos de iPhone
+              - paragraph [ref=e3425]
+              - heading "iPhone 14" [level=4] [ref=e3426]:
+                - link "iPhone 14" [ref=e3427]:
+                  - /url: https://listado.mercadolibre.com.pe/iphone-14
+                  - strong [ref=e3430]: iPhone 14
+              - paragraph [ref=e3431]:
+                - text: La línea iPhone 14 introdujo mejoras clave en fotografía y seguridad, destacando la función de detección de accidentes y la conectividad satelital para emergencias.
+                - strong [ref=e3433]: Sus modelos ofrecen pantallas Super Retina XDR con gran nivel de brillo y detalle, junto con la potencia del chip A15 Bionic
+                - text: . Además, incorpora cámaras de 12 MP optimizadas con Photonic Engine para mayor rendimiento en condiciones de poca luz.
+              - paragraph [ref=e3434]
+              - heading "iPhone 15" [level=4] [ref=e3435]:
+                - link "iPhone 15" [ref=e3436]:
+                  - /url: https://listado.mercadolibre.com.pe/iphone-15
+                  - strong [ref=e3439]: iPhone 15
+              - paragraph [ref=e3440]:
+                - text: Con la llegada del iPhone 15, Apple integró el puerto USB-C en todos los modelos, marcando un cambio importante en la conectividad.
+                - strong [ref=e3442]: La serie combina pantallas brillantes con tecnología Super Retina XDR y, en los modelos Pro, incluye el chip A17 Pro
+                - text: ", diseñado para rendimiento de nivel profesional. Su sistema de cámaras ofrece grabación avanzada en HDR y funciones como el zoom óptico mejorado en las versiones más completas."
+              - paragraph [ref=e3443]
+              - heading "iPhone 16" [level=4] [ref=e3444]:
+                - link "iPhone 16" [ref=e3445]:
+                  - /url: https://listado.mercadolibre.com.pe/iphone-16
+                  - strong [ref=e3448]: iPhone 16
+              - paragraph [ref=e3449]:
+                - text: La generación iPhone 16 se centra en autonomía y rendimiento, con baterías optimizadas y procesadores más eficientes.
+                - strong [ref=e3451]: Sus pantallas mantienen la fluidez con ProMotion y Always-On Display, aportando una experiencia visual inmersiva
+                - text: . También destacan sus cámaras mejoradas con inteligencia artificial para fotografía y video, junto con un diseño elegante y resistente.
+              - paragraph [ref=e3452]
+              - heading "iPhone 17" [level=4] [ref=e3453]:
+                - link "iPhone 17" [ref=e3454]:
+                  - /url: https://listado.mercadolibre.com.pe/iphone-17
+                  - strong [ref=e3457]: iPhone 17
+              - paragraph [ref=e3458]:
+                - text: El iPhone 17
+                - strong [ref=e3460]: representa lo más reciente de la serie, con pantallas de hasta 6.9” que incluyen Dynamic Island reducida, 120Hz y protección antirreflejo
+                - text: . Los modelos Pro y Pro Max integran sistemas de triple cámara de 48 MP con grabación en 8K y funciones profesionales. Además, estrenan baterías de mayor capacidad, carga inalámbrica inversa y refrigeración avanzada, reafirmando el liderazgo en innovación y rendimiento.
+            - button "Ver todo" [ref=e3461] [cursor=pointer]:
+              - generic [ref=e3462]: Ver todo
+              - img [ref=e3463]
+            - generic [ref=e3465]: Expande el texto para usuarios videntes, pero el texto completo ya está disponible para lectores de pantalla
+        - generic [ref=e3466]:
+          - text: Preguntas relacionadas
+          - generic [ref=e3467]:
+            - button "¿El iPhone es compatible con redes 5G en todos los modelos recientes?" [ref=e3470]:
+              - generic [ref=e3471]: ¿El iPhone es compatible con redes 5G en todos los modelos recientes?
+              - img [ref=e3473]
+            - button "¿Se puede usar el iPhone con cargadores de otras marcas?" [ref=e3477]:
+              - generic [ref=e3478]: ¿Se puede usar el iPhone con cargadores de otras marcas?
+              - img [ref=e3480]
+            - button "¿El iPhone permite grabar llamadas de forma nativa?" [ref=e3484]:
+              - generic [ref=e3485]: ¿El iPhone permite grabar llamadas de forma nativa?
+              - img [ref=e3487]
+            - button "¿Es posible usar dos números en un iPhone?" [ref=e3491]:
+              - generic [ref=e3492]: ¿Es posible usar dos números en un iPhone?
+              - img [ref=e3494]
+            - button "¿El iPhone es resistente a caídas fuertes?" [ref=e3498]:
+              - generic [ref=e3499]: ¿El iPhone es resistente a caídas fuertes?
+              - img [ref=e3501]
+            - button "¿El iPhone es compatible con accesorios inteligentes de hogar?" [ref=e3505]:
+              - generic [ref=e3506]: ¿El iPhone es compatible con accesorios inteligentes de hogar?
+              - img [ref=e3508]
+```
+
+# Test source
+
+```ts
+  1  | import { test, expect } from '@playwright/test';
+  2  | 
+  3  | test('mercadoLibre', async ({ page }) => {
+  4  | //page.goto , le indico que navege-
+  5  | // se trata de imitar todo lo que se hace
+  6  |     await page.goto('https://www.mercadolibre.com.pe/');
+  7  | 
+  8  | // me permite localizar , me permite localizar un elemento dentro de la página
+  9  |     await page.locator('input[id=\'cb1-edit\']').fill('Iphone')
+  10 | // vamos hacer enter sobre la caja de texto
+  11 |     await page.keyboard.press('Enter')
+  12 | // vamos a indicar que espere con expect
+  13 |     await expect(page.locator('ol.ui-search-layout')).toBeVisible()
+  14 | // await page.pause()
+  15 |     const titles= await page.locator('ol.ui-search-layout li.ui-search-layout__item h3').allInnerTexts()
+  16 |     console.log('Total de resultados encontrados:', titles.length);
+  17 |     for (const title of titles) {
+  18 |     console.log('Título:', title);
+  19 |     }
+  20 | });
+  21 | 
+  22 | test('get started link', async ({ page }) => {
+  23 |     // Expects page to have a heading with the name of Installation.
+  24 |     await expect(page.getByRole('heading', { name: 'Installation' })
+  25 | ).toBeVisible();
+  26 | });
+  27 |     
+  28 | 
+  29 | test('MercadoLibre', async ({ page }) => {
+  30 |     await page.goto('https://mercadolibre.com.pe/');
+  31 |     await page.locator('input[id=\'cb1-edit\']').fill('Iphone');
+  32 |     await page.keyboard.press('Enter');
+  33 |     await expect(page.locator('ol.ui-search-layout')).toBeVisible();
+  34 |     await page.pause()
+  35 |     const titles = await page.locator('ol.ui-search-layout li.ui-search-layout__item h3').allInnerTexts();
+  36 | });
+  37 | 
+  38 | test('MercadoLibre1', async ({ page }) => {
+  39 |     await page.goto('https://mercadolibre.com.pe/');
+  40 |     await page.locator('input[id=\'cb1-edit\']').fill('Iphone');
+  41 |     await page.keyboard.press('Enter');
+> 42 |     await expect(page.locator('ol.ui-search-layout')).toBeVisible();
+     |                                                       ^ Error: expect(locator).toBeVisible() failed
+  43 |     await page.pause()
+  44 |     const titles = await page.locator('ol.ui-search-layout li.ui-search-layout__item h3').allInnerTexts();
+  45 |     console.log('Total de resultados encontrados:', titles.length);
+  46 |     for (const title of titles) {
+  47 |         console.log('Título:', title);
+  48 |     }
+  49 | });
+  50 | 
+```
